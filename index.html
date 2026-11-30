@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AYMIN SHOP | گالری جانقربانی - پوشاک و جین مردانه</title>
-  <meta name="description" content="فروشگاه تخصصی جین و پوشاک مردانه آیمین شاپ (گالری جانقربانی) - خرید حضوری در کلاله و ارسال به سراسر ایران" />
+  <title>AYMIN SHOP | گالری جانقربانی - پوشاک مردانه</title>
+  <meta name="description" content="فروشگاه تخصصی پوشاک مردانه آیمین شاپ (گالری جانقربانی) - نمایندگی برندهای کانی راش، اکوال، کوک تریکوت و ایت - کلاله" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -13,7 +13,6 @@
       --bg: #ffffff;
       --surface-alt: #f5f5f6;
       --indigo: #0f2547;
-      --indigo-light: #1e3a6d;
       --black: #111111;
       --text: #18181b;
       --muted: #6b7280;
@@ -43,7 +42,7 @@
       padding: 0 20px;
     }
 
-    /* نوار اطلاع‌رسانی بالا (سبک Mavi/Colin's) */
+    /* نوار اطلاع‌رسانی بالا */
     .promo-bar {
       background: var(--indigo);
       color: #ffffff;
@@ -51,7 +50,6 @@
       font-weight: 500;
       padding: 8px 16px;
       text-align: center;
-      letter-spacing: 0.1px;
     }
 
     .promo-bar a {
@@ -60,7 +58,7 @@
       color: #dbeafe;
     }
 
-    /* هدر مینیمال فشن */
+    /* هدر */
     header {
       position: sticky;
       top: 0;
@@ -99,9 +97,7 @@
     .main-nav {
       display: flex;
       align-items: center;
-      gap: 24px;
-      font-size: 0.88rem;
-      font-weight: 600;
+      gap: 22px;
     }
 
     .main-nav button {
@@ -109,7 +105,7 @@
       border: none;
       cursor: pointer;
       color: var(--text);
-      font-size: 0.88rem;
+      font-size: 0.87rem;
       font-weight: 600;
       padding: 6px 0;
       border-bottom: 2px solid transparent;
@@ -121,20 +117,15 @@
       border-bottom-color: var(--indigo);
     }
 
-    .main-nav button.sale-link {
-      color: var(--sale);
-    }
+    .main-nav button.sale-link { color: var(--sale); }
 
     .header-tools {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
-    .search-mini {
-      position: relative;
-      width: 210px;
-    }
+    .search-mini { width: 200px; }
 
     .search-mini input {
       width: 100%;
@@ -183,7 +174,7 @@
       place-items: center;
     }
 
-    /* اسلایدر تمام‌عرض کمپین (سبک Mavi & Colin's) */
+    /* اسلایدر کمپین */
     .hero-slider {
       position: relative;
       width: 100%;
@@ -200,53 +191,47 @@
 
     .slide {
       min-width: 100%;
-      min-height: 440px;
+      min-height: 420px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 56px 20px;
+      padding: 52px 20px;
       direction: rtl;
-      position: relative;
     }
 
     .slide-1 { background: linear-gradient(125deg, #0b1930 0%, #163462 55%, #1d4a8a 100%); }
     .slide-2 { background: linear-gradient(125deg, #18181b 0%, #27272a 60%, #3f3f46 100%); }
     .slide-3 { background: linear-gradient(125deg, #1c1917 0%, #292524 55%, #44403c 100%); }
 
-    .slide-content {
-      max-width: 680px;
-      position: relative;
-      z-index: 2;
-    }
+    .slide-content { max-width: 700px; }
 
     .slide-kicker {
       font-size: 0.8rem;
       letter-spacing: 2px;
-      text-transform: uppercase;
       color: #bfdbfe;
       margin-bottom: 12px;
       font-weight: 700;
     }
 
     .slide h1, .slide h2 {
-      font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+      font-size: clamp(1.85rem, 4.2vw, 3rem);
       font-weight: 900;
       line-height: 1.25;
       margin-bottom: 14px;
     }
 
     .slide p {
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       color: #e4e4e7;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     .cta-sharp {
       display: inline-block;
       background: #ffffff;
       color: var(--black);
-      padding: 13px 34px;
+      padding: 13px 32px;
       font-size: 0.9rem;
       font-weight: 800;
       border: 1px solid #ffffff;
@@ -254,23 +239,19 @@
       transition: 0.2s;
     }
 
-    .cta-sharp:hover {
-      background: transparent;
-      color: #ffffff;
-    }
+    .cta-sharp:hover { background: transparent; color: #ffffff; }
 
     .slider-dots {
       position: absolute;
-      bottom: 18px;
+      bottom: 16px;
       left: 50%;
       transform: translateX(-50%);
       display: flex;
       gap: 8px;
-      z-index: 5;
     }
 
     .dot {
-      width: 26px;
+      width: 24px;
       height: 3px;
       background: rgba(255,255,255,0.35);
       border: none;
@@ -280,27 +261,76 @@
 
     .dot.active { background: #ffffff; width: 38px; }
 
-    /* کاشی‌های دسته‌بندی (سبک Colin's) */
-    .section-pad { padding: 44px 0; }
+    /* بخش برندها (Kanirush, Equal, Kook Tricot, Eight) */
+    .brands-bar {
+      border-bottom: 1px solid var(--border);
+      background: #ffffff;
+      padding: 26px 0;
+    }
+
+    .brands-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .brands-head h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--black);
+    }
+
+    .brands-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+
+    .brand-card {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      padding: 14px 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .brand-card strong {
+      display: block;
+      font-size: 0.95rem;
+      letter-spacing: 0.8px;
+      color: var(--indigo);
+    }
+
+    .brand-card span {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .brand-card.active, .brand-card:hover {
+      background: var(--indigo);
+      border-color: var(--indigo);
+    }
+
+    .brand-card.active strong, .brand-card:hover strong { color: #ffffff; }
+    .brand-card.active span, .brand-card:hover span { color: #dbeafe; }
+
+    /* بخش کاشی دسته‌بندی */
+    .section-pad { padding: 40px 0; }
 
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       gap: 12px;
     }
 
-    .section-head h2 {
-      font-size: 1.4rem;
-      font-weight: 800;
-      color: var(--black);
-    }
-
-    .section-head span {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
+    .section-head h2 { font-size: 1.35rem; font-weight: 800; }
+    .section-head span { font-size: 0.84rem; color: var(--muted); }
 
     .cat-tiles {
       display: grid;
@@ -311,7 +341,6 @@
     .cat-tile {
       position: relative;
       aspect-ratio: 4 / 5;
-      background: var(--surface-alt);
       overflow: hidden;
       cursor: pointer;
       display: flex;
@@ -324,9 +353,9 @@
 
     .cat-tile:hover { border-color: var(--indigo); transform: translateY(-3px); }
 
-    .tile-bg-1 { background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%); }
-    .tile-bg-2 { background: linear-gradient(180deg, #f1f5f9 0%, #dbeafe 100%); }
-    .tile-bg-3 { background: linear-gradient(180deg, #f4f4f5 0%, #e4e4e7 100%); }
+    .tile-bg-1 { background: linear-gradient(180deg, #f1f5f9 0%, #dbeafe 100%); }
+    .tile-bg-2 { background: linear-gradient(180deg, #f4f4f5 0%, #e4e4e7 100%); }
+    .tile-bg-3 { background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%); }
     .tile-bg-4 { background: linear-gradient(180deg, #fafaf9 0%, #e7e5e4 100%); }
 
     .tile-icon {
@@ -334,48 +363,23 @@
       top: 42%;
       left: 50%;
       transform: translate(-50%, -50%);
-      opacity: 0.22;
+      opacity: 0.2;
     }
 
-    .cat-tile h3 {
-      font-size: 1.1rem;
-      font-weight: 800;
-      color: var(--black);
-      position: relative;
-      z-index: 2;
-    }
+    .cat-tile h3 { font-size: 1.08rem; font-weight: 800; position: relative; z-index: 2; }
+    .cat-tile small { font-size: 0.78rem; color: var(--indigo); font-weight: 700; position: relative; z-index: 2; }
 
-    .cat-tile small {
-      font-size: 0.8rem;
-      color: var(--indigo);
-      font-weight: 700;
-      position: relative;
-      z-index: 2;
-    }
-
-    /* بخش اختصاصی Fit Guide (الهام از Mavi & Colin's) */
+    /* راهنمای فیت */
     .fit-strip {
       background: var(--surface-alt);
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
-      padding: 32px 0;
+      padding: 30px 0;
     }
 
-    .fit-header {
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .fit-header h2 {
-      font-size: 1.3rem;
-      font-weight: 800;
-      color: var(--indigo);
-    }
-
-    .fit-header p {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
+    .fit-header { text-align: center; margin-bottom: 18px; }
+    .fit-header h2 { font-size: 1.25rem; font-weight: 800; color: var(--indigo); }
+    .fit-header p { font-size: 0.85rem; color: var(--muted); }
 
     .fit-pills {
       display: flex;
@@ -387,60 +391,46 @@
     .fit-pill {
       background: #fff;
       border: 1px solid #d4d4d8;
-      padding: 10px 20px;
-      font-size: 0.86rem;
+      padding: 9px 18px;
+      font-size: 0.85rem;
       font-weight: 700;
       cursor: pointer;
       transition: 0.2s;
       display: flex;
       flex-direction: column;
       align-items: center;
-      min-width: 140px;
+      min-width: 135px;
     }
 
     .fit-pill span { font-size: 0.72rem; font-weight: 400; color: var(--muted); }
-
-    .fit-pill.active, .fit-pill:hover {
-      background: var(--indigo);
-      color: #fff;
-      border-color: var(--indigo);
-    }
-
+    .fit-pill.active, .fit-pill:hover { background: var(--indigo); color: #fff; border-color: var(--indigo); }
     .fit-pill.active span, .fit-pill:hover span { color: #dbeafe; }
 
-    /* فیلتر و شبکه محصولات (سبک استودیویی ماوی) */
+    /* کاتالوگ محصولات */
     .catalog-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      padding-bottom: 18px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
-    .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .f-tab {
       background: #fff;
       border: 1px solid var(--border);
-      padding: 7px 15px;
-      font-size: 0.84rem;
+      padding: 7px 14px;
+      font-size: 0.83rem;
       font-weight: 600;
       cursor: pointer;
       transition: 0.15s;
     }
 
-    .f-tab.active, .f-tab:hover {
-      background: var(--black);
-      color: #fff;
-      border-color: var(--black);
-    }
+    .f-tab.active, .f-tab:hover { background: var(--black); color: #fff; border-color: var(--black); }
 
     .products-grid {
       display: grid;
@@ -448,12 +438,7 @@
       gap: 18px;
     }
 
-    .p-card {
-      display: flex;
-      flex-direction: column;
-      background: #fff;
-      cursor: pointer;
-    }
+    .p-card { display: flex; flex-direction: column; background: #fff; cursor: pointer; }
 
     .p-media {
       position: relative;
@@ -483,6 +468,7 @@
       font-size: 0.7rem;
       font-weight: 700;
       padding: 3px 8px;
+      z-index: 2;
     }
 
     .p-tag.sale { background: var(--sale); }
@@ -491,52 +477,31 @@
       position: absolute;
       bottom: 10px;
       left: 10px;
-      background: rgba(255,255,255,0.9);
+      background: rgba(255,255,255,0.92);
       color: var(--indigo);
       font-size: 0.7rem;
       font-weight: 700;
       padding: 2px 8px;
+      z-index: 2;
     }
 
-    .p-swatches {
-      display: flex;
-      gap: 6px;
-      margin-bottom: 6px;
-    }
-
-    .swatch {
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      border: 1px solid rgba(0,0,0,0.2);
-    }
-
-    .p-title {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 4px;
-      line-height: 1.45;
-    }
-
-    .p-price-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-
-    .p-price {
-      font-size: 0.95rem;
+    .p-brand-label {
+      font-size: 0.72rem;
       font-weight: 800;
-      color: var(--black);
+      letter-spacing: 0.8px;
+      color: var(--indigo);
+      text-transform: uppercase;
+      margin-bottom: 2px;
     }
 
-    .p-old-price {
-      font-size: 0.8rem;
-      color: var(--muted);
-      text-decoration: line-through;
-    }
+    .p-swatches { display: flex; gap: 6px; margin-bottom: 6px; }
+    .swatch { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.2); }
+
+    .p-title { font-size: 0.9rem; font-weight: 600; margin-bottom: 4px; line-height: 1.45; }
+
+    .p-price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .p-price { font-size: 0.95rem; font-weight: 800; color: var(--black); }
+    .p-old-price { font-size: 0.8rem; color: var(--muted); text-decoration: line-through; }
 
     .p-quick-btn {
       margin-top: auto;
@@ -551,82 +516,59 @@
       transition: 0.2s;
     }
 
-    .p-quick-btn:hover {
-      background: var(--black);
-      color: #fff;
-    }
+    .p-quick-btn:hover { background: var(--black); color: #fff; }
 
-    /* بخش فروشگاه حضوری گالری جانقربانی */
+    /* بخش فروشگاه حضوری و مسیریابی */
     .boutique-banner {
       background: var(--surface-alt);
       border: 1px solid var(--border);
-      padding: 36px;
+      padding: 34px;
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 1.15fr 0.85fr;
       gap: 28px;
       align-items: center;
     }
 
-    .boutique-banner h2 {
-      font-size: 1.4rem;
-      font-weight: 800;
-      color: var(--indigo);
-      margin-bottom: 8px;
-    }
+    .boutique-banner h2 { font-size: 1.38rem; font-weight: 800; color: var(--indigo); margin-bottom: 8px; }
+    .boutique-info { display: grid; gap: 8px; margin-top: 14px; font-size: 0.92rem; }
+    .boutique-btns { display: grid; gap: 9px; }
 
-    .boutique-info {
+    .map-row {
       display: grid;
-      gap: 8px;
-      margin-top: 14px;
-      font-size: 0.92rem;
-    }
-
-    .boutique-btns {
-      display: grid;
-      gap: 10px;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
     }
 
     .btn-block {
       display: block;
       text-align: center;
-      padding: 12px 16px;
+      padding: 11px 14px;
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     .btn-indigo { background: var(--indigo); color: #fff; }
     .btn-wa { background: var(--success); color: #fff; }
+    .btn-map { background: #1d4ed8; color: #fff; }
     .btn-line { border: 1px solid var(--black); color: var(--black); background: #fff; }
 
-    /* فوتر سبک ماوی و کالینز */
+    /* فوتر */
     footer {
       background: #111111;
       color: #d4d4d8;
-      padding: 48px 0 24px;
-      font-size: 0.85rem;
+      padding: 46px 0 24px;
+      font-size: 0.84rem;
     }
 
     .footer-cols {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 28px;
-      margin-bottom: 34px;
+      gap: 26px;
+      margin-bottom: 32px;
     }
 
-    .footer-cols h4 {
-      color: #ffffff;
-      font-size: 0.92rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-
-    .footer-cols ul {
-      list-style: none;
-      display: grid;
-      gap: 7px;
-      color: #a1a1aa;
-    }
-
+    .footer-cols h4 { color: #ffffff; font-size: 0.92rem; font-weight: 800; margin-bottom: 12px; }
+    .footer-cols ul { list-style: none; display: grid; gap: 7px; color: #a1a1aa; }
     .footer-cols a:hover { color: #ffffff; }
 
     .footer-bottom {
@@ -640,7 +582,7 @@
       font-size: 0.78rem;
     }
 
-    /* مودال جزئیات محصول و راهنمای سایز */
+    /* مودال محصول */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -685,18 +627,9 @@
       place-items: center;
     }
 
-    .modal-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .modal-media img { width: 100%; height: 100%; object-fit: cover; }
 
-    .modal-body {
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    .modal-body { padding: 26px; display: flex; flex-direction: column; gap: 13px; }
 
     .modal-fit {
       display: inline-block;
@@ -708,18 +641,8 @@
       width: fit-content;
     }
 
-    .option-label {
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-      display: block;
-    }
-
-    .color-choices, .size-choices {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .option-label { font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; display: block; }
+    .color-choices, .size-choices { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .color-chip {
       display: inline-flex;
@@ -744,11 +667,7 @@
       cursor: pointer;
     }
 
-    .size-box.selected {
-      background: var(--black);
-      color: #fff;
-      border-color: var(--black);
-    }
+    .size-box.selected { background: var(--black); color: #fff; border-color: var(--black); }
 
     .size-guide-toggle {
       background: none;
@@ -762,31 +681,13 @@
       width: fit-content;
     }
 
-    .size-table {
-      display: none;
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.78rem;
-      margin-top: 6px;
-    }
-
+    .size-table { display: none; width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 6px; }
     .size-table.open { display: table; }
-    .size-table th, .size-table td {
-      border: 1px solid var(--border);
-      padding: 6px 8px;
-      text-align: center;
-    }
+    .size-table th, .size-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
     .size-table th { background: var(--surface-alt); }
 
-    /* دراور سبد خرید */
-    .overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.5);
-      z-index: 90;
-      display: none;
-    }
-
+    /* سبد خرید */
+    .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 90; display: none; }
     .overlay.open { display: block; }
 
     .cart-drawer {
@@ -805,47 +706,11 @@
     }
 
     .cart-drawer.open { transform: translateX(0); }
-
-    .cart-head {
-      padding: 18px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .cart-items {
-      flex: 1;
-      overflow-y: auto;
-      padding: 16px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .cart-item {
-      border: 1px solid var(--border);
-      padding: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .qty-box {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .qty-btn {
-      width: 26px;
-      height: 26px;
-      border: 1px solid var(--border);
-      background: #fff;
-      cursor: pointer;
-      font-weight: 700;
-    }
+    .cart-head { padding: 18px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .cart-item { border: 1px solid var(--border); padding: 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .qty-box { display: flex; align-items: center; gap: 8px; }
+    .qty-btn { width: 26px; height: 26px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 700; }
 
     .cart-foot {
       padding: 16px 20px;
@@ -881,6 +746,8 @@
 
     @media (max-width: 960px) {
       .main-nav { display: none; }
+      .brands-grid { grid-template-columns: repeat(2, 1fr); }
+      .brands-grid .brand-card:first-child { grid-column: 1 / -1; }
       .cat-tiles { grid-template-columns: repeat(2, 1fr); }
       .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
       .boutique-banner, .product-modal { grid-template-columns: 1fr; }
@@ -889,8 +756,8 @@
 
     @media (max-width: 560px) {
       .search-mini { display: none; }
-      .slide { min-height: 360px; padding: 40px 16px; }
-      .footer-cols { grid-template-columns: 1fr; }
+      .slide { min-height: 350px; padding: 38px 16px; }
+      .map-row, .footer-cols { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -912,16 +779,16 @@
 
       <nav class="main-nav" id="topNav">
         <button class="active" onclick="filterByNav('همه', this)">جدیدترین‌ها</button>
-        <button onclick="filterByNav('جین و شلوار', this)">جین و شلوار</button>
-        <button onclick="filterByNav('تیشرت و پولو', this)">تیشرت و پولو</button>
         <button onclick="filterByNav('پیراهن', this)">پیراهن</button>
+        <button onclick="filterByNav('تیشرت و پولو', this)">تیشرت و تریکو</button>
+        <button onclick="filterByNav('جین و شلوار', this)">جین و شلوار</button>
         <button onclick="filterByNav('کت و هودی', this)">کت و هودی</button>
         <button class="sale-link" onclick="filterSale(this)">فروش ویژه</button>
       </nav>
 
       <div class="header-tools">
         <div class="search-mini">
-          <input type="text" id="searchInput" placeholder="جستجوی جین، پیراهن..." />
+          <input type="text" id="searchInput" placeholder="جستجوی برند یا لباس..." />
         </div>
         <a href="https://instagram.com/gallery_janghoorbani" target="_blank" rel="noopener" class="icon-btn">اینستاگرام</a>
         <button class="icon-btn cart-trigger" onclick="toggleCart(true)">
@@ -932,63 +799,95 @@
     </div>
   </header>
 
-  <!-- اسلایدر کمپین تمام‌عرض -->
+  <!-- اسلایدر -->
   <section class="hero-slider">
     <div class="slides-track" id="slidesTrack">
       <div class="slide slide-1">
         <div class="slide-content">
-          <div class="slide-kicker">NEW DENIM COLLECTION</div>
-          <h1>کالکشن جین و استایل روزمره مردانه</h1>
-          <p>انواع شلوارهای جین اسلیم، رگولار و بگ با تنخور استاندارد و کیفیت دوخت تضمینی در گالری جانقربانی.</p>
-          <a href="#catalog" class="cta-sharp" onclick="filterByNav('جین و شلوار')">کشف کالکشن جین</a>
+          <div class="slide-kicker">KANIRUSH • EQUAL • KOOK TRICOT • EIGHT</div>
+          <h1>برترین برندهای تیشرت، پیراهن و جین مردانه</h1>
+          <p>کالکشن جدید برندهای معتبر با ضمانت اصالت، دوخت استاندارد و خرید حضوری در گالری جانقربانی کلاله.</p>
+          <a href="#catalog" class="cta-sharp">مشاهده محصولات</a>
         </div>
       </div>
       <div class="slide slide-2">
         <div class="slide-content">
-          <div class="slide-kicker">WINTER & STREETWEAR</div>
-          <h2>هودی، دورس و کاپشن‌های پاییزه و زمستانه</h2>
-          <p>مدل‌های جدید کت جین، پافر و هودی‌های ضخیم مردانه برای یک استایل شیک و راحت.</p>
-          <a href="#catalog" class="cta-sharp" onclick="filterByNav('کت و هودی')">مشاهده کت و هودی</a>
+          <div class="slide-kicker">DENIM & CASUAL COLLECTION</div>
+          <h2>استایل روزمره و کژوال با تنخور بی‌نقص</h2>
+          <p>شلوار جین، پیراهن آکسفورد و پولوشرت‌های تریکو در فیت‌های اسلیم، رگولار و استریت.</p>
+          <a href="#brands" class="cta-sharp">انتخاب بر اساس برند</a>
         </div>
       </div>
       <div class="slide slide-3">
         <div class="slide-content">
           <div class="slide-kicker">KALALEH BOUTIQUE</div>
-          <h2>خرید حضوری در کلاله و ارسال به سراسر کشور</h2>
-          <p>امکان پرو حضوری در خیابان فراغی هفتم کلاله، و مشاوره دقیق سایزبندی قبل از ارسال پستی.</p>
-          <a href="#contact" class="cta-sharp">آدرس و ارتباط با فروشگاه</a>
+          <h2>خرید حضوری و مسیریابی مستقیم روی نقشه</h2>
+          <p>شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی — همه روزه آماده خدمت‌رسانی به شما هستیم.</p>
+          <a href="#contact" class="cta-sharp">مسیریابی و تماس</a>
         </div>
       </div>
     </div>
-    <div class="slider-dots" id="sliderDots">
+    <div class="slider-dots">
       <button class="dot active" onclick="goSlide(0)"></button>
       <button class="dot" onclick="goSlide(1)"></button>
       <button class="dot" onclick="goSlide(2)"></button>
     </div>
   </section>
 
-  <!-- کاشی‌های دسته‌بندی (سبک Colin's) -->
+  <!-- بخش برندهای موجود -->
+  <section class="brands-bar" id="brands">
+    <div class="container">
+      <div class="brands-head">
+        <h2>برندهای منتخب گالری جانقربانی</h2>
+        <span style="font-size:0.82rem; color:var(--muted);">برای فیلتر کردن محصولات روی نام برند کلیک کنید</span>
+      </div>
+      <div class="brands-grid" id="brandTabs">
+        <div class="brand-card active" data-brand="همه">
+          <strong>ALL BRANDS</strong>
+          <span>نمایش همه برندها</span>
+        </div>
+        <div class="brand-card" data-brand="Kanirush">
+          <strong>KANIRUSH</strong>
+          <span>کانی راش (تیشرت و پیراهن)</span>
+        </div>
+        <div class="brand-card" data-brand="Equal">
+          <strong>EQUAL</strong>
+          <span>اکوال (تیشرت و پیراهن)</span>
+        </div>
+        <div class="brand-card" data-brand="Kook Tricot">
+          <strong>KOOK TRICOT</strong>
+          <span>کوک تریکوت (تریکو و بافت)</span>
+        </div>
+        <div class="brand-card" data-brand="Eight">
+          <strong>EIGHT</strong>
+          <span>ایت (پیراهن و کژوال)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- کاشی دسته‌بندی -->
   <section class="section-pad">
     <div class="container">
       <div class="section-head">
-        <h2>دسته‌بندی‌های محبوب</h2>
+        <h2>دسته‌بندی‌های اصلی</h2>
         <span>انتخاب سریع استایل</span>
       </div>
       <div class="cat-tiles">
-        <div class="cat-tile tile-bg-1" onclick="jumpCategory('جین و شلوار')">
+        <div class="cat-tile tile-bg-1" onclick="jumpCategory('پیراهن')">
+          <svg class="tile-icon" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#0f2547" stroke-width="1.2"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+          <small>SHIRTS</small>
+          <h3>پیراهن‌های مردانه</h3>
+        </div>
+        <div class="cat-tile tile-bg-2" onclick="jumpCategory('تیشرت و پولو')">
+          <svg class="tile-icon" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.2"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+          <small>TEES & TRICOT</small>
+          <h3>تیشرت، پولو و تریکو</h3>
+        </div>
+        <div class="cat-tile tile-bg-3" onclick="jumpCategory('جین و شلوار')">
           <svg class="tile-icon" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#0f2547" stroke-width="1.2"><path d="M6 2h12l1 20h-5l-2-11-2 11H5z"/></svg>
           <small>DENIM & CHINO</small>
           <h3>شلوار جین و کتان</h3>
-        </div>
-        <div class="cat-tile tile-bg-2" onclick="jumpCategory('پیراهن')">
-          <svg class="tile-icon" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#0f2547" stroke-width="1.2"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
-          <small>SHIRTS</small>
-          <h3>پیراهن رسمی و کژوال</h3>
-        </div>
-        <div class="cat-tile tile-bg-3" onclick="jumpCategory('تیشرت و پولو')">
-          <svg class="tile-icon" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.2"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
-          <small>TEES & POLO</small>
-          <h3>تیشرت و پولوشرت</h3>
         </div>
         <div class="cat-tile tile-bg-4" onclick="jumpCategory('کت و هودی')">
           <svg class="tile-icon" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.2"><path d="M12 2l4 3 4 2-1 13H5L4 7l4-2z"/></svg>
@@ -999,12 +898,12 @@
     </div>
   </section>
 
-  <!-- راهنمای انتخاب فیت (الهام مستقیم از Mavi & Colin's Fit Guide) -->
+  <!-- راهنمای فیت -->
   <section class="fit-strip">
     <div class="container">
       <div class="fit-header">
         <h2>فیتِ مناسب تو کدومه؟ (Fit Guide)</h2>
-        <p>بر اساس قواره دلخواهت فیلتر کن</p>
+        <p>فیلتر محصولات بر اساس قواره</p>
       </div>
       <div class="fit-pills" id="fitTabs">
         <button class="fit-pill active" data-fit="همه">همه فیت‌ها<span>نمایش کامل کالکشن</span></button>
@@ -1022,9 +921,9 @@
       <div class="catalog-bar">
         <div class="filter-tabs" id="catTabs">
           <button class="f-tab active" data-cat="همه">همه محصولات</button>
-          <button class="f-tab" data-cat="جین و شلوار">جین و شلوار</button>
-          <button class="f-tab" data-cat="تیشرت و پولو">تیشرت و پولو</button>
           <button class="f-tab" data-cat="پیراهن">پیراهن</button>
+          <button class="f-tab" data-cat="تیشرت و پولو">تیشرت و پولو</button>
+          <button class="f-tab" data-cat="جین و شلوار">جین و شلوار</button>
           <button class="f-tab" data-cat="کت و هودی">کت و هودی</button>
         </div>
         <span id="resultCount" style="font-size:0.84rem; color:var(--muted);"></span>
@@ -1034,43 +933,50 @@
     </div>
   </section>
 
-  <!-- بخش خرید حضوری و تماس -->
+  <!-- بخش فروشگاه حضوری و مسیریابی -->
   <section class="section-pad" id="contact" style="padding-top:10px;">
     <div class="container">
       <div class="boutique-banner">
         <div>
-          <h2>فروشگاه حضوری گالری جانقربانی</h2>
-          <p style="color:var(--muted); font-size:0.92rem;">برای تجربه کیفیت پارچه‌ها، پرو دقیق و خرید حضوری می‌توانید به فروشگاه مراجعه کنید یا مستقیماً از طریق واتساپ مشاوره سایز بگیرید.</p>
+          <h2>فروشگاه حضوری گالری جانقربانی (مسیریابی روی نقشه)</h2>
+          <p style="color:var(--muted); font-size:0.92rem;">برای پرو و خرید حضوری می‌توانید مستقیم از طریق مسیریاب بلد یا گوگل‌مپ به فروشگاه ما تشریف بیاورید.</p>
           <div class="boutique-info">
-            <div><strong>نشانی:</strong> شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی</div>
+            <div><strong>نشانی:</strong> استان گلستان، شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی</div>
             <div><strong>تلفن و واتساپ:</strong> <a href="tel:+989115238561" dir="ltr" style="color:var(--indigo); font-weight:800;">+98 911 523 8561</a></div>
             <div><strong>اینستاگرام:</strong> <a href="https://instagram.com/gallery_janghoorbani" target="_blank" rel="noopener" dir="ltr" style="color:var(--indigo); font-weight:800;">@gallery_janghoorbani</a></div>
           </div>
         </div>
         <div class="boutique-btns">
+          <div class="map-row">
+            <a href="https://balad.ir/search?q=%DA%AF%D8%A7%D9%84%D8%B1%DB%8C+%D8%AC%D8%A7%D9%86%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C+%DA%A9%D9%84%D8%A7%D9%84%D9%87" target="_blank" rel="noopener" class="btn-block btn-map">
+              مسیریابی با نقشه بلد
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=%DA%A9%D9%84%D8%A7%D9%84%D9%87+%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86+%D9%81%D8%B1%D8%A7%D8%BA%DB%8C+%D9%87%D9%81%D8%AA%D9%85+%DA%AF%D8%A7%D9%84%D8%B1%DB%8C+%D8%AC%D8%A7%D9%86%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C" target="_blank" rel="noopener" class="btn-block btn-indigo">
+              مسیریابی با گوگل‌مپ
+            </a>
+          </div>
           <a href="https://wa.me/989115238561" target="_blank" rel="noopener" class="btn-block btn-wa">گفتگو و ثبت سفارش در واتساپ</a>
-          <a href="https://instagram.com/gallery_janghoorbani" target="_blank" rel="noopener" class="btn-block btn-indigo">پیج اینستاگرام @gallery_janghoorbani</a>
-          <a href="tel:+989115238561" class="btn-block btn-line">تماس مستقیم: ۰۹۱۱۵۲۳۸۵۶۱</a>
+          <a href="https://instagram.com/gallery_janghoorbani" target="_blank" rel="noopener" class="btn-block btn-line">پیج اینستاگرام @gallery_janghoorbani</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- فوتر سبک برندهای ترک -->
+  <!-- فوتر -->
   <footer>
     <div class="container">
       <div class="footer-cols">
         <div>
           <h4>AYMIN SHOP | گالری جانقربانی</h4>
-          <p style="color:#a1a1aa; line-height:1.8;">فروشگاه تخصصی پوشاک و جین مردانه با الهام از استایل مدرن روزمره. کیفیت تضمینی، خرید حضوری و ارسال به سراسر ایران.</p>
+          <p style="color:#a1a1aa; line-height:1.8;">فروشگاه تخصصی پوشاک مردانه و نمایندگی فروش برندهای Kanirush، Equal، Kook Tricot و Eight در کلاله با ارسال به سراسر ایران.</p>
         </div>
         <div>
-          <h4>دسته‌بندی‌ها</h4>
+          <h4>برندهای ما</h4>
           <ul>
-            <li><a href="#catalog" onclick="jumpCategory('جین و شلوار')">شلوار جین و کتان مردانه</a></li>
-            <li><a href="#catalog" onclick="jumpCategory('پیراهن')">پیراهن‌های مردانه</a></li>
-            <li><a href="#catalog" onclick="jumpCategory('تیشرت و پولو')">تیشرت و پولوشرت</a></li>
-            <li><a href="#catalog" onclick="jumpCategory('کت و هودی')">کاپشن، کت جین و هودی</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Kanirush')">کانی راش (Kanirush)</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Equal')">اکوال (Equal)</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Kook Tricot')">کوک تریکوت (Kook Tricot)</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Eight')">ایت (Eight)</a></li>
           </ul>
         </div>
         <div>
@@ -1078,7 +984,7 @@
           <ul>
             <li><a href="#catalog" onclick="openSizeGuideOnly()">جدول راهنمای سایزبندی</a></li>
             <li><a href="https://wa.me/989115238561" target="_blank" rel="noopener">مشاوره انتخاب فیت و سایز</a></li>
-            <li><a href="#contact">شرایط ارسال و تحویل حضوری</a></li>
+            <li><a href="#contact">مسیریابی خرید حضوری</a></li>
           </ul>
         </div>
         <div>
@@ -1097,14 +1003,17 @@
     </div>
   </footer>
 
-  <!-- مودال جزئیات محصول (Quick View + رنگ‌بندی + جدول سایز) -->
+  <!-- مودال محصول -->
   <div class="modal-backdrop" id="productModalBackdrop" onclick="if(event.target===this) closeModal()">
     <div class="product-modal">
       <button class="modal-close" onclick="closeModal()">✕</button>
       <div class="modal-media" id="modalMedia"></div>
       <div class="modal-body">
-        <span class="modal-fit" id="modalFit"></span>
-        <h3 id="modalTitle" style="font-size:1.25rem; font-weight:800;"></h3>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <span class="modal-fit" id="modalBrand"></span>
+          <span class="modal-fit" id="modalFit"></span>
+        </div>
+        <h3 id="modalTitle" style="font-size:1.22rem; font-weight:800;"></h3>
         <div class="p-price-row" id="modalPrices"></div>
         <p id="modalDesc" style="font-size:0.86rem; color:var(--muted);"></p>
 
@@ -1170,159 +1079,167 @@
   <script>
     const WHATSAPP_NUMBER = "989115238561";
 
-    // محصولات با الگوی کامل کالینز و ماوی (فیت، رنگ‌بندی، تخفیف، جنس)
+    // محصولات متصل به پوشه اختصاصی هر برند در گیت‌هاب
+    // هر وقت عکس را با اسم 1.jpg و 2.jpg در پوشه برندش آپلود کنی، خودکار نمایش داده می‌شود!
     const products = [
       {
         id: 1,
-        name: "شلوار جین مردانه اسلیم فیت سرمه‌ای تیره",
-        category: "جین و شلوار",
+        brand: "Kanirush",
+        name: "پیراهن آکسفورد مردانه کانی راش",
+        category: "پیراهن",
         fit: "Slim Fit",
-        price: 1290000,
-        oldPrice: 1550000,
+        price: 980000,
+        oldPrice: 1150000,
         tag: "پرفروش",
         isSale: true,
-        desc: "جین کشی باکیفیت (۹۸٪ نخ‌پنبه، ۲٪ الاستین) با تنخور جذب و راحت، مناسب استایل روزمره و نیمه‌رسمی.",
+        desc: "پیراهن اورجینال کانی راش با دوخت تمیز و پارچه نخ‌پنبه تنفس‌پذیر.",
         colors: [
-          { name: "سرمه‌ای تیره", hex: "#172554" },
-          { name: "ذغالی", hex: "#27272a" },
-          { name: "آبی یخی", hex: "#60a5fa" }
+          { name: "سفید", hex: "#f8fafc" },
+          { name: "سرمه‌ای", hex: "#172554" },
+          { name: "آبی آسمانی", hex: "#93c5fd" }
         ],
-        sizes: ["30", "31", "32", "33", "34", "36"],
-        image: ""
+        sizes: ["M", "L", "XL", "XXL"],
+        image: "images/kanirush/1.jpg"
       },
       {
         id: 2,
-        name: "شلوار جین استریت راسته کلاسیک",
-        category: "جین و شلوار",
-        fit: "Straight Fit",
-        price: 1340000,
+        brand: "Kanirush",
+        name: "تیشرت یقه گرد نخ‌پنبه کانی راش",
+        category: "تیشرت و پولو",
+        fit: "Regular Fit",
+        price: 590000,
         oldPrice: null,
         tag: "جدید",
         isSale: false,
-        desc: "دمپا راسته کلاسیک با پارچه دنیم ضخیم و مقاوم، دوخت صنعتی تمیز و رنگ ثابت.",
-        colors: [
-          { name: "آبی جین", hex: "#2563eb" },
-          { name: "مشکی", hex: "#111111" }
-        ],
-        sizes: ["31", "32", "33", "34", "36"],
-        image: ""
-      },
-      {
-        id: 3,
-        name: "پیراهن آکسفورد مردانه رگولار فیت",
-        category: "پیراهن",
-        fit: "Regular Fit",
-        price: 890000,
-        oldPrice: 1050000,
-        tag: "۱۵٪ تخفیف",
-        isSale: true,
-        desc: "۱۰۰٪ نخ‌پنبه تنفس‌پذیر با یقه دکمه‌دار، مناسب ست کردن با شلوار جین و کتان.",
-        colors: [
-          { name: "سفید", hex: "#f8fafc" },
-          { name: "آبی آسمانی", hex: "#93c5fd" },
-          { name: "سرمه‌ای", hex: "#1e3a8a" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: ""
-      },
-      {
-        id: 4,
-        name: "تیشرت بیسیک نخ‌پنبه سوپر",
-        category: "تیشرت و پولو",
-        fit: "Regular Fit",
-        price: 490000,
-        oldPrice: null,
-        tag: "اسنشیال",
-        isSale: false,
-        desc: "تیشرت یقه گرد با ضخامت استاندارد و بدون آبرفت، مناسب استفاده زیر کت جین و تک‌پوش.",
+        desc: "تیشرت لطیف و بدون آبرفت برند Kanirush مناسب استفاده روزمره.",
         colors: [
           { name: "مشکی", hex: "#111111" },
-          { name: "سفید", hex: "#ffffff" },
+          { name: "کرم", hex: "#e7e5e4" },
           { name: "سبز یشمی", hex: "#14532d" }
         ],
         sizes: ["M", "L", "XL", "XXL"],
-        image: ""
+        image: "images/kanirush/2.jpg"
       },
       {
-        id: 5,
-        name: "هودی دورس سه‌نخ باکس فیت",
-        category: "کت و هودی",
+        id: 3,
+        brand: "Equal",
+        name: "تیشرت قواره‌دار استریت اکوال",
+        category: "تیشرت و پولو",
         fit: "Relaxed / Baggy",
-        price: 1420000,
-        oldPrice: 1680000,
-        tag: "فروش ویژه",
+        price: 680000,
+        oldPrice: 790000,
+        tag: "تخفیف",
         isSale: true,
-        desc: "پارچه دورس سه‌نخ پنبه داخل کرکی گرم، قواره آزاد و مدرن استریت‌ویر.",
+        desc: "تیشرت مدرن برند Equal با پارچه ضخیم و تنخور باکس‌فیت جذاب.",
         colors: [
-          { name: "طوسی ملانژ", hex: "#9ca3af" },
-          { name: "مشکی", hex: "#18181b" },
+          { name: "ذغالی", hex: "#27272a" },
+          { name: "سفید", hex: "#ffffff" },
           { name: "سرمه‌ای", hex: "#0f2547" }
         ],
         sizes: ["M", "L", "XL"],
-        image: ""
+        image: "images/equal/1.jpg"
       },
       {
-        id: 6,
-        name: "کت جین مردانه آبی کلاسیک",
-        category: "کت و هودی",
+        id: 4,
+        brand: "Equal",
+        name: "پیراهن کژوال روزمره اکوال",
+        category: "پیراهن",
         fit: "Regular Fit",
-        price: 1890000,
+        price: 940000,
         oldPrice: null,
         tag: "جدید",
         isSale: false,
-        desc: "کت دنیم با دکمه‌های فلزی مقاوم و جیب‌های سینه کاربردی؛ استایل همیشه‌شیک پاییز و بهار.",
+        desc: "پیراهن مردانه Equal مناسب ست کردن با شلوار جین و کتان.",
         colors: [
-          { name: "آبی جین", hex: "#1d4ed8" },
-          { name: "ذغالی", hex: "#3f3f46" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: ""
-      },
-      {
-        id: 7,
-        name: "شلوار کارگو جیب‌دار بگ استایل",
-        category: "جین و شلوار",
-        fit: "Relaxed / Baggy",
-        price: 1250000,
-        oldPrice: 1450000,
-        tag: "تخفیف",
-        isSale: true,
-        desc: "کتان ضخیم با ۶ جیب کاربردی و قواره آزاد، مناسب استایل اسپرت و جوانان.",
-        colors: [
-          { name: "خاکی", hex: "#a8a29e" },
-          { name: "مشکی", hex: "#18181b" },
-          { name: "سبز ارتشی", hex: "#3f6212" }
-        ],
-        sizes: ["30", "32", "34", "36"],
-        image: ""
-      },
-      {
-        id: 8,
-        name: "پولوشرت جودون یقه بافت",
-        category: "تیشرت و پولو",
-        fit: "Slim Fit",
-        price: 780000,
-        oldPrice: null,
-        tag: "",
-        isSale: false,
-        desc: "پارچه جودون پنبه‌ای خنک با تنخور فیت و شیک روی شانه و بازو.",
-        colors: [
-          { name: "سرمه‌ای", hex: "#0f2547" },
-          { name: "کرم", hex: "#e7e5e4" },
+          { name: "طوسی", hex: "#71717a" },
           { name: "مشکی", hex: "#111111" }
         ],
         sizes: ["M", "L", "XL", "XXL"],
-        image: ""
+        image: "images/equal/2.jpg"
+      },
+      {
+        id: 5,
+        brand: "Kook Tricot",
+        name: "پولوشرت تریکو یقه‌دار کوک",
+        category: "تیشرت و پولو",
+        fit: "Slim Fit",
+        price: 890000,
+        oldPrice: 1050000,
+        tag: "ویژه",
+        isSale: true,
+        desc: "بافت ظریف و خنک برند Kook Tricot با تنخور فیت و شیک.",
+        colors: [
+          { name: "سرمه‌ای", hex: "#0f2547" },
+          { name: "کرم", hex: "#d6d3d1" },
+          { name: "مشکی", hex: "#18181b" }
+        ],
+        sizes: ["M", "L", "XL", "XXL"],
+        image: "images/kook/1.jpg"
+      },
+      {
+        id: 6,
+        brand: "Eight",
+        name: "پیراهن طرح‌دار و اسپرت Eight",
+        category: "پیراهن",
+        fit: "Slim Fit",
+        price: 920000,
+        oldPrice: null,
+        tag: "جدید",
+        isSale: false,
+        desc: "پیراهن شیک برند Eight با ایستایی عالی روی بدن و دوخت صنعتی.",
+        colors: [
+          { name: "سرمه‌ای", hex: "#1e3a8a" },
+          { name: "سفید", hex: "#f8fafc" }
+        ],
+        sizes: ["M", "L", "XL", "XXL"],
+        image: "images/eight/1.jpg"
+      },
+      {
+        id: 7,
+        brand: "Eight",
+        name: "تیشرت بیسیک اسلیم برند Eight",
+        category: "تیشرت و پولو",
+        fit: "Slim Fit",
+        price: 550000,
+        oldPrice: 650000,
+        tag: "فروش ویژه",
+        isSale: true,
+        desc: "تیشرت خوش‌فرم برند Eight مناسب استایل نیمه‌رسمی و زیر کت.",
+        colors: [
+          { name: "مشکی", hex: "#111111" },
+          { name: "سرمه‌ای", hex: "#0f2547" }
+        ],
+        sizes: ["M", "L", "XL"],
+        image: "images/eight/2.jpg"
+      },
+      {
+        id: 8,
+        brand: "Aymin Selection",
+        name: "شلوار جین مردانه اسلیم فیت",
+        category: "جین و شلوار",
+        fit: "Slim Fit",
+        price: 1290000,
+        oldPrice: null,
+        tag: "پرفروش",
+        isSale: false,
+        desc: "جین کشی باکیفیت با رنگ ثابت و دوخت مقاوم.",
+        colors: [
+          { name: "سرمه‌ای تیره", hex: "#172554" },
+          { name: "آبی جین", hex: "#2563eb" },
+          { name: "ذغالی", hex: "#27272a" }
+        ],
+        sizes: ["30", "31", "32", "33", "34", "36"],
+        image: "images/other/1.jpg"
       }
     ];
 
     let activeCategory = "همه";
     let activeFit = "همه";
+    let activeBrand = "همه";
     let onlySale = false;
     let searchQuery = "";
     let cart = JSON.parse(localStorage.getItem("aymin_cart_v2") || "[]");
 
-    // اسلایدر بالا
     let currentSlide = 0;
     function goSlide(idx) {
       currentSlide = idx;
@@ -1343,6 +1260,18 @@
       `;
     }
 
+    function mediaHtml(product, large = false) {
+      if (product.image) {
+        return `
+          <img src="${product.image}" alt="${product.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+          <div style="display:none; width:100%; height:100%; place-items:center;">
+            ${garmentPlaceholder(product.category, large)}
+          </div>
+        `;
+      }
+      return garmentPlaceholder(product.category, large);
+    }
+
     function formatToman(n) {
       return n.toLocaleString("fa-IR") + " تومان";
     }
@@ -1352,9 +1281,11 @@
       const filtered = products.filter(p => {
         const matchCat = activeCategory === "همه" || p.category === activeCategory;
         const matchFit = activeFit === "همه" || p.fit === activeFit;
+        const matchBrand = activeBrand === "همه" || p.brand === activeBrand;
         const matchSale = !onlySale || p.isSale;
-        const matchSearch = !searchQuery || p.name.includes(searchQuery) || p.category.includes(searchQuery) || p.fit.toLowerCase().includes(searchQuery.toLowerCase());
-        return matchCat && matchFit && matchSale && matchSearch;
+        const q = searchQuery.toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.category.includes(searchQuery);
+        return matchCat && matchFit && matchBrand && matchSale && matchSearch;
       });
 
       document.getElementById("resultCount").textContent = `${filtered.length.toLocaleString("fa-IR")} محصول`;
@@ -1369,8 +1300,9 @@
           <div class="p-media">
             ${p.tag ? `<span class="p-tag ${p.isSale ? 'sale' : ''}">${p.tag}</span>` : ""}
             <span class="p-fit-tag">${p.fit}</span>
-            ${p.image ? `<img src="${p.image}" alt="${p.name}" />` : garmentPlaceholder(p.category)}
+            ${mediaHtml(p, false)}
           </div>
+          <span class="p-brand-label">${p.brand}</span>
           <div class="p-swatches">
             ${p.colors.map(c => `<span class="swatch" style="background:${c.hex};" title="${c.name}"></span>`).join("")}
           </div>
@@ -1384,7 +1316,6 @@
       `).join("");
     }
 
-    // مودال محصول
     let modalProduct = null;
     let modalColor = "";
     let modalSize = "";
@@ -1394,10 +1325,8 @@
       modalColor = modalProduct.colors[0].name;
       modalSize = modalProduct.sizes[0];
 
-      document.getElementById("modalMedia").innerHTML = modalProduct.image
-        ? `<img src="${modalProduct.image}" alt="${modalProduct.name}" />`
-        : garmentPlaceholder(modalProduct.category, true);
-
+      document.getElementById("modalMedia").innerHTML = mediaHtml(modalProduct, true);
+      document.getElementById("modalBrand").textContent = `برند: ${modalProduct.brand}`;
       document.getElementById("modalFit").textContent = `قواره: ${modalProduct.fit}`;
       document.getElementById("modalTitle").textContent = modalProduct.name;
       document.getElementById("modalDesc").textContent = modalProduct.desc;
@@ -1440,7 +1369,7 @@
       } else {
         cart.push({
           id: modalProduct.id,
-          name: modalProduct.name,
+          name: `${modalProduct.name} (${modalProduct.brand})`,
           price: modalProduct.price,
           size: modalSize,
           color: modalColor,
@@ -1449,7 +1378,7 @@
       }
       saveCart();
       closeModal();
-      showToast(`«${modalProduct.name}» (${modalColor} - سایز ${modalSize}) به سبد اضافه شد`);
+      showToast(`به سبد خرید اضافه شد`);
     }
 
     function updateQty(idx, delta) {
@@ -1531,7 +1460,6 @@
       setTimeout(() => t.classList.remove("show"), 2300);
     }
 
-    // رویدادهای فیلتر
     function filterByNav(cat, btn) {
       onlySale = false;
       activeCategory = cat;
@@ -1560,6 +1488,19 @@
       renderProducts();
       document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
     }
+
+    function jumpBrand(brand) {
+      activeBrand = brand;
+      document.querySelectorAll("#brandTabs .brand-card").forEach(c => c.classList.toggle("active", c.dataset.brand === brand));
+      renderProducts();
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    }
+
+    document.getElementById("brandTabs").addEventListener("click", e => {
+      const card = e.target.closest(".brand-card");
+      if (!card) return;
+      jumpBrand(card.dataset.brand);
+    });
 
     document.getElementById("catTabs").addEventListener("click", e => {
       if (!e.target.classList.contains("f-tab")) return;
