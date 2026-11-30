@@ -4,7 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AYMIN SHOP | گالری جانقربانی - پوشاک مردانه</title>
-  <meta name="description" content="فروشگاه تخصصی پوشاک مردانه آیمین شاپ (گالری جانقربانی) - نمایندگی برندهای کانی راش، اکوال، کوک تریکوت و ایت - کلاله" />
+  <meta name="description" content="فروشگاه تخصصی پوشاک مردانه آیمین شاپ (گالری جانقربانی) - نمایندگی برندهای کانی راش، اکوال، کوک تریکوت و ایت - خرید حضوری در کلاله و ارسال به سراسر ایران" />
+  <meta property="og:title" content="AYMIN SHOP | گالری جانقربانی - پوشاک مردانه" />
+  <meta property="og:description" content="جدیدترین تیشرت، پیراهن و جین مردانه از برندهای Kanirush, Equal, Kook Tricot و Eight. ارسال به سراسر ایران و خرید حضوری در کلاله." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ayminshop.ir/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -75,30 +79,11 @@
       gap: 16px;
     }
 
-    .brand {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
+    .brand { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-main { font-size: 1.35rem; font-weight: 900; letter-spacing: 1.5px; color: var(--indigo); }
+    .brand-sub { font-size: 0.7rem; color: var(--muted); font-weight: 600; }
 
-    .brand-main {
-      font-size: 1.35rem;
-      font-weight: 900;
-      letter-spacing: 1.5px;
-      color: var(--indigo);
-    }
-
-    .brand-sub {
-      font-size: 0.7rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .main-nav {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
+    .main-nav { display: flex; align-items: center; gap: 22px; }
 
     .main-nav button {
       background: none;
@@ -119,12 +104,7 @@
 
     .main-nav button.sale-link { color: var(--sale); }
 
-    .header-tools {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
+    .header-tools { display: flex; align-items: center; gap: 10px; }
     .search-mini { width: 200px; }
 
     .search-mini input {
@@ -154,12 +134,7 @@
 
     .icon-btn:hover { border-color: var(--black); }
 
-    .cart-trigger {
-      background: var(--black);
-      color: #fff;
-      border-color: var(--black);
-    }
-
+    .cart-trigger { background: var(--black); color: #fff; border-color: var(--black); }
     .cart-trigger:hover { background: var(--indigo); border-color: var(--indigo); }
 
     .badge-num {
@@ -175,13 +150,7 @@
     }
 
     /* اسلایدر کمپین */
-    .hero-slider {
-      position: relative;
-      width: 100%;
-      overflow: hidden;
-      background: var(--indigo);
-      color: #fff;
-    }
+    .hero-slider { position: relative; width: 100%; overflow: hidden; background: var(--indigo); color: #fff; }
 
     .slides-track {
       display: flex;
@@ -191,12 +160,12 @@
 
     .slide {
       min-width: 100%;
-      min-height: 420px;
+      min-height: 410px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 52px 20px;
+      padding: 50px 20px;
       direction: rtl;
     }
 
@@ -205,27 +174,9 @@
     .slide-3 { background: linear-gradient(125deg, #1c1917 0%, #292524 55%, #44403c 100%); }
 
     .slide-content { max-width: 700px; }
-
-    .slide-kicker {
-      font-size: 0.8rem;
-      letter-spacing: 2px;
-      color: #bfdbfe;
-      margin-bottom: 12px;
-      font-weight: 700;
-    }
-
-    .slide h1, .slide h2 {
-      font-size: clamp(1.85rem, 4.2vw, 3rem);
-      font-weight: 900;
-      line-height: 1.25;
-      margin-bottom: 14px;
-    }
-
-    .slide p {
-      font-size: 0.96rem;
-      color: #e4e4e7;
-      margin-bottom: 24px;
-    }
+    .slide-kicker { font-size: 0.8rem; letter-spacing: 2px; color: #bfdbfe; margin-bottom: 12px; font-weight: 700; }
+    .slide h1, .slide h2 { font-size: clamp(1.8rem, 4.2vw, 2.95rem); font-weight: 900; line-height: 1.25; margin-bottom: 14px; }
+    .slide p { font-size: 0.96rem; color: #e4e4e7; margin-bottom: 24px; }
 
     .cta-sharp {
       display: inline-block;
@@ -250,93 +201,62 @@
       gap: 8px;
     }
 
-    .dot {
-      width: 24px;
-      height: 3px;
-      background: rgba(255,255,255,0.35);
-      border: none;
-      cursor: pointer;
-      transition: 0.25s;
-    }
-
+    .dot { width: 24px; height: 3px; background: rgba(255,255,255,0.35); border: none; cursor: pointer; transition: 0.25s; }
     .dot.active { background: #ffffff; width: 38px; }
 
-    /* بخش برندها (Kanirush, Equal, Kook Tricot, Eight) */
-    .brands-bar {
-      border-bottom: 1px solid var(--border);
-      background: #ffffff;
-      padding: 26px 0;
-    }
+    /* بخش برندها با پشتیبانی از لوگوی واقعی */
+    .brands-bar { border-bottom: 1px solid var(--border); background: #ffffff; padding: 26px 0; }
+    .brands-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+    .brands-head h2 { font-size: 1.05rem; font-weight: 800; }
 
-    .brands-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .brands-head h2 {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--black);
-    }
-
-    .brands-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 10px;
-    }
+    .brands-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
 
     .brand-card {
       border: 1px solid var(--border);
       background: var(--surface-alt);
-      padding: 14px 10px;
+      padding: 12px 10px;
       text-align: center;
       cursor: pointer;
       transition: 0.2s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 82px;
+      gap: 4px;
     }
 
-    .brand-card strong {
-      display: block;
-      font-size: 0.95rem;
-      letter-spacing: 0.8px;
-      color: var(--indigo);
+    .brand-logo-box {
+      background: #ffffff;
+      padding: 6px 12px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      min-width: 110px;
     }
 
-    .brand-card span {
-      font-size: 0.74rem;
-      color: var(--muted);
+    .brand-logo-box img {
+      max-height: 28px;
+      max-width: 110px;
+      object-fit: contain;
     }
 
-    .brand-card.active, .brand-card:hover {
-      background: var(--indigo);
-      border-color: var(--indigo);
-    }
+    .brand-card strong { font-size: 0.94rem; letter-spacing: 0.8px; color: var(--indigo); }
+    .brand-card span { font-size: 0.72rem; color: var(--muted); }
 
+    .brand-card.active, .brand-card:hover { background: var(--indigo); border-color: var(--indigo); }
     .brand-card.active strong, .brand-card:hover strong { color: #ffffff; }
     .brand-card.active span, .brand-card:hover span { color: #dbeafe; }
 
-    /* بخش کاشی دسته‌بندی */
+    /* کاشی دسته‌بندی */
     .section-pad { padding: 40px 0; }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 20px;
-      gap: 12px;
-    }
-
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 20px; gap: 12px; }
     .section-head h2 { font-size: 1.35rem; font-weight: 800; }
     .section-head span { font-size: 0.84rem; color: var(--muted); }
 
-    .cat-tiles {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-    }
+    .cat-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 
     .cat-tile {
       position: relative;
@@ -352,41 +272,21 @@
     }
 
     .cat-tile:hover { border-color: var(--indigo); transform: translateY(-3px); }
-
     .tile-bg-1 { background: linear-gradient(180deg, #f1f5f9 0%, #dbeafe 100%); }
     .tile-bg-2 { background: linear-gradient(180deg, #f4f4f5 0%, #e4e4e7 100%); }
     .tile-bg-3 { background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%); }
     .tile-bg-4 { background: linear-gradient(180deg, #fafaf9 0%, #e7e5e4 100%); }
 
-    .tile-icon {
-      position: absolute;
-      top: 42%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      opacity: 0.2;
-    }
-
+    .tile-icon { position: absolute; top: 42%; left: 50%; transform: translate(-50%, -50%); opacity: 0.2; }
     .cat-tile h3 { font-size: 1.08rem; font-weight: 800; position: relative; z-index: 2; }
     .cat-tile small { font-size: 0.78rem; color: var(--indigo); font-weight: 700; position: relative; z-index: 2; }
 
     /* راهنمای فیت */
-    .fit-strip {
-      background: var(--surface-alt);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      padding: 30px 0;
-    }
-
+    .fit-strip { background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 30px 0; }
     .fit-header { text-align: center; margin-bottom: 18px; }
     .fit-header h2 { font-size: 1.25rem; font-weight: 800; color: var(--indigo); }
     .fit-header p { font-size: 0.85rem; color: var(--muted); }
-
-    .fit-pills {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-    }
+    .fit-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 
     .fit-pill {
       background: #fff;
@@ -407,37 +307,13 @@
     .fit-pill.active span, .fit-pill:hover span { color: #dbeafe; }
 
     /* کاتالوگ محصولات */
-    .catalog-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 22px;
-    }
-
+    .catalog-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 
-    .f-tab {
-      background: #fff;
-      border: 1px solid var(--border);
-      padding: 7px 14px;
-      font-size: 0.83rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: 0.15s;
-    }
-
+    .f-tab { background: #fff; border: 1px solid var(--border); padding: 7px 14px; font-size: 0.83rem; font-weight: 600; cursor: pointer; transition: 0.15s; }
     .f-tab.active, .f-tab:hover { background: var(--black); color: #fff; border-color: var(--black); }
 
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
+    .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
     .p-card { display: flex; flex-direction: column; background: #fff; cursor: pointer; }
 
     .p-media {
@@ -450,55 +326,18 @@
       margin-bottom: 10px;
     }
 
-    .p-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.35s ease;
-    }
-
+    .p-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
     .p-card:hover .p-media img { transform: scale(1.04); }
 
-    .p-tag {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: var(--black);
-      color: #fff;
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      z-index: 2;
-    }
-
+    .p-tag { position: absolute; top: 10px; right: 10px; background: var(--black); color: #fff; font-size: 0.7rem; font-weight: 700; padding: 3px 8px; z-index: 2; }
     .p-tag.sale { background: var(--sale); }
 
-    .p-fit-tag {
-      position: absolute;
-      bottom: 10px;
-      left: 10px;
-      background: rgba(255,255,255,0.92);
-      color: var(--indigo);
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      z-index: 2;
-    }
-
-    .p-brand-label {
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.8px;
-      color: var(--indigo);
-      text-transform: uppercase;
-      margin-bottom: 2px;
-    }
+    .p-fit-tag { position: absolute; bottom: 10px; left: 10px; background: rgba(255,255,255,0.92); color: var(--indigo); font-size: 0.7rem; font-weight: 700; padding: 2px 8px; z-index: 2; }
+    .p-brand-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.8px; color: var(--indigo); text-transform: uppercase; margin-bottom: 2px; }
 
     .p-swatches { display: flex; gap: 6px; margin-bottom: 6px; }
     .swatch { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.2); }
-
     .p-title { font-size: 0.9rem; font-weight: 600; margin-bottom: 4px; line-height: 1.45; }
-
     .p-price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
     .p-price { font-size: 0.95rem; font-weight: 800; color: var(--black); }
     .p-old-price { font-size: 0.8rem; color: var(--muted); text-decoration: line-through; }
@@ -532,161 +371,84 @@
     .boutique-banner h2 { font-size: 1.38rem; font-weight: 800; color: var(--indigo); margin-bottom: 8px; }
     .boutique-info { display: grid; gap: 8px; margin-top: 14px; font-size: 0.92rem; }
     .boutique-btns { display: grid; gap: 9px; }
+    .map-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
 
-    .map-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-    }
-
-    .btn-block {
-      display: block;
-      text-align: center;
-      padding: 11px 14px;
-      font-weight: 700;
-      font-size: 0.86rem;
-    }
-
+    .btn-block { display: block; text-align: center; padding: 11px 14px; font-weight: 700; font-size: 0.86rem; }
     .btn-indigo { background: var(--indigo); color: #fff; }
     .btn-wa { background: var(--success); color: #fff; }
     .btn-map { background: #1d4ed8; color: #fff; }
     .btn-line { border: 1px solid var(--black); color: var(--black); background: #fff; }
 
+    /* سوالات متداول (FAQ) */
+    .faq-list { display: grid; gap: 10px; max-width: 900px; }
+
+    .faq-item { border: 1px solid var(--border); background: #fff; }
+
+    .faq-q {
+      width: 100%;
+      text-align: right;
+      background: none;
+      border: none;
+      padding: 15px 18px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-plus { transform: rotate(45deg); }
+    .faq-plus { font-size: 1.2rem; transition: 0.2s; }
+
     /* فوتر */
-    footer {
-      background: #111111;
-      color: #d4d4d8;
-      padding: 46px 0 24px;
-      font-size: 0.84rem;
-    }
-
-    .footer-cols {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 26px;
-      margin-bottom: 32px;
-    }
-
+    footer { background: #111111; color: #d4d4d8; padding: 46px 0 24px; font-size: 0.84rem; }
+    .footer-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-bottom: 32px; }
     .footer-cols h4 { color: #ffffff; font-size: 0.92rem; font-weight: 800; margin-bottom: 12px; }
     .footer-cols ul { list-style: none; display: grid; gap: 7px; color: #a1a1aa; }
     .footer-cols a:hover { color: #ffffff; }
+    .footer-bottom { border-top: 1px solid #27272a; padding-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #71717a; font-size: 0.78rem; }
 
-    .footer-bottom {
-      border-top: 1px solid #27272a;
-      padding-top: 18px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      color: #71717a;
-      font-size: 0.78rem;
-    }
-
-    /* مودال محصول */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.62);
-      z-index: 100;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
+    /* مودال محصول + گالری عکس */
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 100; display: none; align-items: center; justify-content: center; padding: 16px; }
     .modal-backdrop.open { display: flex; }
 
-    .product-modal {
-      background: #fff;
-      width: 100%;
-      max-width: 820px;
-      max-height: 92vh;
-      overflow-y: auto;
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      position: relative;
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      width: 34px;
-      height: 34px;
-      background: #fff;
-      border: 1px solid var(--border);
-      cursor: pointer;
-      font-size: 1.1rem;
-      z-index: 5;
-    }
-
-    .modal-media {
-      background: var(--surface-alt);
-      min-height: 360px;
-      display: grid;
-      place-items: center;
-    }
-
+    .product-modal { background: #fff; width: 100%; max-width: 840px; max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 0.9fr 1.1fr; position: relative; }
+    .modal-close { position: absolute; top: 12px; left: 12px; width: 34px; height: 34px; background: #fff; border: 1px solid var(--border); cursor: pointer; font-size: 1.1rem; z-index: 5; }
+    .modal-media-wrap { display: flex; flex-direction: column; background: var(--surface-alt); }
+    .modal-media { min-height: 350px; flex: 1; display: grid; place-items: center; }
     .modal-media img { width: 100%; height: 100%; object-fit: cover; }
 
-    .modal-body { padding: 26px; display: flex; flex-direction: column; gap: 13px; }
+    .modal-thumbs { display: flex; gap: 6px; padding: 8px; background: #fff; border-top: 1px solid var(--border); justify-content: center; }
+    .thumb-btn { border: 1px solid var(--border); background: #fff; padding: 4px 10px; font-size: 0.75rem; cursor: pointer; }
+    .thumb-btn.active { background: var(--indigo); color: #fff; border-color: var(--indigo); }
 
-    .modal-fit {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--indigo);
-      background: #eff6ff;
-      padding: 3px 10px;
-      width: fit-content;
-    }
-
+    .modal-body { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+    .modal-fit { display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--indigo); background: #eff6ff; padding: 3px 10px; width: fit-content; }
     .option-label { font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; display: block; }
     .color-choices, .size-choices { display: flex; flex-wrap: wrap; gap: 8px; }
 
-    .color-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 11px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 0.8rem;
-      cursor: pointer;
-    }
-
+    .color-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border: 1px solid var(--border); background: #fff; font-size: 0.8rem; cursor: pointer; }
     .color-chip.selected { border-color: var(--black); font-weight: 700; background: #f4f4f5; }
-
-    .size-box {
-      min-width: 44px;
-      padding: 7px 10px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
+    .size-box { min-width: 44px; padding: 7px 10px; border: 1px solid var(--border); background: #fff; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
     .size-box.selected { background: var(--black); color: #fff; border-color: var(--black); }
 
-    .size-guide-toggle {
-      background: none;
-      border: none;
-      color: var(--indigo);
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: underline;
-      cursor: pointer;
-      text-align: right;
-      width: fit-content;
-    }
-
+    .size-guide-toggle { background: none; border: none; color: var(--indigo); font-size: 0.8rem; font-weight: 700; text-decoration: underline; cursor: pointer; text-align: right; width: fit-content; }
     .size-table { display: none; width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 6px; }
     .size-table.open { display: table; }
     .size-table th, .size-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
     .size-table th { background: var(--surface-alt); }
 
-    /* سبد خرید */
+    /* سبد خرید حرفه‌ای */
     .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 90; display: none; }
     .overlay.open { display: block; }
 
@@ -695,7 +457,7 @@
       top: 0;
       left: 0;
       width: 100%;
-      max-width: 410px;
+      max-width: 420px;
       height: 100vh;
       background: #fff;
       z-index: 110;
@@ -706,42 +468,41 @@
     }
 
     .cart-drawer.open { transform: translateX(0); }
-    .cart-head { padding: 18px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
-    .cart-items { flex: 1; overflow-y: auto; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; }
-    .cart-item { border: 1px solid var(--border); padding: 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .qty-box { display: flex; align-items: center; gap: 8px; }
-    .qty-btn { width: 26px; height: 26px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 700; }
+    .cart-head { padding: 16px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .free-ship-bar { background: #eff6ff; color: var(--indigo); font-size: 0.78rem; font-weight: 700; padding: 8px 16px; text-align: center; border-bottom: 1px solid var(--border); }
 
-    .cart-foot {
-      padding: 16px 20px;
-      border-top: 1px solid var(--border);
-      background: var(--surface-alt);
-      display: grid;
-      gap: 9px;
-    }
+    .cart-items { flex: 1; overflow-y: auto; padding: 14px 20px; display: flex; flex-direction: column; gap: 10px; }
+    .cart-item { border: 1px solid var(--border); padding: 11px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .qty-box { display: flex; align-items: center; gap: 7px; }
+    .qty-btn { width: 25px; height: 25px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 700; }
 
-    .cart-foot input, .cart-foot textarea, .cart-foot select {
-      width: 100%;
-      padding: 9px 11px;
-      border: 1px solid #d4d4d8;
-      background: #fff;
-      font-size: 0.84rem;
-    }
+    .cart-foot { padding: 14px 20px; border-top: 1px solid var(--border); background: var(--surface-alt); display: grid; gap: 8px; max-height: 58vh; overflow-y: auto; }
+    .cart-foot input, .cart-foot textarea, .cart-foot select { width: 100%; padding: 8px 10px; border: 1px solid #d4d4d8; background: #fff; font-size: 0.82rem; }
 
-    .toast {
+    .coupon-row { display: flex; gap: 6px; }
+    .coupon-row button { background: var(--black); color: #fff; border: none; padding: 0 14px; font-size: 0.8rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
+
+    .summary-rows { font-size: 0.82rem; display: grid; gap: 4px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+    .summary-line { display: flex; justify-content: space-between; }
+
+    /* دکمه شناور واتساپ */
+    .wa-float {
       position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: var(--black);
+      bottom: 20px;
+      left: 20px;
+      z-index: 80;
+      background: var(--success);
       color: #fff;
-      padding: 10px 18px;
-      font-size: 0.86rem;
-      z-index: 140;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s;
+      padding: 10px 16px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
+    .toast { position: fixed; bottom: 22px; right: 22px; background: var(--black); color: #fff; padding: 10px 18px; font-size: 0.86rem; z-index: 140; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
     .toast.show { opacity: 1; }
 
     @media (max-width: 960px) {
@@ -756,8 +517,9 @@
 
     @media (max-width: 560px) {
       .search-mini { display: none; }
-      .slide { min-height: 350px; padding: 38px 16px; }
+      .slide { min-height: 340px; padding: 36px 16px; }
       .map-row, .footer-cols { grid-template-columns: 1fr; }
+      .wa-float { bottom: 14px; left: 14px; font-size: 0.76rem; padding: 8px 13px; }
     }
   </style>
 </head>
@@ -765,7 +527,7 @@
 
   <!-- نوار بالا -->
   <div class="promo-bar">
-    گالری جانقربانی (کلاله، خیابان فراغی هفتم) | ارسال به سراسر ایران | پشتیبانی واتساپ:
+    گالری جانقربانی (کلاله، خیابان فراغی هفتم) | ارسال رایگان بالای ۲ میلیون تومان | پشتیبانی:
     <a href="https://wa.me/989115238561" target="_blank" rel="noopener" dir="ltr">0911 523 8561</a>
   </div>
 
@@ -822,7 +584,7 @@
         <div class="slide-content">
           <div class="slide-kicker">KALALEH BOUTIQUE</div>
           <h2>خرید حضوری و مسیریابی مستقیم روی نقشه</h2>
-          <p>شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی — همه روزه آماده خدمت‌رسانی به شما هستیم.</p>
+          <p>شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی — ارسال رایگان سفارش‌های بالای ۲ میلیون تومان.</p>
           <a href="#contact" class="cta-sharp">مسیریابی و تماس</a>
         </div>
       </div>
@@ -834,12 +596,12 @@
     </div>
   </section>
 
-  <!-- بخش برندهای موجود -->
+  <!-- بخش برندها با لوگوی واقعی -->
   <section class="brands-bar" id="brands">
     <div class="container">
       <div class="brands-head">
         <h2>برندهای منتخب گالری جانقربانی</h2>
-        <span style="font-size:0.82rem; color:var(--muted);">برای فیلتر کردن محصولات روی نام برند کلیک کنید</span>
+        <span style="font-size:0.82rem; color:var(--muted);">برای فیلتر کردن محصولات روی برند کلیک کنید</span>
       </div>
       <div class="brands-grid" id="brandTabs">
         <div class="brand-card active" data-brand="همه">
@@ -847,19 +609,31 @@
           <span>نمایش همه برندها</span>
         </div>
         <div class="brand-card" data-brand="Kanirush">
-          <strong>KANIRUSH</strong>
+          <div class="brand-logo-box">
+            <img src="images/logos/kanirush.png" alt="Kanirush" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
+          </div>
+          <strong style="display:none;">KANIRUSH</strong>
           <span>کانی راش (تیشرت و پیراهن)</span>
         </div>
         <div class="brand-card" data-brand="Equal">
-          <strong>EQUAL</strong>
+          <div class="brand-logo-box">
+            <img src="images/logos/equal.png" alt="Equal" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
+          </div>
+          <strong style="display:none;">EQUAL</strong>
           <span>اکوال (تیشرت و پیراهن)</span>
         </div>
         <div class="brand-card" data-brand="Kook Tricot">
-          <strong>KOOK TRICOT</strong>
+          <div class="brand-logo-box">
+            <img src="images/logos/kook.png" alt="Kook Tricot" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
+          </div>
+          <strong style="display:none;">KOOK TRICOT</strong>
           <span>کوک تریکوت (تریکو و بافت)</span>
         </div>
         <div class="brand-card" data-brand="Eight">
-          <strong>EIGHT</strong>
+          <div class="brand-logo-box">
+            <img src="images/logos/eight.png" alt="Eight" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
+          </div>
+          <strong style="display:none;">EIGHT</strong>
           <span>ایت (پیراهن و کژوال)</span>
         </div>
       </div>
@@ -948,15 +722,44 @@
         </div>
         <div class="boutique-btns">
           <div class="map-row">
-            <a href="https://balad.ir/search?q=%DA%AF%D8%A7%D9%84%D8%B1%DB%8C+%D8%AC%D8%A7%D9%86%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C+%DA%A9%D9%84%D8%A7%D9%84%D9%87" target="_blank" rel="noopener" class="btn-block btn-map">
-              مسیریابی با نقشه بلد
-            </a>
-            <a href="https://www.google.com/maps/search/?api=1&query=%DA%A9%D9%84%D8%A7%D9%84%D9%87+%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86+%D9%81%D8%B1%D8%A7%D8%BA%DB%8C+%D9%87%D9%81%D8%AA%D9%85+%DA%AF%D8%A7%D9%84%D8%B1%DB%8C+%D8%AC%D8%A7%D9%86%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C" target="_blank" rel="noopener" class="btn-block btn-indigo">
-              مسیریابی با گوگل‌مپ
-            </a>
+            <a href="https://balad.ir/search?q=%DA%AF%D8%A7%D9%84%D8%B1%DB%8C+%D8%AC%D8%A7%D9%86%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C+%DA%A9%D9%84%D8%A7%D9%84%D9%87" target="_blank" rel="noopener" class="btn-block btn-map">مسیریابی با نقشه بلد</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=%DA%A9%D9%84%D8%A7%D9%84%D9%87+%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86+%D9%81%D8%B1%D8%A7%D8%BA%DB%8C+%D9%87%D9%81%D8%AA%D9%85+%DA%AF%D8%A7%D9%84%D8%B1%DB%8C+%D8%AC%D8%A7%D9%86%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C" target="_blank" rel="noopener" class="btn-block btn-indigo">مسیریابی با گوگل‌مپ</a>
           </div>
           <a href="https://wa.me/989115238561" target="_blank" rel="noopener" class="btn-block btn-wa">گفتگو و ثبت سفارش در واتساپ</a>
           <a href="https://instagram.com/gallery_janghoorbani" target="_blank" rel="noopener" class="btn-block btn-line">پیج اینستاگرام @gallery_janghoorbani</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- سوالات متداول -->
+  <section class="section-pad" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <h2>سوالات متداول مشتریان</h2>
+        <span>پاسخ سریع قبل از خرید</span>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+            <span>چطور مطمئن بشم سایز انتخابی کاملاً اندازه منه؟</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">داخل صفحه هر محصول جدول راهنمای سایز وجود داره. علاوه بر این، قبل از ارسال سفارش، از طریق واتساپ قد و وزن شما رو می‌پرسیم تا دقیق‌ترین سایز براتون ارسال بشه.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+            <span>ارسال به شهرهای دیگه چند روز طول می‌کشه و هزینه‌اش چقدره؟</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">سفارش‌ها از طریق پست پیشتاز یا تیپاکس ارسال میشن و معمولاً بین ۲ تا ۴ روز کاری به دستتون می‌رسن. برای خریدهای بالای ۲ میلیون تومان ارسال کاملاً رایگان است.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+            <span>آیا امکان تعویض سایز و خرید حضوری وجود داره؟</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">بله، تمام کارها با ضمانت اصالت و کیفیت ارائه میشن و در صورت عدم تغییر وضعیت لباس و حفظ تگ، تا ۷ روز امکان هماهنگی برای تعویض سایز وجود داره. همچنین ساکنین کلاله و اطراف می‌تونن حضوری تشریف بیارن به گالری جانقربانی.</div>
         </div>
       </div>
     </div>
@@ -1003,11 +806,19 @@
     </div>
   </footer>
 
+  <!-- دکمه شناور واتساپ -->
+  <a href="https://wa.me/989115238561" target="_blank" rel="noopener" class="wa-float">
+    مشاوره سایز در واتساپ
+  </a>
+
   <!-- مودال محصول -->
   <div class="modal-backdrop" id="productModalBackdrop" onclick="if(event.target===this) closeModal()">
     <div class="product-modal">
       <button class="modal-close" onclick="closeModal()">✕</button>
-      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-media-wrap">
+        <div class="modal-media" id="modalMedia"></div>
+        <div class="modal-thumbs" id="modalThumbs"></div>
+      </div>
       <div class="modal-body">
         <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
           <span class="modal-fit" id="modalBrand"></span>
@@ -1056,15 +867,22 @@
       <h3>سبد خرید شما</h3>
       <button onclick="toggleCart(false)" style="background:none; border:none; font-size:1.2rem; cursor:pointer;">✕</button>
     </div>
+    <div class="free-ship-bar" id="freeShipBar"></div>
     <div class="cart-items" id="cartItems"></div>
     <div class="cart-foot">
-      <div style="display:flex; justify-content:space-between; font-weight:800; font-size:0.98rem;">
-        <span>جمع کل سفارش:</span>
-        <span id="cartTotal">۰ تومان</span>
+      <div class="coupon-row">
+        <input type="text" id="couponInput" placeholder="کد تخفیف (مثلاً AYMIN10)" />
+        <button onclick="applyCoupon()">اعمال</button>
       </div>
-      <select id="deliveryMethod">
+      <div class="summary-rows">
+        <div class="summary-line"><span>جمع کالاها:</span><span id="cartSubtotal">۰ تومان</span></div>
+        <div class="summary-line" id="discountRow" style="display:none; color:var(--sale);"><span>تخفیف:</span><span id="cartDiscount">۰ تومان</span></div>
+        <div class="summary-line"><span>هزینه ارسال:</span><span id="cartShipping">۰ تومان</span></div>
+        <div class="summary-line" style="font-weight:800; font-size:0.95rem; padding-top:4px;"><span>مبلغ قابل پرداخت:</span><span id="cartTotal">۰ تومان</span></div>
+      </div>
+      <select id="deliveryMethod" onchange="renderCart()">
         <option value="ارسال با پست پیشتاز / تیپاکس">روش تحویل: ارسال پستی به سراسر ایران</option>
-        <option value="تحویل حضوری (کلاله - گالری جانقربانی)">روش تحویل: مراجعه حضوری (گالری جانقربانی)</option>
+        <option value="تحویل حضوری (کلاله - گالری جانقربانی)">روش تحویل: مراجعه حضوری (گالری جانقربانی - رایگان)</option>
       </select>
       <input type="text" id="custName" placeholder="نام و نام خانوادگی" />
       <input type="tel" id="custPhone" placeholder="شماره تماس" />
@@ -1077,10 +895,13 @@
   <div class="toast" id="toast">به سبد خرید اضافه شد</div>
 
   <script>
+    // ======= تنظیمات فروشگاه (به راحتی قابل ویرایش) =======
     const WHATSAPP_NUMBER = "989115238561";
+    const SHIPPING_FEE = 85000;               // هزینه ارسال پستی (تومان)
+    const FREE_SHIPPING_THRESHOLD = 2000000;  // سقف ارسال رایگان (۲ میلیون تومان)
+    const COUPONS = { "AYMIN10": 10 };        // کد تخفیف و درصد آن
 
-    // محصولات متصل به پوشه اختصاصی هر برند در گیت‌هاب
-    // هر وقت عکس را با اسم 1.jpg و 2.jpg در پوشه برندش آپلود کنی، خودکار نمایش داده می‌شود!
+    // ======= لیست محصولات =======
     const products = [
       {
         id: 1,
@@ -1099,7 +920,8 @@
           { name: "آبی آسمانی", hex: "#93c5fd" }
         ],
         sizes: ["M", "L", "XL", "XXL"],
-        image: "images/kanirush/1.jpg"
+        image: "images/kanirush/1.jpg",
+        gallery: ["images/kanirush/1.jpg", "images/kanirush/1-2.jpg"]
       },
       {
         id: 2,
@@ -1238,6 +1060,7 @@
     let activeBrand = "همه";
     let onlySale = false;
     let searchQuery = "";
+    let appliedCoupon = null;
     let cart = JSON.parse(localStorage.getItem("aymin_cart_v2") || "[]");
 
     let currentSlide = 0;
@@ -1260,16 +1083,16 @@
       `;
     }
 
-    function mediaHtml(product, large = false) {
-      if (product.image) {
+    function mediaHtml(src, cat, name, large = false) {
+      if (src) {
         return `
-          <img src="${product.image}" alt="${product.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+          <img src="${src}" alt="${name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
           <div style="display:none; width:100%; height:100%; place-items:center;">
-            ${garmentPlaceholder(product.category, large)}
+            ${garmentPlaceholder(cat, large)}
           </div>
         `;
       }
-      return garmentPlaceholder(product.category, large);
+      return garmentPlaceholder(cat, large);
     }
 
     function formatToman(n) {
@@ -1300,7 +1123,7 @@
           <div class="p-media">
             ${p.tag ? `<span class="p-tag ${p.isSale ? 'sale' : ''}">${p.tag}</span>` : ""}
             <span class="p-fit-tag">${p.fit}</span>
-            ${mediaHtml(p, false)}
+            ${mediaHtml(p.image, p.category, p.name, false)}
           </div>
           <span class="p-brand-label">${p.brand}</span>
           <div class="p-swatches">
@@ -1319,13 +1142,15 @@
     let modalProduct = null;
     let modalColor = "";
     let modalSize = "";
+    let modalImgIndex = 0;
 
     function openProductModal(id) {
       modalProduct = products.find(p => p.id === id);
       modalColor = modalProduct.colors[0].name;
       modalSize = modalProduct.sizes[0];
+      modalImgIndex = 0;
 
-      document.getElementById("modalMedia").innerHTML = mediaHtml(modalProduct, true);
+      renderModalMedia();
       document.getElementById("modalBrand").textContent = `برند: ${modalProduct.brand}`;
       document.getElementById("modalFit").textContent = `قواره: ${modalProduct.fit}`;
       document.getElementById("modalTitle").textContent = modalProduct.name;
@@ -1338,6 +1163,20 @@
       renderModalOptions();
       document.getElementById("sizeTable").classList.remove("open");
       document.getElementById("productModalBackdrop").classList.add("open");
+    }
+
+    function renderModalMedia() {
+      const imgs = modalProduct.gallery && modalProduct.gallery.length ? modalProduct.gallery : [modalProduct.image];
+      document.getElementById("modalMedia").innerHTML = mediaHtml(imgs[modalImgIndex], modalProduct.category, modalProduct.name, true);
+      const thumbsEl = document.getElementById("modalThumbs");
+      if (imgs.length > 1) {
+        thumbsEl.style.display = "flex";
+        thumbsEl.innerHTML = imgs.map((_, idx) => `
+          <button class="thumb-btn ${idx === modalImgIndex ? 'active' : ''}" onclick="modalImgIndex=${idx}; renderModalMedia();">تصویر ${idx + 1}</button>
+        `).join("");
+      } else {
+        thumbsEl.style.display = "none";
+      }
     }
 
     function openSizeGuideOnly() {
@@ -1378,7 +1217,7 @@
       }
       saveCart();
       closeModal();
-      showToast(`به سبد خرید اضافه شد`);
+      showToast("به سبد خرید اضافه شد");
     }
 
     function updateQty(idx, delta) {
@@ -1392,11 +1231,57 @@
       renderCart();
     }
 
+    function applyCoupon() {
+      const code = document.getElementById("couponInput").value.trim().toUpperCase();
+      if (!code) return;
+      if (COUPONS[code]) {
+        appliedCoupon = { code, percent: COUPONS[code] };
+        showToast(`کد تخفیف ${code} (${COUPONS[code]}٪) اعمال شد`);
+        renderCart();
+      } else {
+        showToast("کد تخفیف معتبر نیست");
+      }
+    }
+
+    function getCartTotals() {
+      const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = appliedCoupon ? Math.round(subtotal * appliedCoupon.percent / 100) : 0;
+      const afterDiscount = subtotal - discount;
+      const delivery = document.getElementById("deliveryMethod").value;
+      const isPickup = delivery.includes("حضوری");
+      const shipping = !cart.length || isPickup || afterDiscount >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_FEE;
+      return { subtotal, discount, afterDiscount, shipping, total: afterDiscount + shipping, isPickup };
+    }
+
     function renderCart() {
       const count = cart.reduce((s, i) => s + i.qty, 0);
-      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const totals = getCartTotals();
+
       document.getElementById("cartCount").textContent = count.toLocaleString("fa-IR");
-      document.getElementById("cartTotal").textContent = formatToman(total);
+      document.getElementById("cartSubtotal").textContent = formatToman(totals.subtotal);
+      document.getElementById("cartTotal").textContent = formatToman(totals.total);
+
+      const discRow = document.getElementById("discountRow");
+      if (totals.discount > 0) {
+        discRow.style.display = "flex";
+        document.getElementById("cartDiscount").textContent = `-${formatToman(totals.discount)}`;
+      } else {
+        discRow.style.display = "none";
+      }
+
+      document.getElementById("cartShipping").textContent = totals.shipping === 0 ? "رایگان" : formatToman(totals.shipping);
+
+      const shipBar = document.getElementById("freeShipBar");
+      if (!cart.length) {
+        shipBar.textContent = `ارسال رایگان برای خریدهای بالای ${formatToman(FREE_SHIPPING_THRESHOLD)}`;
+      } else if (totals.isPickup) {
+        shipBar.textContent = "تحویل حضوری در گالری جانقربانی (کلاله) — رایگان";
+      } else if (totals.afterDiscount >= FREE_SHIPPING_THRESHOLD) {
+        shipBar.textContent = "تبریک! ارسال سفارش شما رایگان شد";
+      } else {
+        const diff = FREE_SHIPPING_THRESHOLD - totals.afterDiscount;
+        shipBar.textContent = `فقط ${formatToman(diff)} تا ارسال رایگان!`;
+      }
 
       const box = document.getElementById("cartItems");
       if (!cart.length) {
@@ -1431,13 +1316,17 @@
       const name = document.getElementById("custName").value.trim() || "ثبت نشده";
       const phone = document.getElementById("custPhone").value.trim() || "ثبت نشده";
       const address = document.getElementById("custAddress").value.trim() || "ثبت نشده";
-      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const totals = getCartTotals();
 
       let text = "سلام! سفارش جدید از سایت آیمین شاپ (گالری جانقربانی):\n\n";
       cart.forEach((i, idx) => {
         text += `${idx + 1}. ${i.name} | رنگ: ${i.color} | سایز: ${i.size} | تعداد: ${i.qty} | ${formatToman(i.price * i.qty)}\n`;
       });
-      text += `\nجمع کل: ${formatToman(total)}\n${delivery}\nنام: ${name}\nتلفن: ${phone}\nآدرس: ${address}`;
+      text += `\nجمع کالاها: ${formatToman(totals.subtotal)}`;
+      if (totals.discount > 0) text += `\nتخفیف (${appliedCoupon.code}): -${formatToman(totals.discount)}`;
+      text += `\nهزینه ارسال: ${totals.shipping === 0 ? "رایگان" : formatToman(totals.shipping)}`;
+      text += `\nمبلغ نهایی: ${formatToman(totals.total)}`;
+      text += `\n${delivery}\nنام: ${name}\nتلفن: ${phone}\nآدرس: ${address}`;
       return text;
     }
 
