@@ -6,7 +6,7 @@
   <title>AYMIN SHOP | گالری جانقربانی - پوشاک مردانه</title>
   <meta name="description" content="فروشگاه تخصصی پوشاک مردانه آیمین شاپ (گالری جانقربانی) - نمایندگی برندهای کانی راش، اکوال، کوک تریکوت و ایت - خرید حضوری در کلاله و ارسال به سراسر ایران" />
   <meta property="og:title" content="AYMIN SHOP | گالری جانقربانی - پوشاک مردانه" />
-  <meta property="og:description" content="جدیدترین تیشرت، پیراهن و جین مردانه از برندهای Kanirush, Equal, Kook Tricot و Eight. ارسال به سراسر ایران و خرید حضوری در کلاله." />
+  <meta property="og:description" content="جدیدترین تیشرت، پیراهن و جین مردانه از برندهای Kanirush, Equal, Kook Tricot و Eight - ارسال به سراسر ایران و خرید حضوری در کلاله" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ayminshop.ir/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -76,12 +76,12 @@
       align-items: center;
       justify-content: space-between;
       height: 68px;
-      gap: 16px;
+      gap: 14px;
     }
 
     .brand { display: flex; flex-direction: column; line-height: 1.15; }
-    .brand-main { font-size: 1.35rem; font-weight: 900; letter-spacing: 1.5px; color: var(--indigo); }
-    .brand-sub { font-size: 0.7rem; color: var(--muted); font-weight: 600; }
+    .brand-main { font-size: 1.32rem; font-weight: 900; letter-spacing: 1.4px; color: var(--indigo); white-space: nowrap; }
+    .brand-sub { font-size: 0.7rem; color: var(--muted); font-weight: 600; white-space: nowrap; }
 
     .main-nav { display: flex; align-items: center; gap: 22px; }
 
@@ -95,6 +95,7 @@
       padding: 6px 0;
       border-bottom: 2px solid transparent;
       transition: 0.2s;
+      white-space: nowrap;
     }
 
     .main-nav button:hover, .main-nav button.active {
@@ -130,6 +131,7 @@
       align-items: center;
       gap: 7px;
       transition: 0.2s;
+      white-space: nowrap;
     }
 
     .icon-btn:hover { border-color: var(--black); }
@@ -160,12 +162,12 @@
 
     .slide {
       min-width: 100%;
-      min-height: 410px;
+      min-height: 400px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 50px 20px;
+      padding: 48px 20px;
       direction: rtl;
     }
 
@@ -204,7 +206,7 @@
     .dot { width: 24px; height: 3px; background: rgba(255,255,255,0.35); border: none; cursor: pointer; transition: 0.25s; }
     .dot.active { background: #ffffff; width: 38px; }
 
-    /* بخش برندها با پشتیبانی از لوگوی واقعی */
+    /* بخش برندها با لوگو (بدون زیرنویس فارسی) */
     .brands-bar { border-bottom: 1px solid var(--border); background: #ffffff; padding: 26px 0; }
     .brands-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
     .brands-head h2 { font-size: 1.05rem; font-weight: 800; }
@@ -222,28 +224,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      min-height: 82px;
+      min-height: 76px;
       gap: 4px;
     }
 
     .brand-logo-box {
       background: #ffffff;
-      padding: 6px 12px;
-      border-radius: 4px;
+      padding: 6px 14px;
+      border-radius: 6px;
       display: flex;
       align-items: center;
       justify-content: center;
-      height: 40px;
-      min-width: 110px;
+      height: 48px;
+      width: 100%;
+      max-width: 150px;
     }
 
     .brand-logo-box img {
-      max-height: 28px;
-      max-width: 110px;
+      max-height: 36px;
+      max-width: 100%;
       object-fit: contain;
     }
 
-    .brand-card strong { font-size: 0.94rem; letter-spacing: 0.8px; color: var(--indigo); }
+    .brand-card strong { font-size: 0.96rem; letter-spacing: 0.8px; color: var(--indigo); }
     .brand-card span { font-size: 0.72rem; color: var(--muted); }
 
     .brand-card.active, .brand-card:hover { background: var(--indigo); border-color: var(--indigo); }
@@ -381,7 +384,6 @@
 
     /* سوالات متداول (FAQ) */
     .faq-list { display: grid; gap: 10px; max-width: 900px; }
-
     .faq-item { border: 1px solid var(--border); background: #fff; }
 
     .faq-q {
@@ -398,14 +400,7 @@
       cursor: pointer;
     }
 
-    .faq-a {
-      display: none;
-      padding: 0 18px 16px;
-      font-size: 0.86rem;
-      color: var(--muted);
-      line-height: 1.75;
-    }
-
+    .faq-a { display: none; padding: 0 18px 16px; font-size: 0.86rem; color: var(--muted); line-height: 1.75; }
     .faq-item.open .faq-a { display: block; }
     .faq-item.open .faq-plus { transform: rotate(45deg); }
     .faq-plus { font-size: 1.2rem; transition: 0.2s; }
@@ -418,7 +413,7 @@
     .footer-cols a:hover { color: #ffffff; }
     .footer-bottom { border-top: 1px solid #27272a; padding-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #71717a; font-size: 0.78rem; }
 
-    /* مودال محصول + گالری عکس */
+    /* مودال محصول */
     .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 100; display: none; align-items: center; justify-content: center; padding: 16px; }
     .modal-backdrop.open { display: flex; }
 
@@ -448,7 +443,7 @@
     .size-table th, .size-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
     .size-table th { background: var(--surface-alt); }
 
-    /* سبد خرید حرفه‌ای */
+    /* سبد خرید */
     .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 90; display: none; }
     .overlay.open { display: block; }
 
@@ -517,6 +512,11 @@
 
     @media (max-width: 560px) {
       .search-mini { display: none; }
+      .nav-wrap { height: 60px; gap: 8px; }
+      .brand-main { font-size: 1.05rem; letter-spacing: 0.5px; }
+      .brand-sub { font-size: 0.62rem; }
+      .header-tools { gap: 6px; }
+      .icon-btn { padding: 6px 10px; font-size: 0.76rem; gap: 5px; }
       .slide { min-height: 340px; padding: 36px 16px; }
       .map-row, .footer-cols { grid-template-columns: 1fr; }
       .wa-float { bottom: 14px; left: 14px; font-size: 0.76rem; padding: 8px 13px; }
@@ -568,7 +568,7 @@
         <div class="slide-content">
           <div class="slide-kicker">KANIRUSH • EQUAL • KOOK TRICOT • EIGHT</div>
           <h1>برترین برندهای تیشرت، پیراهن و جین مردانه</h1>
-          <p>کالکشن جدید برندهای معتبر با ضمانت اصالت، دوخت استاندارد و خرید حضوری در گالری جانقربانی کلاله.</p>
+          <p>کالکشن جدید برندهای معتبر با ضمانت اصالت، دوخت استاندارد و خرید حضوری در گالری جانقربانی کلاله</p>
           <a href="#catalog" class="cta-sharp">مشاهده محصولات</a>
         </div>
       </div>
@@ -576,7 +576,7 @@
         <div class="slide-content">
           <div class="slide-kicker">DENIM & CASUAL COLLECTION</div>
           <h2>استایل روزمره و کژوال با تنخور بی‌نقص</h2>
-          <p>شلوار جین، پیراهن آکسفورد و پولوشرت‌های تریکو در فیت‌های اسلیم، رگولار و استریت.</p>
+          <p>شلوار جین، پیراهن آکسفورد و پولوشرت‌های تریکو در فیت‌های اسلیم، رگولار و استریت</p>
           <a href="#brands" class="cta-sharp">انتخاب بر اساس برند</a>
         </div>
       </div>
@@ -584,7 +584,7 @@
         <div class="slide-content">
           <div class="slide-kicker">KALALEH BOUTIQUE</div>
           <h2>خرید حضوری و مسیریابی مستقیم روی نقشه</h2>
-          <p>شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی — ارسال رایگان سفارش‌های بالای ۲ میلیون تومان.</p>
+          <p>شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی — ارسال رایگان سفارش‌های بالای ۲ میلیون تومان</p>
           <a href="#contact" class="cta-sharp">مسیریابی و تماس</a>
         </div>
       </div>
@@ -596,7 +596,7 @@
     </div>
   </section>
 
-  <!-- بخش برندها با لوگوی واقعی -->
+  <!-- بخش برندها (بدون متن فارسی زیر لوگوها) -->
   <section class="brands-bar" id="brands">
     <div class="container">
       <div class="brands-head">
@@ -613,28 +613,24 @@
             <img src="images/logos/kanirush.png" alt="Kanirush" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
           </div>
           <strong style="display:none;">KANIRUSH</strong>
-          <span>کانی راش (تیشرت و پیراهن)</span>
         </div>
         <div class="brand-card" data-brand="Equal">
           <div class="brand-logo-box">
             <img src="images/logos/equal.png" alt="Equal" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
           </div>
           <strong style="display:none;">EQUAL</strong>
-          <span>اکوال (تیشرت و پیراهن)</span>
         </div>
         <div class="brand-card" data-brand="Kook Tricot">
           <div class="brand-logo-box">
             <img src="images/logos/kook.png" alt="Kook Tricot" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
           </div>
           <strong style="display:none;">KOOK TRICOT</strong>
-          <span>کوک تریکوت (تریکو و بافت)</span>
         </div>
         <div class="brand-card" data-brand="Eight">
           <div class="brand-logo-box">
             <img src="images/logos/eight.png" alt="Eight" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='block';" />
           </div>
           <strong style="display:none;">EIGHT</strong>
-          <span>ایت (پیراهن و کژوال)</span>
         </div>
       </div>
     </div>
@@ -713,7 +709,7 @@
       <div class="boutique-banner">
         <div>
           <h2>فروشگاه حضوری گالری جانقربانی (مسیریابی روی نقشه)</h2>
-          <p style="color:var(--muted); font-size:0.92rem;">برای پرو و خرید حضوری می‌توانید مستقیم از طریق مسیریاب بلد یا گوگل‌مپ به فروشگاه ما تشریف بیاورید.</p>
+          <p style="color:var(--muted); font-size:0.92rem;">برای پرو و خرید حضوری می‌توانید مستقیم از طریق مسیریاب بلد یا گوگل‌مپ به فروشگاه ما تشریف بیاورید</p>
           <div class="boutique-info">
             <div><strong>نشانی:</strong> استان گلستان، شهرستان کلاله، خیابان فراغی هفتم، گالری جانقربانی</div>
             <div><strong>تلفن و واتساپ:</strong> <a href="tel:+989115238561" dir="ltr" style="color:var(--indigo); font-weight:800;">+98 911 523 8561</a></div>
@@ -745,21 +741,21 @@
             <span>چطور مطمئن بشم سایز انتخابی کاملاً اندازه منه؟</span>
             <span class="faq-plus">+</span>
           </button>
-          <div class="faq-a">داخل صفحه هر محصول جدول راهنمای سایز وجود داره. علاوه بر این، قبل از ارسال سفارش، از طریق واتساپ قد و وزن شما رو می‌پرسیم تا دقیق‌ترین سایز براتون ارسال بشه.</div>
+          <div class="faq-a">داخل صفحه هر محصول جدول راهنمای سایز وجود داره و علاوه بر این، قبل از ارسال سفارش از طریق واتساپ قد و وزن شما رو می‌پرسیم تا دقیق‌ترین سایز براتون ارسال بشه</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
             <span>ارسال به شهرهای دیگه چند روز طول می‌کشه و هزینه‌اش چقدره؟</span>
             <span class="faq-plus">+</span>
           </button>
-          <div class="faq-a">سفارش‌ها از طریق پست پیشتاز یا تیپاکس ارسال میشن و معمولاً بین ۲ تا ۴ روز کاری به دستتون می‌رسن. برای خریدهای بالای ۲ میلیون تومان ارسال کاملاً رایگان است.</div>
+          <div class="faq-a">سفارش‌ها از طریق پست پیشتاز یا تیپاکس ارسال میشن و معمولاً بین ۲ تا ۴ روز کاری به دستتون می‌رسن؛ برای خریدهای بالای ۲ میلیون تومان ارسال کاملاً رایگان است</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
             <span>آیا امکان تعویض سایز و خرید حضوری وجود داره؟</span>
             <span class="faq-plus">+</span>
           </button>
-          <div class="faq-a">بله، تمام کارها با ضمانت اصالت و کیفیت ارائه میشن و در صورت عدم تغییر وضعیت لباس و حفظ تگ، تا ۷ روز امکان هماهنگی برای تعویض سایز وجود داره. همچنین ساکنین کلاله و اطراف می‌تونن حضوری تشریف بیارن به گالری جانقربانی.</div>
+          <div class="faq-a">بله، تمام کارها با ضمانت اصالت و کیفیت ارائه میشن و در صورت عدم تغییر وضعیت لباس و حفظ تگ، تا ۷ روز امکان هماهنگی برای تعویض سایز وجود داره و ساکنین کلاله و اطراف می‌تونن حضوری تشریف بیارن به گالری جانقربانی</div>
         </div>
       </div>
     </div>
@@ -771,15 +767,15 @@
       <div class="footer-cols">
         <div>
           <h4>AYMIN SHOP | گالری جانقربانی</h4>
-          <p style="color:#a1a1aa; line-height:1.8;">فروشگاه تخصصی پوشاک مردانه و نمایندگی فروش برندهای Kanirush، Equal، Kook Tricot و Eight در کلاله با ارسال به سراسر ایران.</p>
+          <p style="color:#a1a1aa; line-height:1.8;">فروشگاه تخصصی پوشاک مردانه و نمایندگی فروش برندهای Kanirush، Equal، Kook Tricot و Eight در کلاله با ارسال به سراسر ایران</p>
         </div>
         <div>
           <h4>برندهای ما</h4>
           <ul>
-            <li><a href="#catalog" onclick="jumpBrand('Kanirush')">کانی راش (Kanirush)</a></li>
-            <li><a href="#catalog" onclick="jumpBrand('Equal')">اکوال (Equal)</a></li>
-            <li><a href="#catalog" onclick="jumpBrand('Kook Tricot')">کوک تریکوت (Kook Tricot)</a></li>
-            <li><a href="#catalog" onclick="jumpBrand('Eight')">ایت (Eight)</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Kanirush')">Kanirush</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Equal')">Equal</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Kook Tricot')">Kook Tricot</a></li>
+            <li><a href="#catalog" onclick="jumpBrand('Eight')">Eight</a></li>
           </ul>
         </div>
         <div>
@@ -800,7 +796,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 AYMIN SHOP (گالری جانقربانی) — تمامی حقوق محفوظ است.</span>
+        <span>© 2026 AYMIN SHOP (گالری جانقربانی) — تمامی حقوق محفوظ است</span>
         <span>ayminshop.ir</span>
       </div>
     </div>
@@ -895,13 +891,11 @@
   <div class="toast" id="toast">به سبد خرید اضافه شد</div>
 
   <script>
-    // ======= تنظیمات فروشگاه (به راحتی قابل ویرایش) =======
     const WHATSAPP_NUMBER = "989115238561";
-    const SHIPPING_FEE = 85000;               // هزینه ارسال پستی (تومان)
-    const FREE_SHIPPING_THRESHOLD = 2000000;  // سقف ارسال رایگان (۲ میلیون تومان)
-    const COUPONS = { "AYMIN10": 10 };        // کد تخفیف و درصد آن
+    const SHIPPING_FEE = 85000;
+    const FREE_SHIPPING_THRESHOLD = 2000000;
+    const COUPONS = { "AYMIN10": 10 };
 
-    // ======= لیست محصولات =======
     const products = [
       {
         id: 1,
@@ -913,7 +907,7 @@
         oldPrice: 1150000,
         tag: "پرفروش",
         isSale: true,
-        desc: "پیراهن اورجینال کانی راش با دوخت تمیز و پارچه نخ‌پنبه تنفس‌پذیر.",
+        desc: "پیراهن اورجینال کانی راش با دوخت تمیز و پارچه نخ‌پنبه تنفس‌پذیر",
         colors: [
           { name: "سفید", hex: "#f8fafc" },
           { name: "سرمه‌ای", hex: "#172554" },
@@ -933,7 +927,7 @@
         oldPrice: null,
         tag: "جدید",
         isSale: false,
-        desc: "تیشرت لطیف و بدون آبرفت برند Kanirush مناسب استفاده روزمره.",
+        desc: "تیشرت لطیف و بدون آبرفت برند Kanirush مناسب استفاده روزمره",
         colors: [
           { name: "مشکی", hex: "#111111" },
           { name: "کرم", hex: "#e7e5e4" },
@@ -952,7 +946,7 @@
         oldPrice: 790000,
         tag: "تخفیف",
         isSale: true,
-        desc: "تیشرت مدرن برند Equal با پارچه ضخیم و تنخور باکس‌فیت جذاب.",
+        desc: "تیشرت مدرن برند Equal با پارچه ضخیم و تنخور باکس‌فیت جذاب",
         colors: [
           { name: "ذغالی", hex: "#27272a" },
           { name: "سفید", hex: "#ffffff" },
@@ -971,7 +965,7 @@
         oldPrice: null,
         tag: "جدید",
         isSale: false,
-        desc: "پیراهن مردانه Equal مناسب ست کردن با شلوار جین و کتان.",
+        desc: "پیراهن مردانه Equal مناسب ست کردن با شلوار جین و کتان",
         colors: [
           { name: "طوسی", hex: "#71717a" },
           { name: "مشکی", hex: "#111111" }
@@ -989,7 +983,7 @@
         oldPrice: 1050000,
         tag: "ویژه",
         isSale: true,
-        desc: "بافت ظریف و خنک برند Kook Tricot با تنخور فیت و شیک.",
+        desc: "بافت ظریف و خنک برند Kook Tricot با تنخور فیت و شیک",
         colors: [
           { name: "سرمه‌ای", hex: "#0f2547" },
           { name: "کرم", hex: "#d6d3d1" },
@@ -1008,7 +1002,7 @@
         oldPrice: null,
         tag: "جدید",
         isSale: false,
-        desc: "پیراهن شیک برند Eight با ایستایی عالی روی بدن و دوخت صنعتی.",
+        desc: "پیراهن شیک برند Eight با ایستایی عالی روی بدن و دوخت صنعتی",
         colors: [
           { name: "سرمه‌ای", hex: "#1e3a8a" },
           { name: "سفید", hex: "#f8fafc" }
@@ -1026,7 +1020,7 @@
         oldPrice: 650000,
         tag: "فروش ویژه",
         isSale: true,
-        desc: "تیشرت خوش‌فرم برند Eight مناسب استایل نیمه‌رسمی و زیر کت.",
+        desc: "تیشرت خوش‌فرم برند Eight مناسب استایل نیمه‌رسمی و زیر کت",
         colors: [
           { name: "مشکی", hex: "#111111" },
           { name: "سرمه‌ای", hex: "#0f2547" }
@@ -1044,7 +1038,7 @@
         oldPrice: null,
         tag: "پرفروش",
         isSale: false,
-        desc: "جین کشی باکیفیت با رنگ ثابت و دوخت مقاوم.",
+        desc: "جین کشی باکیفیت با رنگ ثابت و دوخت مقاوم",
         colors: [
           { name: "سرمه‌ای تیره", hex: "#172554" },
           { name: "آبی جین", hex: "#2563eb" },
@@ -1114,7 +1108,7 @@
       document.getElementById("resultCount").textContent = `${filtered.length.toLocaleString("fa-IR")} محصول`;
 
       if (!filtered.length) {
-        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:45px 0; color:var(--muted);">محصولی با این فیلتر پیدا نشد.</p>`;
+        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:45px 0; color:var(--muted);">محصولی با این فیلتر پیدا نشد</p>`;
         return;
       }
 
@@ -1280,12 +1274,12 @@
         shipBar.textContent = "تبریک! ارسال سفارش شما رایگان شد";
       } else {
         const diff = FREE_SHIPPING_THRESHOLD - totals.afterDiscount;
-        shipBar.textContent = `فقط ${formatToman(diff)} تا ارسال رایگان!`;
+        shipBar.textContent = `فقط ${formatToman(diff)} تا ارسال رایگان`;
       }
 
       const box = document.getElementById("cartItems");
       if (!cart.length) {
-        box.innerHTML = `<p style="text-align:center; color:var(--muted); margin-top:40px;">سبد خرید شما خالی است.</p>`;
+        box.innerHTML = `<p style="text-align:center; color:var(--muted); margin-top:40px;">سبد خرید شما خالی است</p>`;
         return;
       }
 
@@ -1339,7 +1333,7 @@
     function copyOrder() {
       const t = buildOrderText();
       if (!t) return;
-      navigator.clipboard.writeText(t).then(() => showToast("متن سفارش کپی شد!"));
+      navigator.clipboard.writeText(t).then(() => showToast("متن سفارش کپی شد"));
     }
 
     function showToast(msg) {
