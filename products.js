@@ -101,21 +101,21 @@ const PRODUCTS = [
     id: 5,
     gender: "مردانه",
     brand: "Kanirush",
-    name: "تیشرت یقه هفت اسلیم کانی راش",
+    name: "تیشرت پولوشرت کانی راش",
     category: "تیشرت و تریکو",
-    subCategory: "یقه هفت",
+    subCategory: " پولوشرت ",
     fit: "اسلیم فیت (Slim Fit)",
     price: 610000,
     oldPrice: 720000,
     tag: "تخفیف",
     isSale: true,
-    desc: "تیشرت یقه هفت خوش‌فرم مناسب استفاده تک‌پوش و زیر کت",
+    desc: "تیشرت پولوشرت خوش‌فرم مناسب استفاده تک‌پوش ",
     colors: [
       { name: "سرمه‌ای", hex: "#0f2547" },
       { name: "ذغالی", hex: "#27272a" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-    image: "images/kanirush/tshirt/haft-1.jpg"
+    image: "images/kanirush/tshirt/polo-1.jpg"
   },
   {
     id: 6,
