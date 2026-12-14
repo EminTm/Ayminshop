@@ -113,6 +113,7 @@ const PRODUCTS = [
     colors: [
       { name: "سرمه‌ای", hex: "#0f2547" },
       { name: "ذغالی", hex: "#27272a" }
+      { name: "آجری", hex: "#b91c1c" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
     image: "images/kanirush/tshirt/polo-1.jpg"
