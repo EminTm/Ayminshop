@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AYMIN SHOP | گالری جانقربانی - پوشاک مردانه و بچگانه</title>
-  <meta name="description" content="فروشگاه تخصصی پوشاک مردانه و بچگانه آیمین شاپ (گالری جانقربانی) - خرید حضوری در کلاله و ارسال به سراسر ایران" />
+  <meta name="description" content="فروشگاه تخصصی پوشاک، کفش و اکسسوری مردانه و بچگانه آیمین شاپ (گالری جانقربانی) در کلاله" />
   <meta property="og:title" content="AYMIN SHOP | گالری جانقربانی" />
-  <meta property="og:description" content="پوشاک مردانه و بچگانه از برندهای Kanirush, Equal, Kook Tricot و Eight" />
+  <meta property="og:description" content="پوشاک مردانه و بچگانه، کفش، کمربند و جوراب از برندهای Kanirush, Equal, Kook Tricot و Eight" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ayminshop.ir/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,7 +46,7 @@
       padding: 0 20px;
     }
 
-    /* هدر مینیمال دقیقاً مشابه MANGO */
+    /* هدر مینیمال MANGO */
     header {
       position: sticky;
       top: 0;
@@ -63,11 +63,7 @@
       gap: 12px;
     }
 
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
+    .header-right { display: flex; align-items: center; gap: 14px; }
 
     .hamburger-btn {
       background: none;
@@ -113,30 +109,14 @@
       border-bottom-color: var(--black);
     }
 
-    .header-icons {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
+    .header-icons { display: flex; align-items: center; gap: 14px; }
 
-    .svg-icon-btn {
+    .svg-icon-btn, .bag-btn {
       position: relative;
       background: none;
       border: none;
       cursor: pointer;
       padding: 5px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--black);
-    }
-
-    .bag-btn {
-      position: relative;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 4px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -168,32 +148,13 @@
     .status-dot.show { display: block; }
     .status-dot.red { background: var(--sale); }
 
-    /* نوار جستجوی کشویی زیر هدر */
-    .search-bar-drop {
-      display: none;
-      border-top: 1px solid var(--border);
-      background: #ffffff;
-      padding: 12px 0;
-    }
-
+    /* نوار جستجو */
+    .search-bar-drop { display: none; border-top: 1px solid var(--border); background: #ffffff; padding: 12px 0; }
     .search-bar-drop.open { display: block; }
+    .search-bar-inner { display: flex; align-items: center; gap: 10px; }
+    .search-bar-inner input { flex: 1; border: none; border-bottom: 1px solid var(--black); padding: 8px 4px; font-size: 0.92rem; outline: none; }
 
-    .search-bar-inner {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .search-bar-inner input {
-      flex: 1;
-      border: none;
-      border-bottom: 1px solid var(--black);
-      padding: 8px 4px;
-      font-size: 0.92rem;
-      outline: none;
-    }
-
-    /* منوی بازشو دقیقاً مشابه MANGO */
+    /* منوی بازشو MANGO با زیرمجموعه آکاردئونی */
     .mango-menu {
       position: fixed;
       inset: 0;
@@ -217,10 +178,7 @@
       margin: 0 auto;
     }
 
-    .mango-menu-tabs {
-      display: flex;
-      gap: 24px;
-    }
+    .mango-menu-tabs { display: flex; gap: 24px; }
 
     .m-tab-btn {
       background: none;
@@ -233,66 +191,65 @@
       cursor: pointer;
     }
 
-    .m-tab-btn.active {
-      color: var(--black);
-      border-bottom-color: var(--black);
-    }
-
-    .mango-menu-close {
-      background: none;
-      border: none;
-      font-size: 1.4rem;
-      cursor: pointer;
-      color: var(--black);
-      padding: 4px 8px;
-    }
+    .m-tab-btn.active { color: var(--black); border-bottom-color: var(--black); }
+    .mango-menu-close { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--black); padding: 4px 8px; }
 
     .mango-menu-body {
       max-width: 1360px;
       width: 100%;
       margin: 0 auto;
-      padding: 24px 20px 40px;
+      padding: 20px 20px 44px;
       display: grid;
       gap: 2px;
     }
 
+    .menu-group { border-bottom: 1px solid #f4f4f5; }
+
     .mango-menu-link {
+      width: 100%;
       background: none;
       border: none;
       text-align: right;
       padding: 13px 2px;
-      font-size: 0.98rem;
-      font-weight: 600;
+      font-size: 0.96rem;
+      font-weight: 700;
       color: var(--black);
       cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid #f4f4f5;
-      transition: padding-right 0.2s;
     }
 
-    .mango-menu-link:hover { padding-right: 8px; color: var(--indigo); }
     .mango-menu-link.promo { color: var(--sale); }
 
-    /* بنر وسط صفحه با عکس‌های تصادفی از محصولات */
-    .random-hero {
-      position: relative;
-      width: 100%;
-      overflow: hidden;
-      background: #141416;
-      color: #ffffff;
+    .menu-sublist {
+      display: none;
+      padding: 0 14px 12px;
+      gap: 6px;
     }
 
-    .hero-track {
-      display: flex;
-      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-      direction: ltr;
+    .menu-group.open .menu-sublist { display: grid; }
+
+    .menu-sub-btn {
+      background: none;
+      border: none;
+      text-align: right;
+      padding: 6px 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      cursor: pointer;
+      font-weight: 500;
     }
+
+    .menu-sub-btn:hover { color: var(--indigo); font-weight: 700; }
+
+    /* بنر تصادفی محصولات */
+    .random-hero { position: relative; width: 100%; overflow: hidden; background: #141416; color: #ffffff; }
+    .hero-track { display: flex; transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); direction: ltr; }
 
     .hero-slide {
       min-width: 100%;
-      height: 490px;
+      height: 480px;
       position: relative;
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
@@ -301,52 +258,13 @@
       overflow: hidden;
     }
 
-    .hero-slide-text {
-      padding: 40px 60px;
-      z-index: 2;
-    }
+    .hero-slide-text { padding: 40px 60px; z-index: 2; }
+    .hero-badge { display: inline-block; font-size: 0.75rem; letter-spacing: 1.2px; color: #d4d4d8; border: 1px solid rgba(255,255,255,0.28); padding: 4px 12px; margin-bottom: 14px; }
+    .hero-slide-text h1, .hero-slide-text h2 { font-size: clamp(1.5rem, 3.2vw, 2.45rem); font-weight: 900; line-height: 1.3; margin-bottom: 10px; }
+    .hero-slide-text p { color: #d4d4d8; font-size: 0.94rem; margin-bottom: 22px; max-width: 480px; }
 
-    .hero-badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: #d4d4d8;
-      border: 1px solid rgba(255,255,255,0.28);
-      padding: 4px 12px;
-      margin-bottom: 14px;
-    }
-
-    .hero-slide-text h1,
-    .hero-slide-text h2 {
-      font-size: clamp(1.55rem, 3.3vw, 2.5rem);
-      font-weight: 900;
-      line-height: 1.3;
-      margin-bottom: 10px;
-    }
-
-    .hero-slide-text p {
-      color: #d4d4d8;
-      font-size: 0.94rem;
-      margin-bottom: 22px;
-      max-width: 480px;
-    }
-
-    .hero-slide-media {
-      height: 100%;
-      width: 100%;
-      background: #202024;
-      display: grid;
-      place-items: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-slide-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .hero-slide-media { height: 100%; width: 100%; background: #202024; display: grid; place-items: center; overflow: hidden; }
+    .hero-slide-media img { width: 100%; height: 100%; object-fit: cover; }
 
     .cta-sharp {
       display: inline-block;
@@ -361,51 +279,15 @@
     }
 
     .cta-sharp:hover { background: transparent; color: #ffffff; }
-
-    .hero-controls {
-      position: absolute;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 8px;
-      z-index: 5;
-    }
-
-    .dot {
-      width: 24px;
-      height: 3px;
-      background: rgba(255,255,255,0.35);
-      border: none;
-      cursor: pointer;
-      transition: 0.25s;
-    }
-
+    .hero-controls { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 5; }
+    .dot { width: 24px; height: 3px; background: rgba(255,255,255,0.35); border: none; cursor: pointer; transition: 0.25s; }
     .dot.active { background: #ffffff; width: 38px; }
 
-    /* بخش برندهای پیشنهادی (پایین‌تر از بنر) */
-    .brands-bar {
-      border-bottom: 1px solid var(--border);
-      background: #ffffff;
-      padding: 32px 0;
-    }
-
-    .brands-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
+    /* برندهای پیشنهادی */
+    .brands-bar { border-bottom: 1px solid var(--border); background: #ffffff; padding: 30px 0; }
+    .brands-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px; }
     .brands-head h2 { font-size: 1.1rem; font-weight: 800; }
-
-    .brands-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 10px;
-    }
+    .brands-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
 
     .brand-card {
       border: 1px solid var(--border);
@@ -422,18 +304,7 @@
       gap: 4px;
     }
 
-    .brand-logo-box {
-      background: #ffffff;
-      padding: 6px 14px;
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 48px;
-      width: 100%;
-      max-width: 150px;
-    }
-
+    .brand-logo-box { background: #ffffff; padding: 6px 14px; border-radius: 6px; display: flex; align-items: center; justify-content: center; height: 48px; width: 100%; max-width: 150px; }
     .brand-logo-box img { max-height: 36px; max-width: 100%; object-fit: contain; }
     .brand-card strong { font-size: 0.96rem; letter-spacing: 0.8px; color: var(--indigo); }
     .brand-card span { font-size: 0.72rem; color: var(--muted); }
@@ -441,105 +312,77 @@
     .brand-card.active strong, .brand-card:hover strong { color: #ffffff; }
     .brand-card.active span, .brand-card:hover span { color: #d4d4d8; }
 
-    /* بخش فیت مناسب تو کدومه */
-    .fit-strip {
-      background: var(--surface-alt);
-      border-bottom: 1px solid var(--border);
-      padding: 30px 0;
-    }
-
-    .fit-header { text-align: center; margin-bottom: 18px; }
-    .fit-header h2 { font-size: 1.25rem; font-weight: 800; color: var(--black); }
-    .fit-header p { font-size: 0.85rem; color: var(--muted); }
+    /* بخش فیت کامل */
+    .fit-strip { background: var(--surface-alt); border-bottom: 1px solid var(--border); padding: 28px 0; }
+    .fit-header { text-align: center; margin-bottom: 16px; }
+    .fit-header h2 { font-size: 1.22rem; font-weight: 800; color: var(--black); }
+    .fit-header p { font-size: 0.84rem; color: var(--muted); }
 
     .fit-pills {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
+      gap: 8px;
     }
 
     .fit-pill {
       background: #fff;
       border: 1px solid #d4d4d8;
-      padding: 9px 18px;
-      font-size: 0.85rem;
+      padding: 8px 14px;
+      font-size: 0.8rem;
       font-weight: 700;
       cursor: pointer;
       transition: 0.2s;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-width: 135px;
+      white-space: nowrap;
     }
 
-    .fit-pill span { font-size: 0.72rem; font-weight: 400; color: var(--muted); }
     .fit-pill.active, .fit-pill:hover { background: var(--black); color: #fff; border-color: var(--black); }
-    .fit-pill.active span, .fit-pill:hover span { color: #d4d4d8; }
 
-    /* کاتالوگ محصولات (بخش مردانه و بچگانه) */
-    .section-pad { padding: 40px 0; }
+    /* کاتالوگ و فیلترهای چندلایه */
+    .section-pad { padding: 38px 0; }
 
-    .gender-switch {
+    .catalog-top-row {
       display: flex;
-      gap: 10px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
-
-    .g-pill {
-      padding: 10px 24px;
-      border: 1px solid var(--black);
-      background: #fff;
-      color: var(--black);
-      font-size: 0.9rem;
-      font-weight: 800;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    .g-pill.active {
-      background: var(--black);
-      color: #fff;
-    }
-
-    .catalog-bar {
-      display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
       gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 22px;
+      margin-bottom: 16px;
     }
 
+    .gender-switch { display: flex; gap: 8px; flex-wrap: wrap; }
+    .g-pill { padding: 9px 22px; border: 1px solid var(--black); background: #fff; color: var(--black); font-size: 0.88rem; font-weight: 800; cursor: pointer; transition: 0.2s; }
+    .g-pill.active { background: var(--black); color: #fff; }
+
+    .sort-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .sort-select { padding: 8px 12px; border: 1px solid var(--border); background: #fff; font-size: 0.82rem; font-weight: 600; outline: none; }
+    .reset-btn { padding: 8px 12px; border: 1px solid var(--border); background: var(--surface-alt); font-size: 0.8rem; cursor: pointer; font-weight: 600; }
+
+    .catalog-bar { padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 14px; display: grid; gap: 10px; }
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 
-    .f-tab {
-      background: #fff;
-      border: 1px solid var(--border);
-      padding: 7px 14px;
-      font-size: 0.83rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: 0.15s;
-    }
-
+    .f-tab { background: #fff; border: 1px solid var(--border); padding: 7px 14px; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: 0.15s; white-space: nowrap; }
     .f-tab.active, .f-tab:hover { background: var(--black); color: #fff; border-color: var(--black); }
 
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+    .subcat-tabs { display: none; flex-wrap: wrap; gap: 7px; padding-top: 6px; }
+    .subcat-tabs.show { display: flex; }
+
+    .sub-pill {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
     }
 
-    .p-card {
-      display: flex;
-      flex-direction: column;
-      background: #fff;
-      cursor: pointer;
-    }
+    .sub-pill.active { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+
+    .catalog-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-size: 0.82rem; color: var(--muted); flex-wrap: wrap; gap: 8px; }
+
+    .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .p-card { display: flex; flex-direction: column; background: #fff; cursor: pointer; }
 
     .p-media {
       position: relative;
@@ -554,18 +397,7 @@
     .p-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
     .p-card:hover .p-media img { transform: scale(1.04); }
 
-    .p-tag {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: var(--black);
-      color: #fff;
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      z-index: 2;
-    }
-
+    .p-tag { position: absolute; top: 10px; right: 10px; background: var(--black); color: #fff; font-size: 0.7rem; font-weight: 700; padding: 3px 8px; z-index: 2; }
     .p-tag.sale { background: var(--sale); }
 
     .wish-card-btn {
@@ -586,29 +418,11 @@
     }
 
     .wish-card-btn.liked { color: var(--sale); }
+    .p-fit-tag { position: absolute; bottom: 10px; left: 10px; background: rgba(255,255,255,0.92); color: var(--indigo); font-size: 0.68rem; font-weight: 700; padding: 2px 8px; z-index: 2; }
 
-    .p-fit-tag {
-      position: absolute;
-      bottom: 10px;
-      left: 10px;
-      background: rgba(255,255,255,0.92);
-      color: var(--indigo);
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      z-index: 2;
-    }
-
-    .p-meta-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 3px;
-    }
-
+    .p-meta-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
     .p-brand-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.8px; color: var(--indigo); text-transform: uppercase; }
     .p-gender-label { font-size: 0.7rem; color: var(--muted); }
-
     .p-swatches { display: flex; gap: 6px; margin-bottom: 6px; }
     .swatch { width: 13px; height: 13px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.2); }
     .p-title { font-size: 0.88rem; font-weight: 600; margin-bottom: 4px; line-height: 1.45; }
@@ -616,32 +430,11 @@
     .p-price { font-size: 0.94rem; font-weight: 800; color: var(--black); }
     .p-old-price { font-size: 0.78rem; color: var(--muted); text-decoration: line-through; }
 
-    .p-quick-btn {
-      margin-top: auto;
-      width: 100%;
-      padding: 9px;
-      background: #fff;
-      border: 1px solid var(--black);
-      color: var(--black);
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
+    .p-quick-btn { margin-top: auto; width: 100%; padding: 9px; background: #fff; border: 1px solid var(--black); color: var(--black); font-size: 0.8rem; font-weight: 700; cursor: pointer; transition: 0.2s; }
     .p-quick-btn:hover { background: var(--black); color: #fff; }
 
-    /* آدرس و بقیه مشخصات فروشگاه (پایین‌تر از همه) */
-    .boutique-banner {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      padding: 34px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
-      align-items: center;
-    }
-
+    /* آدرس و مشخصات */
+    .boutique-banner { background: var(--surface-alt); border: 1px solid var(--border); padding: 34px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center; }
     .boutique-banner h2 { font-size: 1.35rem; font-weight: 800; color: var(--black); margin-bottom: 8px; }
     .boutique-info { display: grid; gap: 8px; margin-top: 14px; font-size: 0.92rem; }
     .boutique-btns { display: grid; gap: 9px; }
@@ -670,7 +463,7 @@
     .footer-cols a:hover { color: #ffffff; }
     .footer-bottom { border-top: 1px solid #27272a; padding-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #71717a; font-size: 0.78rem; }
 
-    /* مودال محصول + حساب کاربری */
+    /* مودال محصول و حساب کاربری */
     .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 130; display: none; align-items: center; justify-content: center; padding: 16px; }
     .modal-backdrop.open { display: flex; }
 
@@ -681,13 +474,12 @@
     .modal-media-wrap { display: flex; flex-direction: column; background: var(--surface-alt); }
     .modal-media { min-height: 350px; flex: 1; display: grid; place-items: center; }
     .modal-media img { width: 100%; height: 100%; object-fit: cover; }
-
     .modal-thumbs { display: flex; gap: 6px; padding: 8px; background: #fff; border-top: 1px solid var(--border); justify-content: center; }
     .thumb-btn { border: 1px solid var(--border); background: #fff; padding: 4px 10px; font-size: 0.75rem; cursor: pointer; }
     .thumb-btn.active { background: var(--black); color: #fff; border-color: var(--black); }
 
     .modal-body { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
-    .modal-fit { display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--indigo); background: #eff6ff; padding: 3px 10px; width: fit-content; }
+    .modal-fit { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--indigo); background: #eff6ff; padding: 3px 10px; width: fit-content; }
     .option-label { font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; display: block; }
     .color-choices, .size-choices { display: flex; flex-wrap: wrap; gap: 8px; }
     .color-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border: 1px solid var(--border); background: #fff; font-size: 0.8rem; cursor: pointer; }
@@ -701,7 +493,6 @@
     .size-table th, .size-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
     .size-table th { background: var(--surface-alt); }
 
-    /* فرم حساب کاربری */
     .auth-tabs { display: flex; border-bottom: 1px solid var(--border); margin-bottom: 18px; }
     .auth-tab { flex: 1; padding: 10px; background: none; border: none; border-bottom: 2px solid transparent; font-weight: 700; cursor: pointer; color: var(--muted); }
     .auth-tab.active { color: var(--black); border-bottom-color: var(--black); }
@@ -710,7 +501,7 @@
     .auth-form input:focus, .auth-form textarea:focus { border-color: var(--black); }
     .order-history-card { border: 1px solid var(--border); padding: 10px 12px; font-size: 0.8rem; display: grid; gap: 4px; background: var(--surface-alt); }
 
-    /* دراورهای کناری (سبد خرید و علاقه‌مندی‌ها) */
+    /* دراورها */
     .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 90; display: none; }
     .overlay.open { display: block; }
 
@@ -732,7 +523,6 @@
     .side-drawer.open { transform: translateX(0); }
     .drawer-head { padding: 16px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
     .free-ship-bar { background: #eff6ff; color: var(--indigo); font-size: 0.78rem; font-weight: 700; padding: 8px 16px; text-align: center; border-bottom: 1px solid var(--border); }
-
     .drawer-items { flex: 1; overflow-y: auto; padding: 14px 20px; display: flex; flex-direction: column; gap: 10px; }
     .cart-item { border: 1px solid var(--border); padding: 11px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
     .qty-box { display: flex; align-items: center; gap: 7px; }
@@ -745,22 +535,7 @@
     .summary-rows { font-size: 0.82rem; display: grid; gap: 4px; padding: 6px 0; border-bottom: 1px solid var(--border); }
     .summary-line { display: flex; justify-content: space-between; }
 
-    .wa-float {
-      position: fixed;
-      bottom: 20px;
-      left: 20px;
-      z-index: 80;
-      background: var(--success);
-      color: #fff;
-      padding: 10px 16px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.18);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .wa-float { position: fixed; bottom: 20px; left: 20px; z-index: 80; background: var(--success); color: #fff; padding: 10px 16px; font-size: 0.82rem; font-weight: 700; box-shadow: 0 8px 20px rgba(0,0,0,0.18); display: inline-flex; align-items: center; gap: 6px; }
     .toast { position: fixed; bottom: 22px; right: 22px; background: var(--black); color: #fff; padding: 10px 18px; font-size: 0.86rem; z-index: 150; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
     .toast.show { opacity: 1; }
 
@@ -770,11 +545,12 @@
       .brands-grid .brand-card:first-child { grid-column: 1 / -1; }
       .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
       .hero-slide { grid-template-columns: 1fr; height: auto; }
-      .hero-slide-media { height: 290px; order: -1; }
-      .hero-slide-text { padding: 26px 20px 44px; text-align: center; }
+      .hero-slide-media { height: 280px; order: -1; }
+      .hero-slide-text { padding: 24px 20px 42px; text-align: center; }
       .hero-slide-text p { margin-inline: auto; }
       .boutique-banner, .product-modal { grid-template-columns: 1fr; }
       .footer-cols { grid-template-columns: repeat(2, 1fr); }
+      .fit-pills, .filter-tabs, .subcat-tabs { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-bottom: 4px; }
     }
 
     @media (max-width: 560px) {
@@ -789,7 +565,7 @@
 </head>
 <body>
 
-  <!-- هدر دقیقاً با استایل MANGO -->
+  <!-- هدر دقیقاً مشابه MANGO -->
   <header>
     <div class="container mango-header">
       <div class="header-right">
@@ -810,7 +586,6 @@
       </div>
 
       <div class="header-icons">
-        <!-- ذربه‌بین جستجو -->
         <button class="svg-icon-btn" onclick="toggleSearchBar()" aria-label="جستجو">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="7.5" />
@@ -818,7 +593,6 @@
           </svg>
         </button>
 
-        <!-- حساب کاربری -->
         <button class="svg-icon-btn" onclick="openAccountModal()" aria-label="حساب کاربری">
           <span class="status-dot" id="userDot"></span>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -827,7 +601,6 @@
           </svg>
         </button>
 
-        <!-- علاقه‌مندی‌ها (قلب) -->
         <button class="svg-icon-btn" onclick="toggleWishlistDrawer(true)" aria-label="علاقه‌مندی‌ها">
           <span class="status-dot red" id="wishDot"></span>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -835,7 +608,6 @@
           </svg>
         </button>
 
-        <!-- کیف خرید با عدد داخلش مثل MANGO -->
         <button class="bag-btn" onclick="toggleCart(true)" aria-label="سبد خرید">
           <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <path d="M5 7h14l1 14H4L5 7z" />
@@ -846,16 +618,15 @@
       </div>
     </div>
 
-    <!-- نوار جستجوی کشویی -->
     <div class="search-bar-drop" id="searchDrop">
       <div class="container search-bar-inner">
-        <input type="text" id="searchInput" placeholder="جستجوی محصول، برند یا سایز..." />
+        <input type="text" id="searchInput" placeholder="جستجو در نام لباس، فیت (بگ، مام فیت)، برند، کفش، کمربند..." />
         <button onclick="toggleSearchBar()" style="background:none; border:none; font-size:1.1rem; cursor:pointer;">✕</button>
       </div>
     </div>
   </header>
 
-  <!-- منوی بازشو تمام‌صفحه شبیه MANGO -->
+  <!-- منوی بازشو MANGO با زیرمجموعه -->
   <div class="mango-menu" id="mangoMenu">
     <div class="mango-menu-top">
       <div class="mango-menu-tabs">
@@ -867,7 +638,7 @@
     <div class="mango-menu-body" id="mangoMenuList"></div>
   </div>
 
-  <!-- وسط: بنر تصادفی از محصولات سایت -->
+  <!-- وسط: بنر تصادفی محصولات -->
   <section class="random-hero">
     <div class="hero-track" id="heroTrack"></div>
     <div class="hero-controls" id="heroDots"></div>
@@ -913,42 +684,65 @@
     </div>
   </section>
 
-  <!-- راهنمای فیت مناسب تو کدومه -->
+  <!-- راهنمای کامل فیت -->
   <section class="fit-strip">
     <div class="container">
       <div class="fit-header">
         <h2>فیتِ مناسب تو کدومه؟</h2>
-        <p>فیلتر محصولات بر اساس قواره</p>
+        <p>فیلتر تخصصی قواره شلوار و لباس</p>
       </div>
       <div class="fit-pills" id="fitTabs">
-        <button class="fit-pill active" data-fit="همه">همه فیت‌ها<span>نمایش کامل کالکشن</span></button>
-        <button class="fit-pill" data-fit="Slim Fit">Slim Fit<span>جذب و خوش‌فرم</span></button>
-        <button class="fit-pill" data-fit="Regular Fit">Regular Fit<span>نرمال و کلاسیک</span></button>
-        <button class="fit-pill" data-fit="Straight Fit">Straight Fit<span>راسته و استاندارد</span></button>
-        <button class="fit-pill" data-fit="Relaxed / Baggy">Relaxed / Baggy<span>آزاد و راحت</span></button>
+        <button class="fit-pill active" data-fit="همه">همه فیت‌ها</button>
+        <button class="fit-pill" data-fit="اسلیم (Slim)">اسلیم (Slim)</button>
+        <button class="fit-pill" data-fit="اسلیم فیت (Slim Fit)">اسلیم فیت (Slim Fit)</button>
+        <button class="fit-pill" data-fit="رگولار فیت (Regular Fit)">رگولار فیت (Regular)</button>
+        <button class="fit-pill" data-fit="راسته (Straight)">راسته (Straight)</button>
+        <button class="fit-pill" data-fit="نیم‌بگ (Semi-Baggy)">نیم‌بگ (Semi-Baggy)</button>
+        <button class="fit-pill" data-fit="بگ (Baggy)">بگ (Baggy)</button>
+        <button class="fit-pill" data-fit="مام فیت (Mom Fit)">مام فیت (Mom Fit)</button>
+        <button class="fit-pill" data-fit="مام استایل (Mom Style)">مام استایل (Mom Style)</button>
+        <button class="fit-pill" data-fit="اسکینی (Skinny)">اسکینی (Skinny)</button>
+        <button class="fit-pill" data-fit="باکسی و لش (Boxy)">باکسی و لش (Boxy)</button>
       </div>
     </div>
   </section>
 
-  <!-- کاتالوگ محصولات (بخش مردانه و بچگانه) -->
+  <!-- کاتالوگ محصولات -->
   <section class="section-pad" id="catalog">
     <div class="container">
-      <div class="gender-switch" id="genderSwitch">
-        <button class="g-pill active" data-gender="همه" onclick="switchGender('همه')">همه بخش‌ها</button>
-        <button class="g-pill" data-gender="مردانه" onclick="switchGender('مردانه')">بخش مردانه</button>
-        <button class="g-pill" data-gender="بچگانه" onclick="switchGender('بچگانه')">بخش بچگانه</button>
+      <div class="catalog-top-row">
+        <div class="gender-switch" id="genderSwitch">
+          <button class="g-pill active" data-gender="همه" onclick="switchGender('همه')">همه بخش‌ها</button>
+          <button class="g-pill" data-gender="مردانه" onclick="switchGender('مردانه')">بخش مردانه</button>
+          <button class="g-pill" data-gender="بچگانه" onclick="switchGender('بچگانه')">بخش بچگانه</button>
+        </div>
+
+        <div class="sort-controls">
+          <select class="sort-select" id="sortSelect" onchange="renderProducts()">
+            <option value="default">مرتب‌سازی: جدیدترین‌ها</option>
+            <option value="price-asc">ارزان‌ترین به گران‌ترین</option>
+            <option value="price-desc">گران‌ترین به ارزان‌ترین</option>
+            <option value="sale">فقط تخفیف‌دارها</option>
+          </select>
+          <button class="reset-btn" onclick="resetAllFilters()">پاک کردن فیلترها</button>
+        </div>
       </div>
 
       <div class="catalog-bar">
         <div class="filter-tabs" id="catTabs"></div>
-        <span id="resultCount" style="font-size:0.84rem; color:var(--muted);"></span>
+        <div class="subcat-tabs" id="subcatTabs"></div>
+      </div>
+
+      <div class="catalog-meta">
+        <span id="activeFilterLabel">نمایش همه محصولات</span>
+        <span id="resultCount"></span>
       </div>
 
       <div class="products-grid" id="productsGrid"></div>
     </div>
   </section>
 
-  <!-- پایین‌تر: آدرس و بقیه مشخصات فروشگاه -->
+  <!-- آدرس و مشخصات فروشگاه -->
   <section class="section-pad" id="contact" style="padding-top:10px;">
     <div class="container">
       <div class="boutique-banner">
@@ -982,10 +776,10 @@
       <div class="faq-list">
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
-            <span>چطور مطمئن بشم سایز انتخابی کاملاً اندازه منه؟</span>
+            <span>چطور مطمئن بشم سایز لباس یا کفش انتخابی کاملاً اندازه منه؟</span>
             <span class="faq-plus">+</span>
           </button>
-          <div class="faq-a">داخل صفحه هر محصول جدول راهنمای سایز وجود داره و قبل از ارسال سفارش از طریق واتساپ قد و وزن شما رو می‌پرسیم تا دقیق‌ترین سایز ارسال بشه</div>
+          <div class="faq-a">داخل صفحه هر محصول جدول راهنمای سایز مخصوص همون کالا (لباس، کفش یا کمربند) وجود داره و قبل از ارسال سفارش هم توی واتساپ باهاتون هماهنگ می‌کنیم</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
@@ -1011,13 +805,13 @@
       <div class="footer-cols">
         <div>
           <h4>AYMIN SHOP | گالری جانقربانی</h4>
-          <p style="color:#a1a1aa; line-height:1.8;">فروشگاه پوشاک مردانه و بچگانه در کلاله با ارسال به سراسر ایران</p>
+          <p style="color:#a1a1aa; line-height:1.8;">فروشگاه تخصصی پوشاک، کفش و اکسسوری مردانه و بچگانه در کلاله با ارسال به سراسر ایران</p>
         </div>
         <div>
           <h4>بخش‌های فروشگاه</h4>
           <ul>
-            <li><a href="#catalog" onclick="switchGender('مردانه')">پوشاک مردانه</a></li>
-            <li><a href="#catalog" onclick="switchGender('بچگانه')">پوشاک بچگانه</a></li>
+            <li><a href="#catalog" onclick="switchGender('مردانه')">پوشاک و کفش مردانه</a></li>
+            <li><a href="#catalog" onclick="switchGender('بچگانه')">پوشاک و کفش بچگانه</a></li>
             <li><a href="#brands">برندهای پیشنهادی</a></li>
             <li><a href="#contact">آدرس و مسیریابی</a></li>
           </ul>
@@ -1046,12 +840,9 @@
     </div>
   </footer>
 
-  <!-- دکمه شناور واتساپ -->
-  <a href="https://wa.me/989115238561" target="_blank" rel="noopener" class="wa-float">
-    پشتیبانی واتساپ
-  </a>
+  <a href="https://wa.me/989115238561" target="_blank" rel="noopener" class="wa-float">پشتیبانی واتساپ</a>
 
-  <!-- مودال جزئیات محصول -->
+  <!-- مودال محصول -->
   <div class="modal-backdrop" id="productModalBackdrop" onclick="if(event.target===this) closeModal()">
     <div class="product-modal">
       <button class="modal-close" onclick="closeModal()">✕</button>
@@ -1060,12 +851,13 @@
         <div class="modal-thumbs" id="modalThumbs"></div>
       </div>
       <div class="modal-body">
-        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+        <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
           <span class="modal-fit" id="modalGender"></span>
           <span class="modal-fit" id="modalBrand"></span>
+          <span class="modal-fit" id="modalSub"></span>
           <span class="modal-fit" id="modalFit"></span>
         </div>
-        <h3 id="modalTitle" style="font-size:1.22rem; font-weight:800;"></h3>
+        <h3 id="modalTitle" style="font-size:1.2rem; font-weight:800;"></h3>
         <div class="p-price-row" id="modalPrices"></div>
         <p id="modalDesc" style="font-size:0.86rem; color:var(--muted);"></p>
 
@@ -1091,7 +883,7 @@
     </div>
   </div>
 
-  <!-- مودال حساب کاربری (ثبت‌نام / ورود / پروفایل) -->
+  <!-- مودال حساب کاربری -->
   <div class="modal-backdrop" id="accountModalBackdrop" onclick="if(event.target===this) closeAccountModal()">
     <div class="account-modal">
       <button class="modal-close" onclick="closeAccountModal()">✕</button>
@@ -1143,282 +935,63 @@
 
   <div class="toast" id="toast">انجام شد</div>
 
+  <!-- فراخوانی فایل جداگانه محصولات -->
+  <script src="products.js"></script>
+
   <script>
-    const WHATSAPP_NUMBER = "989115238561";
-    const SHIPPING_FEE = 85000;
-    const FREE_SHIPPING_THRESHOLD = 2000000;
-    const COUPONS = { "AYMIN10": 10 };
-
-    // ======= لیست محصولات (مردانه + بچگانه) =======
-    const products = [
-      // بخش مردانه
-      {
-        id: 1,
-        gender: "مردانه",
-        brand: "Kanirush",
-        name: "پیراهن آکسفورد مردانه کانی راش",
-        category: "پیراهن",
-        fit: "Slim Fit",
-        price: 980000,
-        oldPrice: 1150000,
-        tag: "پرفروش",
-        isSale: true,
-        desc: "پیراهن اورجینال کانی راش با دوخت تمیز و پارچه نخ‌پنبه تنفس‌پذیر",
-        colors: [
-          { name: "سفید", hex: "#f8fafc" },
-          { name: "سرمه‌ای", hex: "#172554" },
-          { name: "آبی آسمانی", hex: "#93c5fd" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: "images/kanirush/1.jpg",
-        gallery: ["images/kanirush/1.jpg", "images/kanirush/1-2.jpg"]
-      },
-      {
-        id: 2,
-        gender: "مردانه",
-        brand: "Kanirush",
-        name: "تیشرت یقه گرد نخ‌پنبه کانی راش",
-        category: "تیشرت و پولو",
-        fit: "Regular Fit",
-        price: 590000,
-        oldPrice: null,
-        tag: "جدید",
-        isSale: false,
-        desc: "تیشرت لطیف و بدون آبرفت برند Kanirush مناسب استفاده روزمره",
-        colors: [
-          { name: "مشکی", hex: "#111111" },
-          { name: "کرم", hex: "#e7e5e4" },
-          { name: "سبز یشمی", hex: "#14532d" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: "images/kanirush/2.jpg"
-      },
-      {
-        id: 3,
-        gender: "مردانه",
-        brand: "Equal",
-        name: "تیشرت قواره‌دار استریت اکوال",
-        category: "تیشرت و پولو",
-        fit: "Relaxed / Baggy",
-        price: 680000,
-        oldPrice: 790000,
-        tag: "فروش ویژه",
-        isSale: true,
-        desc: "تیشرت مدرن برند Equal با پارچه ضخیم و تنخور باکس‌فیت جذاب",
-        colors: [
-          { name: "ذغالی", hex: "#27272a" },
-          { name: "سفید", hex: "#ffffff" },
-          { name: "سرمه‌ای", hex: "#0f2547" }
-        ],
-        sizes: ["M", "L", "XL"],
-        image: "images/equal/1.jpg"
-      },
-      {
-        id: 4,
-        gender: "مردانه",
-        brand: "Equal",
-        name: "پیراهن کژوال روزمره اکوال",
-        category: "پیراهن",
-        fit: "Regular Fit",
-        price: 940000,
-        oldPrice: null,
-        tag: "جدید",
-        isSale: false,
-        desc: "پیراهن مردانه Equal مناسب ست کردن با شلوار جین و کتان",
-        colors: [
-          { name: "طوسی", hex: "#71717a" },
-          { name: "مشکی", hex: "#111111" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: "images/equal/2.jpg"
-      },
-      {
-        id: 5,
-        gender: "مردانه",
-        brand: "Kook Tricot",
-        name: "پولوشرت تریکو یقه‌دار کوک",
-        category: "تیشرت و پولو",
-        fit: "Slim Fit",
-        price: 890000,
-        oldPrice: 1050000,
-        tag: "ویژه",
-        isSale: true,
-        desc: "بافت ظریف و خنک برند Kook Tricot با تنخور فیت و شیک",
-        colors: [
-          { name: "سرمه‌ای", hex: "#0f2547" },
-          { name: "کرم", hex: "#d6d3d1" },
-          { name: "مشکی", hex: "#18181b" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: "images/kook/1.jpg"
-      },
-      {
-        id: 6,
-        gender: "مردانه",
-        brand: "Eight",
-        name: "پیراهن طرح‌دار و اسپرت Eight",
-        category: "پیراهن",
-        fit: "Slim Fit",
-        price: 920000,
-        oldPrice: null,
-        tag: "جدید",
-        isSale: false,
-        desc: "پیراهن شیک برند Eight با ایستایی عالی روی بدن و دوخت صنعتی",
-        colors: [
-          { name: "سرمه‌ای", hex: "#1e3a8a" },
-          { name: "سفید", hex: "#f8fafc" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: "images/eight/1.jpg"
-      },
-      {
-        id: 7,
-        gender: "مردانه",
-        brand: "Aymin Selection",
-        name: "شلوار جین مردانه اسلیم فیت",
-        category: "جین و شلوار",
-        fit: "Slim Fit",
-        price: 1290000,
-        oldPrice: null,
-        tag: "پرفروش",
-        isSale: false,
-        desc: "جین کشی باکیفیت با رنگ ثابت و دوخت مقاوم",
-        colors: [
-          { name: "سرمه‌ای تیره", hex: "#172554" },
-          { name: "آبی جین", hex: "#2563eb" },
-          { name: "ذغالی", hex: "#27272a" }
-        ],
-        sizes: ["30", "31", "32", "33", "34", "36"],
-        image: "images/other/1.jpg"
-      },
-      {
-        id: 8,
-        gender: "مردانه",
-        brand: "Aymin Selection",
-        name: "هودی دورس ضخیم مردانه",
-        category: "کت و هودی",
-        fit: "Relaxed / Baggy",
-        price: 1380000,
-        oldPrice: 1590000,
-        tag: "فروش ویژه",
-        isSale: true,
-        desc: "دورس سه‌نخ پنبه گرم با تنخور آزاد و کلاه دولایه",
-        colors: [
-          { name: "مشکی", hex: "#111111" },
-          { name: "طوسی", hex: "#9ca3af" }
-        ],
-        sizes: ["M", "L", "XL", "XXL"],
-        image: "images/other/2.jpg"
-      },
-
-      // بخش بچگانه (پوشه اختصاصی images/kids/)
-      {
-        id: 9,
-        gender: "بچگانه",
-        brand: "Aymin Kids",
-        name: "ست تیشرت و شلوارک نخی پسرانه",
-        category: "ست و تیشرت بچگانه",
-        fit: "Regular Fit",
-        price: 620000,
-        oldPrice: 740000,
-        tag: "جدید بچگانه",
-        isSale: true,
-        desc: "پارچه ۱۰۰٪ نخ‌پنبه ضدحساسیت مخصوص پوست لطیف کودکان",
-        colors: [
-          { name: "آبی", hex: "#3b82f6" },
-          { name: "خردلی", hex: "#eab308" }
-        ],
-        sizes: ["2-4 سال", "4-6 سال", "6-8 سال", "8-10 سال"],
-        image: "images/kids/1.jpg"
-      },
-      {
-        id: 10,
-        gender: "بچگانه",
-        brand: "Aymin Kids",
-        name: "پیراهن کتان اسپرت بچگانه",
-        category: "پیراهن بچگانه",
-        fit: "Regular Fit",
-        price: 580000,
-        oldPrice: null,
-        tag: "پرفروش",
-        isSale: false,
-        desc: "پیراهن نرم و شیک بچگانه مناسب مهمانی و استایل روزمره",
-        colors: [
-          { name: "سفید", hex: "#f8fafc" },
-          { name: "سرمه‌ای", hex: "#1e3a8a" }
-        ],
-        sizes: ["4-6 سال", "6-8 سال", "8-10 سال", "10-12 سال"],
-        image: "images/kids/2.jpg"
-      },
-      {
-        id: 11,
-        gender: "بچگانه",
-        brand: "Aymin Kids",
-        name: "شلوار جین کشی بچگانه کمرکش",
-        category: "شلوار بچگانه",
-        fit: "Straight Fit",
-        price: 690000,
-        oldPrice: null,
-        tag: "راحت و مقاوم",
-        isSale: false,
-        desc: "شلوار جین نرم با کمر کشی قابل تنظیم برای راحتی کامل کودک",
-        colors: [
-          { name: "آبی جین", hex: "#2563eb" },
-          { name: "ذغالی", hex: "#3f3f46" }
-        ],
-        sizes: ["2-4 سال", "4-6 سال", "6-8 سال", "8-10 سال", "10-12 سال"],
-        image: "images/kids/3.jpg"
-      },
-      {
-        id: 12,
-        gender: "بچگانه",
-        brand: "Aymin Kids",
-        name: "هودی دورس گرم بچگانه",
-        category: "هودی و کاپشن بچگانه",
-        fit: "Relaxed / Baggy",
-        price: 750000,
-        oldPrice: 890000,
-        tag: "فروش ویژه",
-        isSale: true,
-        desc: "هودی داخل کرکی گرم و نرم مناسب پاییز و زمستان",
-        colors: [
-          { name: "قرمز آجری", hex: "#b91c1c" },
-          { name: "طوسی", hex: "#9ca3af" },
-          { name: "سرمه‌ای", hex: "#0f2547" }
-        ],
-        sizes: ["4-6 سال", "6-8 سال", "8-10 سال", "10-12 سال"],
-        image: "images/kids/4.jpg"
-      }
-    ];
-
-    const menuConfig = {
-      "مردانه": [
-        { label: "جدیدترین‌ها", cat: "همه", sale: false },
-        { label: "پیراهن مردانه", cat: "پیراهن", sale: false },
-        { label: "تیشرت، پولو و تریکو", cat: "تیشرت و پولو", sale: false },
-        { label: "شلوار جین و کتان", cat: "جین و شلوار", sale: false },
-        { label: "کت، کاپشن و هودی", cat: "کت و هودی", sale: false },
-        { label: "برندهای منتخب (کانی راش، اکوال، کوک، ایت)", action: "brands" },
-        { label: "فروش ویژه مردانه", cat: "همه", sale: true }
-      ],
-      "بچگانه": [
-        { label: "جدیدترین‌های بچگانه", cat: "همه", sale: false },
-        { label: "ست و تیشرت بچگانه", cat: "ست و تیشرت بچگانه", sale: false },
-        { label: "پیراهن بچگانه", cat: "پیراهن بچگانه", sale: false },
-        { label: "شلوار و جین بچگانه", cat: "شلوار بچگانه", sale: false },
-        { label: "هودی و کاپشن بچگانه", cat: "هودی و کاپشن بچگانه", sale: false },
-        { label: "فروش ویژه بچگانه", cat: "همه", sale: true }
-      ]
+    const products = typeof PRODUCTS !== "undefined" ? PRODUCTS : [];
+    const settings = typeof SHOP_SETTINGS !== "undefined" ? SHOP_SETTINGS : {
+      whatsappNumber: "989115238561",
+      shippingFee: 85000,
+      freeShippingThreshold: 2000000,
+      coupons: { "AYMIN10": 10 }
     };
 
-    const categoriesByGender = {
-      "همه": ["همه", "پیراهن", "تیشرت و پولو", "جین و شلوار", "کت و هودی", "ست و تیشرت بچگانه", "پیراهن بچگانه", "شلوار بچگانه", "هودی و کاپشن بچگانه"],
-      "مردانه": ["همه", "پیراهن", "تیشرت و پولو", "جین و شلوار", "کت و هودی"],
-      "بچگانه": ["همه", "ست و تیشرت بچگانه", "پیراهن بچگانه", "شلوار بچگانه", "هودی و کاپشن بچگانه"]
+    const SUBCATS = {
+      "پیراهن": ["آستین بلند", "آستین کوتاه", "رسمی و کلاسیک", "کژوال و اسپرت", "جین و کتان"],
+      "تیشرت و تریکو": ["یقه گرد", "یقه هفت", "پولوشرت", "لانگ و باکسی", "آستین بلند", "تریکو و بافت"],
+      "شلوار و جین": ["شلوار جین", "شلوار کتان", "شلوار کارگو و اسلش", "شلوار پارچه‌ای"],
+      "کت و هودی": ["هودی و دورس", "کت جین و کتان", "کاپشن و پافر"],
+      "کفش، کمربند و جوراب": ["کفش و کتونی", "کمربند", "جوراب"],
+      "ست راحتی و اسپرت": ["ست تیشرت و شلوارک", "ست هودی و شلوار"],
+      "تیشرت و پولوشرت بچگانه": ["تیشرت بچگانه", "پولوشرت بچگانه"],
+      "پیراهن بچگانه": ["پیراهن بچگانه"],
+      "شلوار بچگانه": ["جین بچگانه", "کتان و اسلش بچگانه"],
+      "هودی و کاپشن بچگانه": ["هودی بچگانه", "کاپشن بچگانه"],
+      "کفش، کمربند و جوراب بچگانه": ["کفش بچگانه", "کمربند بچگانه", "جوراب بچگانه"]
+    };
+
+    const CATEGORIES_BY_GENDER = {
+      "همه": ["همه", "پیراهن", "تیشرت و تریکو", "شلوار و جین", "کت و هودی", "کفش، کمربند و جوراب", "ست راحتی و اسپرت", "پیراهن بچگانه", "شلوار بچگانه", "هودی و کاپشن بچگانه", "کفش، کمربند و جوراب بچگانه"],
+      "مردانه": ["همه", "پیراهن", "تیشرت و تریکو", "شلوار و جین", "کت و هودی", "کفش، کمربند و جوراب"],
+      "بچگانه": ["همه", "ست راحتی و اسپرت", "تیشرت و پولوشرت بچگانه", "پیراهن بچگانه", "شلوار بچگانه", "هودی و کاپشن بچگانه", "کفش، کمربند و جوراب بچگانه"]
+    };
+
+    const MANGO_MENU = {
+      "مردانه": [
+        { title: "جدیدترین‌ها", cat: "همه", subs: [] },
+        { title: "پیراهن مردانه", cat: "پیراهن", subs: ["آستین کوتاه", "آستین بلند", "کژوال و اسپرت", "رسمی و کلاسیک", "جین و کتان"] },
+        { title: "تیشرت و تریکو", cat: "تیشرت و تریکو", subs: ["یقه گرد", "یقه هفت", "پولوشرت", "لانگ و باکسی", "آستین بلند", "تریکو و بافت"] },
+        { title: "شلوار و جین", cat: "شلوار و جین", subs: ["شلوار جین", "شلوار کتان", "شلوار کارگو و اسلش", "شلوار پارچه‌ای"] },
+        { title: "کت، هودی و زمستانه", cat: "کت و هودی", subs: ["هودی و دورس", "کت جین و کتان", "کاپشن و پافر"] },
+        { title: "کفش، کمربند و جوراب", cat: "کفش، کمربند و جوراب", subs: ["کفش و کتونی", "کمربند", "جوراب"] },
+        { title: "برندهای منتخب", action: "brands", subs: [] },
+        { title: "فروش ویژه مردانه", cat: "همه", sale: true, subs: [] }
+      ],
+      "بچگانه": [
+        { title: "جدیدترین‌های بچگانه", cat: "همه", subs: [] },
+        { title: "ست راحتی و اسپرت", cat: "ست راحتی و اسپرت", subs: ["ست تیشرت و شلوارک", "ست هودی و شلوار"] },
+        { title: "تیشرت و پیراهن بچگانه", cat: "پیراهن بچگانه", subs: ["پیراهن بچگانه"] },
+        { title: "شلوار بچگانه", cat: "شلوار بچگانه", subs: ["جین بچگانه", "کتان و اسلش بچگانه"] },
+        { title: "هودی و کاپشن بچگانه", cat: "هودی و کاپشن بچگانه", subs: ["هودی بچگانه", "کاپشن بچگانه"] },
+        { title: "کفش، کمربند و جوراب بچگانه", cat: "کفش، کمربند و جوراب بچگانه", subs: ["کفش بچگانه", "کمربند بچگانه", "جوراب بچگانه"] },
+        { title: "فروش ویژه بچگانه", cat: "همه", sale: true, subs: [] }
+      ]
     };
 
     let activeGender = "همه";
     let activeCategory = "همه";
+    let activeSubCategory = "همه";
     let activeFit = "همه";
     let activeBrand = "همه";
     let onlySale = false;
@@ -1436,13 +1009,9 @@
     let currentHeroIdx = 0;
 
     function initRandomHero() {
-      const shuffled = [...products].sort(() => Math.random() - 0.5);
-      heroSlidesData = shuffled.slice(0, 3);
-
-      const track = document.getElementById("heroTrack");
-      const dots = document.getElementById("heroDots");
-
-      track.innerHTML = heroSlidesData.map((p, idx) => `
+      if (!products.length) return;
+      heroSlidesData = [...products].sort(() => Math.random() - 0.5).slice(0, 3);
+      document.getElementById("heroTrack").innerHTML = heroSlidesData.map((p, idx) => `
         <div class="hero-slide">
           <div class="hero-slide-text">
             <span class="hero-badge">${p.gender} • ${p.brand}</span>
@@ -1451,12 +1020,12 @@
             <button class="cta-sharp" onclick="openProductModal(${p.id})">مشاهده و انتخاب سایز</button>
           </div>
           <div class="hero-slide-media">
-            ${mediaHtml(p.image, p.category, p.name, true)}
+            ${mediaHtml(p.image, p.category, p.subCategory, p.name, true)}
           </div>
         </div>
       `).join("");
 
-      dots.innerHTML = heroSlidesData.map((_, i) => `
+      document.getElementById("heroDots").innerHTML = heroSlidesData.map((_, i) => `
         <button class="dot ${i === 0 ? 'active' : ''}" onclick="goHeroSlide(${i})"></button>
       `).join("");
     }
@@ -1471,7 +1040,7 @@
       if (heroSlidesData.length) goHeroSlide((currentHeroIdx + 1) % heroSlidesData.length);
     }, 5500);
 
-    // ======= منوی بازشو MANGO =======
+    // ======= منوی بازشو MANGO با آکاردئون زیرمجموعه =======
     function toggleMangoMenu(open) {
       document.getElementById("mangoMenu").classList.toggle("open", open);
       if (open) renderMangoMenu();
@@ -1485,29 +1054,53 @@
     }
 
     function renderMangoMenu() {
-      const list = document.getElementById("mangoMenuList");
-      const items = menuConfig[menuGender];
-      list.innerHTML = items.map(item => `
-        <button class="mango-menu-link ${item.sale ? 'promo' : ''}" onclick='handleMenuClick(${JSON.stringify(item)})'>
-          <span>${item.label}</span>
-          <span style="color:#9ca3af; font-size:0.85rem;">←</span>
-        </button>
-      `).join("");
+      const items = MANGO_MENU[menuGender];
+      document.getElementById("mangoMenuList").innerHTML = items.map((item, idx) => {
+        if (item.subs && item.subs.length) {
+          return `
+            <div class="menu-group" id="mg-${idx}">
+              <button class="mango-menu-link" onclick="document.getElementById('mg-${idx}').classList.toggle('open')">
+                <span>${item.title}</span>
+                <span style="color:#9ca3af;">⌄</span>
+              </button>
+              <div class="menu-sublist">
+                <button class="menu-sub-btn" onclick="selectFromMenu('${item.cat}', 'همه', false)">نمایش همه ${item.title}</button>
+                ${item.subs.map(s => `
+                  <button class="menu-sub-btn" onclick="selectFromMenu('${item.cat}', '${s}', false)">• ${s}</button>
+                `).join("")}
+              </div>
+            </div>
+          `;
+        }
+        return `
+          <div class="menu-group">
+            <button class="mango-menu-link ${item.sale ? 'promo' : ''}" onclick="selectFromMenu('${item.cat || 'همه'}', 'همه', ${!!item.sale}, '${item.action || ''}')">
+              <span>${item.title}</span>
+              <span style="color:#9ca3af; font-size:0.85rem;">←</span>
+            </button>
+          </div>
+        `;
+      }).join("");
     }
 
-    function handleMenuClick(item) {
+    function selectFromMenu(cat, sub, isSale, action) {
       toggleMangoMenu(false);
-      if (item.action === "brands") {
+      if (action === "brands") {
         switchGender(menuGender, false);
         document.getElementById("brands").scrollIntoView({ behavior: "smooth" });
         return;
       }
-      onlySale = !!item.sale;
       activeBrand = "همه";
       document.querySelectorAll("#brandTabs .brand-card").forEach(c => c.classList.toggle("active", c.dataset.brand === "همه"));
-      switchGender(menuGender, false);
-      activeCategory = item.cat;
+      activeGender = menuGender;
+      activeCategory = cat;
+      activeSubCategory = sub;
+      onlySale = !!isSale;
+
+      document.querySelectorAll("#genderSwitch .g-pill").forEach(b => b.classList.toggle("active", b.dataset.gender === activeGender));
+      document.querySelectorAll("#desktopGenderLinks button").forEach(b => b.classList.toggle("active", b.textContent.trim() === activeGender));
       renderCategoryTabs();
+      renderSubCategoryTabs();
       renderProducts();
       document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
     }
@@ -1515,62 +1108,109 @@
     function toggleSearchBar() {
       const drop = document.getElementById("searchDrop");
       drop.classList.toggle("open");
-      if (drop.classList.contains("open")) {
-        document.getElementById("searchInput").focus();
-      }
+      if (drop.classList.contains("open")) document.getElementById("searchInput").focus();
     }
 
-    // ======= بخش‌بندی مردانه / بچگانه و دسته‌بندی =======
+    // ======= فیلترها =======
     function switchGender(gender, scroll = true) {
       activeGender = gender;
       activeCategory = "همه";
+      activeSubCategory = "همه";
       onlySale = false;
 
       document.querySelectorAll("#genderSwitch .g-pill").forEach(b => b.classList.toggle("active", b.dataset.gender === gender));
       document.querySelectorAll("#desktopGenderLinks button").forEach(b => b.classList.toggle("active", b.textContent.trim() === gender));
 
       renderCategoryTabs();
+      renderSubCategoryTabs();
       renderProducts();
       if (scroll) document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
     }
 
     function renderCategoryTabs() {
-      const list = categoriesByGender[activeGender] || categoriesByGender["همه"];
+      const list = CATEGORIES_BY_GENDER[activeGender] || CATEGORIES_BY_GENDER["همه"];
       document.getElementById("catTabs").innerHTML = list.map(c => `
-        <button class="f-tab ${c === activeCategory ? 'active' : ''}" onclick="selectCategory('${c}')">${c === 'همه' ? 'همه محصولات' : c}</button>
+        <button class="f-tab ${c === activeCategory ? 'active' : ''}" onclick="selectCategory('${c}')">${c === 'همه' ? 'همه دسته‌ها' : c}</button>
       `).join("");
     }
 
     function selectCategory(cat) {
       onlySale = false;
       activeCategory = cat;
+      activeSubCategory = "همه";
       renderCategoryTabs();
+      renderSubCategoryTabs();
       renderProducts();
     }
 
-    // ======= رندر محصولات =======
-    function garmentPlaceholder(cat, large = false) {
-      const size = large ? 110 : 76;
-      return `
-        <svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-          ${cat.includes("شلوار") || cat.includes("جین")
-            ? '<path d="M6 2h12l1 20h-5l-2-11-2 11H5z"/>'
-            : '<path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>'
-          }
-        </svg>
+    function renderSubCategoryTabs() {
+      const box = document.getElementById("subcatTabs");
+      const subs = SUBCATS[activeCategory];
+      if (!subs || !subs.length) {
+        box.classList.remove("show");
+        box.innerHTML = "";
+        return;
+      }
+      box.classList.add("show");
+      box.innerHTML = `
+        <button class="sub-pill ${activeSubCategory === 'همه' ? 'active' : ''}" onclick="selectSubCategory('همه')">همه مدل‌ها</button>
+        ${subs.map(s => `
+          <button class="sub-pill ${activeSubCategory === s ? 'active' : ''}" onclick="selectSubCategory('${s}')">${s}</button>
+        `).join("")}
       `;
     }
 
-    function mediaHtml(src, cat, name, large = false) {
+    function selectSubCategory(sub) {
+      activeSubCategory = sub;
+      renderSubCategoryTabs();
+      renderProducts();
+    }
+
+    function resetAllFilters() {
+      activeGender = "همه";
+      activeCategory = "همه";
+      activeSubCategory = "همه";
+      activeFit = "همه";
+      activeBrand = "همه";
+      onlySale = false;
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("sortSelect").value = "default";
+      document.querySelectorAll("#genderSwitch .g-pill").forEach(b => b.classList.toggle("active", b.dataset.gender === "همه"));
+      document.querySelectorAll("#brandTabs .brand-card").forEach(c => c.classList.toggle("active", c.dataset.brand === "همه"));
+      document.querySelectorAll("#fitTabs .fit-pill").forEach(f => f.classList.toggle("active", f.dataset.fit === "همه"));
+      renderCategoryTabs();
+      renderSubCategoryTabs();
+      renderProducts();
+    }
+
+    // ======= آیکون‌های جایگزین هوشمند بر اساس نوع کالا =======
+    function garmentPlaceholder(cat, sub, large = false) {
+      const size = large ? 105 : 72;
+      const label = (sub || cat || "");
+      let svgPath = '<path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>';
+      if (label.includes("شلوار") || label.includes("جین")) {
+        svgPath = '<path d="M6 2h12l1 20h-5l-2-11-2 11H5z"/>';
+      } else if (label.includes("کفش") || label.includes("کتونی")) {
+        svgPath = '<path d="M3 16h18v3H3zM5 16l2-7 4 3 5-2 3 6"/>';
+      } else if (label.includes("کمربند")) {
+        svgPath = '<rect x="2" y="9" width="20" height="6" rx="1"/><rect x="9" y="8" width="6" height="8" rx="1"/>';
+      } else if (label.includes("جوراب")) {
+        svgPath = '<path d="M8 3h6v9l4 4a2.5 2.5 0 0 1-3.5 3.5L9 14V3z"/>';
+      }
+      return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">${svgPath}</svg>`;
+    }
+
+    function mediaHtml(src, cat, sub, name, large = false) {
       if (src) {
         return `
           <img src="${src}" alt="${name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
           <div style="display:none; width:100%; height:100%; place-items:center;">
-            ${garmentPlaceholder(cat, large)}
+            ${garmentPlaceholder(cat, sub, large)}
           </div>
         `;
       }
-      return garmentPlaceholder(cat, large);
+      return garmentPlaceholder(cat, sub, large);
     }
 
     function formatToman(n) {
@@ -1578,22 +1218,35 @@
     }
 
     function renderProducts() {
-      const grid = document.getElementById("productsGrid");
-      const filtered = products.filter(p => {
+      const sortVal = document.getElementById("sortSelect").value;
+      let filtered = products.filter(p => {
         const matchGender = activeGender === "همه" || p.gender === activeGender;
         const matchCat = activeCategory === "همه" || p.category === activeCategory;
+        const matchSub = activeSubCategory === "همه" || p.subCategory === activeSubCategory;
         const matchFit = activeFit === "همه" || p.fit === activeFit;
         const matchBrand = activeBrand === "همه" || p.brand === activeBrand;
-        const matchSale = !onlySale || p.isSale;
+        const matchSale = (!onlySale && sortVal !== "sale") || p.isSale;
         const q = searchQuery.toLowerCase();
-        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.category.includes(searchQuery) || p.gender.includes(searchQuery);
-        return matchGender && matchCat && matchFit && matchBrand && matchSale && matchSearch;
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.category.includes(searchQuery) || (p.subCategory && p.subCategory.includes(searchQuery)) || p.fit.toLowerCase().includes(q);
+        return matchGender && matchCat && matchSub && matchFit && matchBrand && matchSale && matchSearch;
       });
 
+      if (sortVal === "price-asc") filtered.sort((a, b) => a.price - b.price);
+      if (sortVal === "price-desc") filtered.sort((a, b) => b.price - a.price);
+
+      const parts = [];
+      if (activeGender !== "همه") parts.push(activeGender);
+      if (activeBrand !== "همه") parts.push(activeBrand);
+      if (activeCategory !== "همه") parts.push(activeCategory);
+      if (activeSubCategory !== "همه") parts.push(activeSubCategory);
+      if (activeFit !== "همه") parts.push(activeFit);
+      if (onlySale || sortVal === "sale") parts.push("فروش ویژه");
+      document.getElementById("activeFilterLabel").textContent = parts.length ? `فیلتر فعال: ${parts.join(" / ")}` : "نمایش همه محصولات";
       document.getElementById("resultCount").textContent = `${filtered.length.toLocaleString("fa-IR")} محصول`;
 
+      const grid = document.getElementById("productsGrid");
       if (!filtered.length) {
-        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:45px 0; color:var(--muted);">محصولی با این مشخصات پیدا نشد</p>`;
+        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:45px 0; color:var(--muted);">محصولی با این فیلتر پیدا نشد</p>`;
         return;
       }
 
@@ -1606,8 +1259,8 @@
               <button class="wish-card-btn ${isLiked ? 'liked' : ''}" onclick="toggleWishlist(${p.id}, event)" aria-label="علاقه‌مندی">
                 ${isLiked ? "♥" : "♡"}
               </button>
-              <span class="p-fit-tag">${p.fit}</span>
-              ${mediaHtml(p.image, p.category, p.name, false)}
+              <span class="p-fit-tag">${p.subCategory || p.fit}</span>
+              ${mediaHtml(p.image, p.category, p.subCategory, p.name, false)}
             </div>
             <div class="p-meta-row">
               <span class="p-brand-label">${p.brand}</span>
@@ -1627,7 +1280,7 @@
       }).join("");
     }
 
-    // ======= مودال محصول و جدول سایز مردانه/بچگانه =======
+    // ======= مودال محصول + جدول سایز هوشمند =======
     let modalProduct = null;
     let modalColor = "";
     let modalSize = "";
@@ -1641,8 +1294,9 @@
 
       renderModalMedia();
       document.getElementById("modalGender").textContent = modalProduct.gender;
-      document.getElementById("modalBrand").textContent = `برند: ${modalProduct.brand}`;
-      document.getElementById("modalFit").textContent = `قواره: ${modalProduct.fit}`;
+      document.getElementById("modalBrand").textContent = modalProduct.brand;
+      document.getElementById("modalSub").textContent = modalProduct.subCategory || modalProduct.category;
+      document.getElementById("modalFit").textContent = modalProduct.fit;
       document.getElementById("modalTitle").textContent = modalProduct.name;
       document.getElementById("modalDesc").textContent = modalProduct.desc;
       document.getElementById("modalPrices").innerHTML = `
@@ -1652,27 +1306,20 @@
 
       const table = document.getElementById("sizeTable");
       table.classList.remove("open");
-      if (modalProduct.gender === "بچگانه") {
-        table.innerHTML = `
-          <thead><tr><th>سایز (سن)</th><th>قد کودک (سانتی‌متر)</th><th>وزن پیشنهادی</th></tr></thead>
-          <tbody>
-            <tr><td>۲-۴ سال</td><td>۹۲ - ۱۰۴</td><td>۱۲ - ۱۶ کیلو</td></tr>
-            <tr><td>۴-۶ سال</td><td>۱۰۴ - ۱۱۶</td><td>۱۷ - ۲۱ کیلو</td></tr>
-            <tr><td>۶-۸ سال</td><td>۱۱۶ - ۱۲۸</td><td>۲۲ - ۲۷ کیلو</td></tr>
-            <tr><td>۸-۱۰ سال</td><td>۱۲۸ - ۱۴۰</td><td>۲۸ - ۳۴ کیلو</td></tr>
-            <tr><td>۱۰-۱۲ سال</td><td>۱۴۰ - ۱۵۲</td><td>۳۵ - ۴۳ کیلو</td></tr>
-          </tbody>
-        `;
+      const sub = modalProduct.subCategory || "";
+
+      if (sub.includes("کفش")) {
+        table.innerHTML = modalProduct.gender === "بچگانه"
+          ? `<thead><tr><th>سایز</th><th>طول پا (سانتی‌متر)</th></tr></thead><tbody><tr><td>26-28</td><td>۱۶.۵ - ۱۷.۵</td></tr><tr><td>30-32</td><td>۱۹ - ۲۰.۵</td></tr><tr><td>34</td><td>۲۱.۵</td></tr></tbody>`
+          : `<thead><tr><th>سایز کفش</th><th>طول کف پا (سانتی‌متر)</th></tr></thead><tbody><tr><td>40</td><td>۲۵.۵</td></tr><tr><td>41</td><td>۲۶</td></tr><tr><td>42</td><td>۲۷</td></tr><tr><td>43</td><td>۲۷.۵</td></tr><tr><td>44</td><td>۲۸.۵</td></tr></tbody>`;
+      } else if (sub.includes("کمربند")) {
+        table.innerHTML = `<thead><tr><th>سایز کمربند</th><th>مناسب سایز شلوار</th></tr></thead><tbody><tr><td>105</td><td>۳۰ - ۳۱</td></tr><tr><td>110</td><td>۳۲ - ۳۳</td></tr><tr><td>115</td><td>۳۴</td></tr><tr><td>120</td><td>۳۶ - ۳۸</td></tr></tbody>`;
+      } else if (sub.includes("جوراب")) {
+        table.innerHTML = `<thead><tr><th>راهنمای سایز</th></tr></thead><tbody><tr><td>تولید شده با کش استاندارد و مناسب تمام سایزهای رده مربوطه</td></tr></tbody>`;
+      } else if (modalProduct.gender === "بچگانه") {
+        table.innerHTML = `<thead><tr><th>سایز (سن)</th><th>قد کودک</th><th>وزن پیشنهادی</th></tr></thead><tbody><tr><td>۲-۴ سال</td><td>۹۲ - ۱۰۴</td><td>۱۲ - ۱۶ کیلو</td></tr><tr><td>۴-۶ سال</td><td>۱۰۴ - ۱۱۶</td><td>۱۷ - ۲۱ کیلو</td></tr><tr><td>۶-۸ سال</td><td>۱۱۶ - ۱۲۸</td><td>۲۲ - ۲۷ کیلو</td></tr><tr><td>۸-۱۰ سال</td><td>۱۲۸ - ۱۴۰</td><td>۲۸ - ۳۴ کیلو</td></tr><tr><td>۱۰-۱۲ سال</td><td>۱۴۰ - ۱۵۲</td><td>۳۵ - ۴۳ کیلو</td></tr></tbody>`;
       } else {
-        table.innerHTML = `
-          <thead><tr><th>سایز</th><th>دور کمر / سینه</th><th>قد پیشنهادی</th><th>وزن پیشنهادی</th></tr></thead>
-          <tbody>
-            <tr><td>M / 30-31</td><td>۹۶ - ۱۰۰</td><td>۱۶۸ - ۱۷۵</td><td>۶۲ - ۷۲ کیلو</td></tr>
-            <tr><td>L / 32-33</td><td>۱۰۲ - ۱۰۶</td><td>۱۷۴ - ۱۸۲</td><td>۷۳ - ۸۳ کیلو</td></tr>
-            <tr><td>XL / 34</td><td>۱۰۸ - ۱۱۲</td><td>۱۷۸ - ۱۸۸</td><td>۸۴ - ۹۴ کیلو</td></tr>
-            <tr><td>XXL / 36</td><td>۱۱۴ - ۱۲۰</td><td>۱۸۰ - ۱۹۳</td><td>۹۵ - ۱۰۸ کیلو</td></tr>
-          </tbody>
-        `;
+        table.innerHTML = `<thead><tr><th>سایز</th><th>دور کمر / سینه</th><th>قد پیشنهادی</th><th>وزن پیشنهادی</th></tr></thead><tbody><tr><td>M / 30-31</td><td>۹۶ - ۱۰۰</td><td>۱۶۸ - ۱۷۵</td><td>۶۲ - ۷۲ کیلو</td></tr><tr><td>L / 32-33</td><td>۱۰۲ - ۱۰۶</td><td>۱۷۴ - ۱۸۲</td><td>۷۳ - ۸۳ کیلو</td></tr><tr><td>XL / 34</td><td>۱۰۸ - ۱۱۲</td><td>۱۷۸ - ۱۸۸</td><td>۸۴ - ۹۴ کیلو</td></tr><tr><td>XXL / 36</td><td>۱۱۴ - ۱۲۰</td><td>۱۸۰ - ۱۹۳</td><td>۹۵ - ۱۰۸ کیلو</td></tr></tbody>`;
       }
 
       renderModalOptions();
@@ -1681,7 +1328,7 @@
 
     function renderModalMedia() {
       const imgs = modalProduct.gallery && modalProduct.gallery.length ? modalProduct.gallery : [modalProduct.image];
-      document.getElementById("modalMedia").innerHTML = mediaHtml(imgs[modalImgIndex], modalProduct.category, modalProduct.name, true);
+      document.getElementById("modalMedia").innerHTML = mediaHtml(imgs[modalImgIndex], modalProduct.category, modalProduct.subCategory, modalProduct.name, true);
       const thumbsEl = document.getElementById("modalThumbs");
       if (imgs.length > 1) {
         thumbsEl.style.display = "flex";
@@ -1706,40 +1353,23 @@
       `).join("");
     }
 
-    function closeModal() {
-      document.getElementById("productModalBackdrop").classList.remove("open");
-    }
+    function closeModal() { document.getElementById("productModalBackdrop").classList.remove("open"); }
 
     function addModalToCart() {
       const existing = cart.find(i => i.id === modalProduct.id && i.size === modalSize && i.color === modalColor);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({
-          id: modalProduct.id,
-          name: `${modalProduct.name} (${modalProduct.brand})`,
-          price: modalProduct.price,
-          size: modalSize,
-          color: modalColor,
-          qty: 1
-        });
-      }
+      if (existing) existing.qty += 1;
+      else cart.push({ id: modalProduct.id, name: `${modalProduct.name} (${modalProduct.brand})`, price: modalProduct.price, size: modalSize, color: modalColor, qty: 1 });
       saveCart();
       closeModal();
       showToast("به سبد خرید اضافه شد");
     }
 
-    // ======= علاقه‌مندی‌ها (قلب) =======
+    // ======= علاقه‌مندی‌ها =======
     function toggleWishlist(id, e) {
       if (e) e.stopPropagation();
       const idx = wishlist.indexOf(id);
-      if (idx > -1) {
-        wishlist.splice(idx, 1);
-        showToast("از علاقه‌مندی‌ها حذف شد");
-      } else {
-        wishlist.push(id);
-        showToast("به علاقه‌مندی‌ها اضافه شد");
-      }
+      if (idx > -1) { wishlist.splice(idx, 1); showToast("از علاقه‌مندی‌ها حذف شد"); }
+      else { wishlist.push(id); showToast("به علاقه‌مندی‌ها اضافه شد"); }
       localStorage.setItem("aymin_wish_v1", JSON.stringify(wishlist));
       renderProducts();
       renderWishlist();
@@ -1774,22 +1404,14 @@
       }
     }
 
-    // ======= سیستم حساب کاربری =======
+    // ======= حساب کاربری =======
     let authTab = "login";
-
-    function openAccountModal() {
-      renderAccountContent();
-      document.getElementById("accountModalBackdrop").classList.add("open");
-    }
-
-    function closeAccountModal() {
-      document.getElementById("accountModalBackdrop").classList.remove("open");
-    }
+    function openAccountModal() { renderAccountContent(); document.getElementById("accountModalBackdrop").classList.add("open"); }
+    function closeAccountModal() { document.getElementById("accountModalBackdrop").classList.remove("open"); }
 
     function renderAccountContent() {
       const box = document.getElementById("accountContent");
       document.getElementById("userDot").classList.toggle("show", !!currentUser);
-
       if (currentUser) {
         const orders = currentUser.orders || [];
         box.innerHTML = `
@@ -1847,14 +1469,7 @@
       const phone = document.getElementById("regPhone").value.trim();
       const pass = document.getElementById("regPass").value;
       const address = document.getElementById("regAddress").value.trim();
-
-      if (users.some(u => u.phone === phone)) {
-        showToast("این شماره قبلاً ثبت شده است، وارد شوید");
-        authTab = "login";
-        renderAccountContent();
-        return;
-      }
-
+      if (users.some(u => u.phone === phone)) { showToast("این شماره قبلاً ثبت شده است، وارد شوید"); authTab = "login"; renderAccountContent(); return; }
       const newUser = { name, phone, pass, address, orders: [] };
       users.push(newUser);
       localStorage.setItem("aymin_users_v1", JSON.stringify(users));
@@ -1870,10 +1485,7 @@
       const phone = document.getElementById("loginPhone").value.trim();
       const pass = document.getElementById("loginPass").value;
       const found = users.find(u => u.phone === phone && u.pass === pass);
-      if (!found) {
-        showToast("شماره یا رمز عبور اشتباه است");
-        return;
-      }
+      if (!found) { showToast("شماره یا رمز عبور اشتباه است"); return; }
       currentUser = found;
       localStorage.setItem("aymin_current_user", JSON.stringify(currentUser));
       prefillCartCustomer();
@@ -1926,8 +1538,8 @@
     function applyCoupon() {
       const code = document.getElementById("couponInput").value.trim().toUpperCase();
       if (!code) return;
-      if (COUPONS[code]) {
-        appliedCoupon = { code, percent: COUPONS[code] };
+      if (settings.coupons[code]) {
+        appliedCoupon = { code, percent: settings.coupons[code] };
         showToast(`کد تخفیف ${code} اعمال شد`);
         renderCart();
       } else {
@@ -1941,7 +1553,7 @@
       const afterDiscount = subtotal - discount;
       const delivery = document.getElementById("deliveryMethod").value;
       const isPickup = delivery.includes("حضوری");
-      const shipping = !cart.length || isPickup || afterDiscount >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_FEE;
+      const shipping = !cart.length || isPickup || afterDiscount >= settings.freeShippingThreshold ? 0 : settings.shippingFee;
       return { subtotal, discount, afterDiscount, shipping, total: afterDiscount + shipping, isPickup };
     }
 
@@ -1964,16 +1576,10 @@
       document.getElementById("cartShipping").textContent = totals.shipping === 0 ? "رایگان" : formatToman(totals.shipping);
 
       const shipBar = document.getElementById("freeShipBar");
-      if (!cart.length) {
-        shipBar.textContent = `ارسال رایگان برای خریدهای بالای ${formatToman(FREE_SHIPPING_THRESHOLD)}`;
-      } else if (totals.isPickup) {
-        shipBar.textContent = "تحویل حضوری در گالری جانقربانی (کلاله) — رایگان";
-      } else if (totals.afterDiscount >= FREE_SHIPPING_THRESHOLD) {
-        shipBar.textContent = "ارسال سفارش شما رایگان شد";
-      } else {
-        const diff = FREE_SHIPPING_THRESHOLD - totals.afterDiscount;
-        shipBar.textContent = `فقط ${formatToman(diff)} تا ارسال رایگان`;
-      }
+      if (!cart.length) shipBar.textContent = `ارسال رایگان برای خریدهای بالای ${formatToman(settings.freeShippingThreshold)}`;
+      else if (totals.isPickup) shipBar.textContent = "تحویل حضوری در گالری جانقربانی (کلاله) — رایگان";
+      else if (totals.afterDiscount >= settings.freeShippingThreshold) shipBar.textContent = "ارسال سفارش شما رایگان شد";
+      else shipBar.textContent = `فقط ${formatToman(settings.freeShippingThreshold - totals.afterDiscount)} تا ارسال رایگان`;
 
       const box = document.getElementById("cartItems");
       if (!cart.length) {
@@ -2048,7 +1654,7 @@
     function sendWhatsApp() {
       const t = buildOrderText();
       if (!t) return;
-      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`, "_blank");
+      window.open(`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(t)}`, "_blank");
     }
 
     function copyOrder() {
@@ -2090,10 +1696,11 @@
 
     initRandomHero();
     renderCategoryTabs();
+    renderSubCategoryTabs();
     renderProducts();
     renderCart();
     renderWishlist();
     document.getElementById("userDot").classList.toggle("show", !!currentUser);
   </script>
 </body>
-</html>
+  </html>
