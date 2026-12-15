@@ -114,7 +114,7 @@ const PRODUCTS = [
       { name: "سرمه‌ای", hex: "#0f2547" },
       { name: "ذغالی", hex: "#27272a" }
       { name: "آجری", hex: "#b91c1c" }
-      { name: "قرمز", hex: "#dc2626" },
+      { name: "قرمز", hex: "#dc2626" ,image: "images/kanirush/yaghe-red.jpg" },
     ],
     sizes: ["M", "L", "XL", "XXL"],
     image: "images/kanirush/tshirt/polo-1.jpg"
