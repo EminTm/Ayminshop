@@ -95,7 +95,7 @@ const PRODUCTS = [
       { name: "سبز یشمی", hex: "#14532d" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-    image: "images/kanirush/tshirt/gerd-1.jpg"
+
   },
   {
     id: 5,
