@@ -98,26 +98,23 @@ const PRODUCTS = [
     image: "images/kanirush/tshirt/gerd-1.jpg"
   },
   {
-    id: 5,
+    id: 4,
     gender: "مردانه",
     brand: "Kanirush",
-    name: "تیشرت پولوشرت کانی راش",
+    name: "پولوشرت یقه‌دار مردانه کانی راش",
     category: "تیشرت و تریکو",
-    subCategory: " پولوشرت ",
+    subCategory: "پولوشرت",
     fit: "اسلیم فیت (Slim Fit)",
-    price: 610000,
-    oldPrice: 720000,
-    tag: "تخفیف",
-    isSale: true,
-    desc: "تیشرت پولوشرت خوش‌فرم مناسب استفاده تک‌پوش ",
+    price: 890000,
+    oldPrice: null,
+    tag: "جدید",
+    isSale: false,
+    desc: "پولوشرت یقه‌دار اورجینال کانی راش با دوخت تمیز و پارچه لطیف",
     colors: [
-      { name: "سرمه‌ای", hex: "#0f2547" },
-      { name: "ذغالی", hex: "#27272a" }
-      { name: "آجری", hex: "#b91c1c" }
-      { name: "قرمز", hex: "#dc2626" ,image: "images/kanirush/yaghe-red.jpg" },
+      { name: "قرمز", hex: "#dc2626", image: "images/kanirush/yaghe-red.jpg" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-    image: "images/kanirush/tshirt/polo-1.jpg"
+    image: "images/kanirush/yaghe-red.jpg"
   },
   {
     id: 6,
