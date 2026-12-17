@@ -10,7 +10,7 @@ const SHOP_SETTINGS = {
 
 // ======= لیست محصولات فروشگاه (مردانه و بچگانه) =======
 const PRODUCTS = [
-  // ---------- محصول واقعی آپلود شده ----------
+  // ---------- محصول واقعی آپلود شده (با گالری ۵ عکسی) ----------
   {
     id: 27,
     gender: "مردانه",
@@ -28,7 +28,14 @@ const PRODUCTS = [
       { name: "قرمز", hex: "#dc2626", image: "images/kanirush/yaghe-red.jpg" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-    image: "images/kanirush/yaghe/yaghe-red.jpg"
+    image: "images/kanirush/yaghe-red.jpg",
+    gallery: [
+      "images/kanirush/yaghe-red.jpg",
+      "images/kanirush/yaghe/yaghe.jpg",
+      "images/kanirush/yaghe/yaghe-1.jpg",
+      "images/kanirush/yaghe/yaghe-2.jpg",
+      "images/kanirush/yaghe/yaghe-3.jpg"
+    ]
   },
 
   // ---------- پیراهن مردانه ----------
