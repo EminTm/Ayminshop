@@ -28,7 +28,7 @@ const PRODUCTS = [
       { name: "قرمز", hex: "#dc2626", image: "images/kanirush/yaghe-red.jpg" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-    image: "images/kanirush/yaghe-red.jpg"
+    image: "images/kanirush/yaghe/yaghe-red.jpg"
   },
 
   // ---------- پیراهن مردانه ----------
