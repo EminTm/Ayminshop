@@ -233,16 +233,37 @@
     .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 130; display: none; align-items: center; justify-content: center; padding: 16px; }
     .modal-backdrop.open { display: flex; }
 
-    .product-modal { background: #fff; width: 100%; max-width: 840px; max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 0.9fr 1.1fr; position: relative; }
+    .product-modal { background: #fff; width: 100%; max-width: 880px; max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; position: relative; }
     .account-modal { background: #fff; width: 100%; max-width: 460px; max-height: 92vh; overflow-y: auto; padding: 26px; position: relative; }
-    .modal-close { position: absolute; top: 12px; left: 12px; width: 34px; height: 34px; background: #fff; border: 1px solid var(--border); cursor: pointer; font-size: 1.1rem; z-index: 5; }
+    .modal-close { position: absolute; top: 12px; left: 12px; width: 34px; height: 34px; background: rgba(255,255,255,0.95); border: 1px solid var(--border); cursor: pointer; font-size: 1.1rem; z-index: 8; }
 
-    .modal-media-wrap { display: flex; flex-direction: column; background: var(--surface-alt); }
-    .modal-media { min-height: 350px; flex: 1; display: grid; place-items: center; }
-    .modal-media img { width: 100%; height: 100%; object-fit: cover; }
-    .modal-thumbs { display: flex; gap: 6px; padding: 8px; background: #fff; border-top: 1px solid var(--border); justify-content: center; }
-    .thumb-btn { border: 1px solid var(--border); background: #fff; padding: 4px 10px; font-size: 0.75rem; cursor: pointer; }
-    .thumb-btn.active { background: var(--black); color: #fff; border-color: var(--black); }
+    /* گالری حرفه‌ای اسکرول‌کردنی داخل صفحه محصول */
+    .modal-media-wrap { display: flex; flex-direction: column; background: #ffffff; min-width: 0; border-left: 1px solid var(--border); }
+    .modal-gallery-box { position: relative; width: 100%; aspect-ratio: 3 / 4; max-height: 460px; background: #ffffff; overflow: hidden; }
+    .modal-gallery-track { display: flex; width: 100%; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; direction: ltr; scrollbar-width: none; }
+    .modal-gallery-track::-webkit-scrollbar { display: none; }
+    .modal-slide { min-width: 100%; height: 100%; scroll-snap-align: start; display: grid; place-items: center; background: #ffffff; }
+    .modal-slide img { width: 100%; height: 100%; object-fit: contain; cursor: zoom-in; }
+
+    .gal-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; background: rgba(17,17,17,0.45); color: #fff; border: none; cursor: pointer; font-size: 1.25rem; display: grid; place-items: center; z-index: 4; transition: 0.2s; }
+    .gal-arrow:hover { background: rgba(17,17,17,0.82); }
+    .gal-prev { left: 10px; }
+    .gal-next { right: 10px; }
+
+    .gal-counter { position: absolute; top: 12px; right: 12px; background: rgba(17,17,17,0.68); color: #fff; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; z-index: 4; }
+    .gal-zoom-btn { position: absolute; bottom: 12px; right: 12px; width: 34px; height: 34px; background: rgba(255,255,255,0.92); border: 1px solid var(--border); color: var(--black); display: grid; place-items: center; cursor: pointer; z-index: 4; }
+
+    .modal-thumbs { display: flex; gap: 8px; padding: 10px 12px; background: #fff; border-top: 1px solid var(--border); overflow-x: auto; direction: ltr; scrollbar-width: none; }
+    .modal-thumbs::-webkit-scrollbar { display: none; }
+    .thumb-card { min-width: 64px; width: 64px; height: 76px; border: 1.5px solid var(--border); background: #fff; padding: 2px; cursor: pointer; overflow: hidden; display: grid; place-items: center; transition: 0.15s; flex-shrink: 0; }
+    .thumb-card.active { border: 2px solid var(--black); }
+    .thumb-card img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* لایت‌باکس زوم تمام‌صفحه */
+    .zoom-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 200; display: none; align-items: center; justify-content: center; padding: 20px; }
+    .zoom-lightbox.open { display: flex; }
+    .zoom-lightbox img { max-width: 100%; max-height: 90vh; object-fit: contain; background: #fff; }
+    .zoom-close { position: absolute; top: 16px; left: 16px; width: 40px; height: 40px; background: #fff; border: none; font-size: 1.3rem; cursor: pointer; }
 
     .modal-body { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
     .modal-fit { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--indigo); background: #eff6ff; padding: 3px 10px; width: fit-content; }
@@ -287,7 +308,7 @@
     .summary-line { display: flex; justify-content: space-between; }
 
     .wa-float { position: fixed; bottom: 20px; left: 20px; z-index: 80; background: var(--success); color: #fff; padding: 10px 16px; font-size: 0.82rem; font-weight: 700; box-shadow: 0 8px 20px rgba(0,0,0,0.18); display: inline-flex; align-items: center; gap: 6px; }
-    .toast { position: fixed; bottom: 22px; right: 22px; background: var(--black); color: #fff; padding: 10px 18px; font-size: 0.86rem; z-index: 150; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+    .toast { position: fixed; bottom: 22px; right: 22px; background: var(--black); color: #fff; padding: 10px 18px; font-size: 0.86rem; z-index: 210; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
     .toast.show { opacity: 1; }
 
     @media (max-width: 960px) {
@@ -300,6 +321,7 @@
       .hero-slide-text { padding: 24px 20px 42px; text-align: center; }
       .hero-slide-text p { margin-inline: auto; }
       .boutique-banner, .product-modal { grid-template-columns: 1fr; }
+      .modal-media-wrap { border-left: none; border-bottom: 1px solid var(--border); }
       .footer-cols { grid-template-columns: repeat(2, 1fr); }
       .fit-pills, .filter-tabs, .subcat-tabs { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-bottom: 4px; }
     }
@@ -584,11 +606,22 @@
 
   <a href="https://wa.me/989115238561" target="_blank" rel="noopener" class="wa-float">پشتیبانی واتساپ</a>
 
+  <!-- مودال جزئیات محصول با گالری اسکرول‌کردنی -->
   <div class="modal-backdrop" id="productModalBackdrop" onclick="if(event.target===this) closeModal()">
     <div class="product-modal">
       <button class="modal-close" onclick="closeModal()">✕</button>
       <div class="modal-media-wrap">
-        <div class="modal-media" id="modalMedia"></div>
+        <div class="modal-gallery-box">
+          <span class="gal-counter" id="galCounter">1 / 1</span>
+          <button class="gal-arrow gal-prev" id="galPrev" onclick="scrollModalTo(modalImgIndex - 1)" aria-label="قبلی">‹</button>
+          <button class="gal-arrow gal-next" id="galNext" onclick="scrollModalTo(modalImgIndex + 1)" aria-label="بعدی">›</button>
+          <button class="gal-zoom-btn" id="galZoomBtn" onclick="openZoomLightbox()" aria-label="بزرگنمایی">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+            </svg>
+          </button>
+          <div class="modal-gallery-track" id="modalGalleryTrack" onscroll="onGalleryScroll()"></div>
+        </div>
         <div class="modal-thumbs" id="modalThumbs"></div>
       </div>
       <div class="modal-body">
@@ -622,6 +655,12 @@
         </button>
       </div>
     </div>
+  </div>
+
+  <!-- لایت‌باکس زوم عکس -->
+  <div class="zoom-lightbox" id="zoomLightbox" onclick="if(event.target===this) closeZoomLightbox()">
+    <button class="zoom-close" onclick="closeZoomLightbox()">✕</button>
+    <img id="zoomImg" src="" alt="نمای بزرگ محصول" />
   </div>
 
   <div class="modal-backdrop" id="accountModalBackdrop" onclick="if(event.target===this) closeAccountModal()">
@@ -881,17 +920,11 @@
     function renderSubCategoryTabs() {
       const box = document.getElementById("subcatTabs");
       const subs = SUBCATS[activeCategory];
-      if (!subs || !subs.length) {
-        box.classList.remove("show");
-        box.innerHTML = "";
-        return;
-      }
+      if (!subs || !subs.length) { box.classList.remove("show"); box.innerHTML = ""; return; }
       box.classList.add("show");
       box.innerHTML = `
         <button class="sub-pill ${activeSubCategory === 'همه' ? 'active' : ''}" onclick="selectSubCategory('همه')">همه مدل‌ها</button>
-        ${subs.map(s => `
-          <button class="sub-pill ${activeSubCategory === s ? 'active' : ''}" onclick="selectSubCategory('${s}')">${s}</button>
-        `).join("")}
+        ${subs.map(s => `<button class="sub-pill ${activeSubCategory === s ? 'active' : ''}" onclick="selectSubCategory('${s}')">${s}</button>`).join("")}
       `;
     }
 
@@ -930,10 +963,10 @@
       return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">${svgPath}</svg>`;
     }
 
-    function mediaHtml(src, cat, sub, name, large = false) {
+    function mediaHtml(src, cat, sub, name, large = false, extraClick = "") {
       if (src) {
         return `
-          <img src="${src}" alt="${name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+          <img src="${src}" alt="${name}" ${extraClick} onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
           <div style="display:none; width:100%; height:100%; place-items:center;">
             ${garmentPlaceholder(cat, sub, large)}
           </div>
@@ -978,10 +1011,7 @@
       document.getElementById("resultCount").textContent = `${filtered.length.toLocaleString("fa-IR")} محصول`;
 
       const grid = document.getElementById("productsGrid");
-      if (!filtered.length) {
-        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:45px 0; color:var(--muted);">محصولی با این فیلتر پیدا نشد</p>`;
-        return;
-      }
+      if (!filtered.length) { grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:45px 0; color:var(--muted);">محصولی با این فیلتر پیدا نشد</p>`; return; }
 
       grid.innerHTML = filtered.map(p => {
         const isLiked = wishlist.includes(p.id);
@@ -1020,6 +1050,7 @@
     let modalColorIdx = 0;
     let modalSize = "";
     let modalImgIndex = 0;
+    let currentModalImgs = [];
 
     function openProductModal(id) {
       modalProduct = products.find(p => p.id === id);
@@ -1071,17 +1102,80 @@
     }
 
     function renderModalMedia() {
-      const imgs = getModalImages();
-      document.getElementById("modalMedia").innerHTML = mediaHtml(imgs[modalImgIndex], modalProduct.category, modalProduct.subCategory, modalProduct.name, true);
+      currentModalImgs = getModalImages().filter(Boolean);
+      const track = document.getElementById("modalGalleryTrack");
       const thumbsEl = document.getElementById("modalThumbs");
-      if (imgs.length > 1) {
+
+      if (!currentModalImgs.length) {
+        track.innerHTML = `<div class="modal-slide">${garmentPlaceholder(modalProduct.category, modalProduct.subCategory, true)}</div>`;
+        thumbsEl.style.display = "none";
+        document.getElementById("galPrev").style.display = "none";
+        document.getElementById("galNext").style.display = "none";
+        document.getElementById("galCounter").style.display = "none";
+        document.getElementById("galZoomBtn").style.display = "none";
+        return;
+      }
+
+      track.innerHTML = currentModalImgs.map(src => `
+        <div class="modal-slide">
+          ${mediaHtml(src, modalProduct.category, modalProduct.subCategory, modalProduct.name, true, 'onclick="openZoomLightbox()"')}
+        </div>
+      `).join("");
+
+      track.scrollLeft = 0;
+      modalImgIndex = 0;
+
+      const multi = currentModalImgs.length > 1;
+      document.getElementById("galPrev").style.display = multi ? "grid" : "none";
+      document.getElementById("galNext").style.display = multi ? "grid" : "none";
+      document.getElementById("galCounter").style.display = multi ? "block" : "none";
+      document.getElementById("galZoomBtn").style.display = "grid";
+
+      if (multi) {
         thumbsEl.style.display = "flex";
-        thumbsEl.innerHTML = imgs.map((_, idx) => `
-          <button class="thumb-btn ${idx === modalImgIndex ? 'active' : ''}" onclick="modalImgIndex=${idx}; renderModalMedia();">تصویر ${idx + 1}</button>
+        thumbsEl.innerHTML = currentModalImgs.map((src, idx) => `
+          <div class="thumb-card ${idx === 0 ? 'active' : ''}" onclick="scrollModalTo(${idx})">
+            <img src="${src}" alt="نمای ${idx + 1}" onerror="this.parentElement.style.display='none'" />
+          </div>
         `).join("");
       } else {
         thumbsEl.style.display = "none";
       }
+
+      updateGalleryIndicator();
+    }
+
+    function scrollModalTo(idx) {
+      if (!currentModalImgs.length) return;
+      modalImgIndex = (idx + currentModalImgs.length) % currentModalImgs.length;
+      const track = document.getElementById("modalGalleryTrack");
+      track.scrollTo({ left: modalImgIndex * track.clientWidth, behavior: "smooth" });
+      updateGalleryIndicator();
+    }
+
+    function onGalleryScroll() {
+      const track = document.getElementById("modalGalleryTrack");
+      if (!track.clientWidth) return;
+      const idx = Math.round(track.scrollLeft / track.clientWidth);
+      if (idx !== modalImgIndex && idx >= 0 && idx < currentModalImgs.length) {
+        modalImgIndex = idx;
+        updateGalleryIndicator();
+      }
+    }
+
+    function updateGalleryIndicator() {
+      document.getElementById("galCounter").textContent = `${(modalImgIndex + 1).toLocaleString("fa-IR")} / ${currentModalImgs.length.toLocaleString("fa-IR")}`;
+      document.querySelectorAll("#modalThumbs .thumb-card").forEach((el, i) => el.classList.toggle("active", i === modalImgIndex));
+    }
+
+    function openZoomLightbox() {
+      if (!currentModalImgs[modalImgIndex]) return;
+      document.getElementById("zoomImg").src = currentModalImgs[modalImgIndex];
+      document.getElementById("zoomLightbox").classList.add("open");
+    }
+
+    function closeZoomLightbox() {
+      document.getElementById("zoomLightbox").classList.remove("open");
     }
 
     function selectModalColor(idx) {
