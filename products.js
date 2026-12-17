@@ -31,7 +31,6 @@ const PRODUCTS = [
     image: "images/kanirush/yaghe-red.jpg",
     gallery: [
       "images/kanirush/yaghe-red.jpg",
-      "images/kanirush/yaghe/yaghe.jpg",
       "images/kanirush/yaghe/yaghe-1.jpg",
       "images/kanirush/yaghe/yaghe-2.jpg",
       "images/kanirush/yaghe/yaghe-3.jpg"
