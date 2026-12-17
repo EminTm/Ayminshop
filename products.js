@@ -9,8 +9,28 @@ const SHOP_SETTINGS = {
 };
 
 // ======= لیست محصولات فروشگاه (مردانه و بچگانه) =======
-// راهنما: هر محصول جدیدی خواستی اضافه کنی، یکی از بلوک‌های زیر رو کپی کن و شماره‌ش (id) رو یکی بیشتر بذار
 const PRODUCTS = [
+  // ---------- محصول واقعی آپلود شده ----------
+  {
+    id: 27,
+    gender: "مردانه",
+    brand: "Kanirush",
+    name: "پولوشرت یقه‌دار مردانه کانی راش",
+    category: "تیشرت و تریکو",
+    subCategory: "پولوشرت",
+    fit: "اسلیم فیت (Slim Fit)",
+    price: 890000,
+    oldPrice: null,
+    tag: "جدید",
+    isSale: false,
+    desc: "پولوشرت یقه‌دار اورجینال کانی راش با دوخت تمیز و پارچه لطیف",
+    colors: [
+      { name: "قرمز", hex: "#dc2626", image: "images/kanirush/yaghe-red.jpg" }
+    ],
+    sizes: ["M", "L", "XL", "XXL"],
+    image: "images/kanirush/yaghe-red.jpg"
+  },
+
   // ---------- پیراهن مردانه ----------
   {
     id: 1,
@@ -95,26 +115,27 @@ const PRODUCTS = [
       { name: "سبز یشمی", hex: "#14532d" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-
+    image: "images/kanirush/tshirt/gerd-1.jpg"
   },
   {
     id: 5,
     gender: "مردانه",
     brand: "Kanirush",
-    name: "پولوشرت یقه‌دار مردانه کانی راش",
+    name: "تیشرت یقه هفت اسلیم کانی راش",
     category: "تیشرت و تریکو",
-    subCategory: "پولوشرت",
+    subCategory: "یقه هفت",
     fit: "اسلیم فیت (Slim Fit)",
-    price: 890000,
-    oldPrice: null,
-    tag: "جدید",
-    isSale: false,
-    desc: "پولوشرت یقه‌دار اورجینال کانی راش با دوخت تمیز و پارچه لطیف",
+    price: 610000,
+    oldPrice: 720000,
+    tag: "تخفیف",
+    isSale: true,
+    desc: "تیشرت یقه هفت خوش‌فرم مناسب استفاده تک‌پوش و زیر کت",
     colors: [
-      { name: "قرمز", hex: "#dc2626", image: "images/kanirush/yaghe-red.jpg" }
+      { name: "سرمه‌ای", hex: "#0f2547" },
+      { name: "ذغالی", hex: "#27272a" }
     ],
     sizes: ["M", "L", "XL", "XXL"],
-    image: "images/kanirush/yaghe-red.jpg"
+    image: "images/kanirush/tshirt/haft-1.jpg"
   },
   {
     id: 6,
@@ -178,7 +199,7 @@ const PRODUCTS = [
     image: "images/eight/tshirt/boland-1.jpg"
   },
 
-  // ---------- شلوار و جین مردانه (با فیت‌های کامل) ----------
+  // ---------- شلوار و جین مردانه ----------
   {
     id: 9,
     gender: "مردانه",
@@ -500,7 +521,7 @@ const PRODUCTS = [
     isSale: true,
     desc: "هودی داخل کرکی گرم و نرم مناسب پاییز و زمستان",
     colors: [
-      { name: "قرمز آجری", hex: "#b91c1c" },
+      { name: "آجری", hex: "#b91c1c" },
       { name: "طوسی", hex: "#9ca3af" }
     ],
     sizes: ["4-6 سال", "6-8 سال", "8-10 سال", "10-12 سال"],
