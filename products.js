@@ -19,8 +19,8 @@ const PRODUCTS = [
     category: "تیشرت و تریکو",
     subCategory: "پولوشرت",
     fit: "اسلیم فیت (Slim Fit)",
-    price: 890000,
-    oldPrice: null,
+    price: 14800000,
+    oldPrice: 23500000,
     tag: "جدید",
     isSale: false,
     desc: "پولوشرت یقه‌دار اورجینال کانی راش با دوخت تمیز و پارچه لطیف",
@@ -30,7 +30,6 @@ const PRODUCTS = [
     sizes: ["M", "L", "XL", "XXL"],
     image: "images/kanirush/yaghe-red.jpg",
     gallery: [
-      "images/kanirush/yaghe-red.jpg",
       "images/kanirush/yaghe/yaghe-1.jpg",
       "images/kanirush/yaghe/yaghe-2.jpg",
       "images/kanirush/yaghe/yaghe-3.jpg"
